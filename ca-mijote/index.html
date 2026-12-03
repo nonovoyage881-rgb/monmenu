@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ça mijote au robot</title>
+<meta name="description" content="Mes recettes Monsieur Cuisine, avec mes photos.">
+<meta name="theme-color" content="#ff4d2e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ça mijote">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-row">
+    <div class="brand"><span class="logo" aria-hidden="true">🍲</span><div><b>Ça <em>mijote</em></b><small id="count">au robot</small></div></div>
+    <button class="icon-btn" id="btn-sync" aria-label="Chercher les nouvelles recettes" title="Chercher les nouvelles recettes">⟳</button>
+  </div>
+  <div class="wrap">
+    <label class="search"><span aria-hidden="true">🔍</span><input id="q" type="search" placeholder="Rechercher une recette, un ingrédient…" autocomplete="off"></label>
+  </div>
+  <nav class="chips wrap" id="chips" aria-label="Catégories"></nav>
+</header>
+
+<main id="main"></main>
+
+<nav class="bottom" aria-label="Navigation">
+  <button data-view="tout" class="on"><span>📖</span>Recettes</button>
+  <button data-view="fav"><span>♥</span>Favoris</button>
+  <button data-view="add" class="add"><span>＋</span>Ajouter</button>
+  <button data-view="import"><span>✨</span>Importer</button>
+  <button data-view="plus"><span>⚙</span>Plus</button>
+</nav>
+
+<div id="detail" class="sheet" hidden role="dialog" aria-modal="true"></div>
+<div id="editor" class="sheet" hidden role="dialog" aria-modal="true"></div>
+<div id="panel" class="sheet" hidden role="dialog" aria-modal="true"></div>
+<div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+<script src="data/ebook.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
