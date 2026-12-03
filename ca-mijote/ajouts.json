@@ -1,5 +1,49 @@
 {
   "version": 1,
   "maj": "2026-12-03",
-  "recettes": []
+  "recettes": [
+    {
+      "id": "c-briochettes",
+      "t": "Petites brioches ultra moelleuses",
+      "c": "boulange",
+      "pour": "12 brioches",
+      "lvl": "Moyen",
+      "prep": 25,
+      "cook": 17,
+      "rest": 150,
+      "temp": "Robot 37 °C + four 180 °C",
+      "kcal": "225 kcal / brioche",
+      "intro": "Des briochettes dorées, filantes et parfumées, qui restent moelleuses deux jours grâce à une pâte riche en beurre et bien pétrie.",
+      "art": {
+        "k": "buns",
+        "base": "#e0a040",
+        "swirl": "#f7d58c",
+        "g": [
+          "#fffaf0"
+        ]
+      },
+      "ing": [
+        "120 ml de lait entier",
+        "10 g de levure boulangère fraîche (ou 4 g de levure sèche)",
+        "60 g de sucre",
+        "2 œufs à température ambiante",
+        "400 g de farine T45",
+        "6 g de sel",
+        "100 g de beurre mou en morceaux",
+        "1 c. à s. d'eau de fleur d'oranger (facultatif)",
+        "1 jaune d'œuf + 1 c. à s. de lait (dorure)",
+        "Sucre perlé (facultatif)"
+      ],
+      "st": [
+        "Mettez le lait, le sucre et la levure émiettée dans le bol. Tiédissez {2 min|37 °C|vit. 2}.",
+        "Ajoutez les œufs, la farine, le sel et la fleur d'oranger. Pétrissez {3 min|mode pétrin}.",
+        "Ajoutez le beurre en 3 fois par l'ouverture du couvercle, puis pétrissez {5 min|mode pétrin}. La pâte doit être souple, brillante et un peu collante : n'ajoutez pas de farine.",
+        "Mettez la pâte dans un saladier légèrement beurré, couvrez et laissez doubler dans un endroit tiède. {90 min|pousse}",
+        "Dégazez la pâte, divisez-la en 12 pâtons d'environ 55 g et façonnez des boules bien serrées. Posez-les dans des moules à muffins beurrés ou sur une plaque, espacées de 3 cm. Laissez gonfler sous un torchon. {60 min|pousse}",
+        "Préchauffez le four à 180 °C. Dorez délicatement au jaune d'œuf battu avec le lait, parsemez de sucre perlé et enfournez. {15 min|four 180 °C}",
+        "Laissez tiédir 10 min sous un torchon, puis rangez-les encore tièdes dans un sac congélation fermé : c'est le secret pour qu'elles restent moelleuses."
+      ],
+      "tip": "Pour encore plus de goût, faites la première pousse une nuit au réfrigérateur : la pâte froide se façonne mieux et la brioche est plus parfumée. Sans mode pétrin : vitesse 4 en sens inverse."
+    }
+  ]
 }
