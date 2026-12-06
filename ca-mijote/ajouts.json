@@ -248,6 +248,44 @@
         "Laissez-les 5 min sur la plaque avant de les déplacer : ils finissent de prendre en refroidissant."
       ],
       "tip": "Ajoutez une pincée de muscade ou de gingembre à l'enrobage pour un parfum encore plus Noël."
+    },
+    {
+      "id": "c-tortillas",
+      "t": "Tortillas de blé pour fajitas",
+      "c": "boulange",
+      "pour": "8 tortillas",
+      "lvl": "Facile",
+      "prep": 20,
+      "cook": 12,
+      "rest": 20,
+      "temp": "Poêle très chaude, sans matière grasse",
+      "kcal": "175 kcal / tortilla",
+      "intro": "Souples, fines et bien meilleures que celles du commerce, pour les fajitas, les wraps ou les burritos.",
+      "art": {
+        "k": "plate",
+        "base": "#f3dfae",
+        "swirl": null,
+        "g": [
+          "#c98a3a"
+        ],
+        "naan": true
+      },
+      "ing": [
+        "300 g de farine T55",
+        "1 c. à c. de levure chimique",
+        "6 g de sel (1 c. à c.)",
+        "40 g d'huile neutre (ou 50 g de beurre mou)",
+        "170 ml d'eau tiède"
+      ],
+      "st": [
+        "Mettez la farine, la levure, le sel, l'huile et l'eau tiède dans le bol. Mélangez {20 s|vit. 4}.",
+        "Pétrissez {2 min|mode pétrin}. La pâte doit être lisse, souple et ne plus coller.",
+        "Formez une boule, couvrez-la d'un torchon ou d'un film et laissez-la reposer : le gluten se détend et la pâte s'étalera sans se rétracter. {20 min|repos}",
+        "Divisez en 8 boules d'environ 60 g. Sur le plan de travail légèrement fariné, étalez chacune au rouleau en un disque très fin d'environ 20 cm (1 à 2 mm).",
+        "Faites chauffer une grande poêle à feu vif, sans matière grasse. Faites cuire chaque tortilla 30 à 45 s par face : des bulles se forment et de petites taches dorées apparaissent. Ne la laissez pas plus longtemps, sinon elle devient cassante.",
+        "Empilez les tortillas au fur et à mesure dans un torchon propre, bien enveloppées : la vapeur les garde souples."
+      ],
+      "tip": "Elles se gardent 3 jours dans un sac fermé ou 2 mois au congélateur, séparées par du papier cuisson. Réchauffez-les 10 s par face à la poêle. Pour des tortillas complètes, remplacez 100 g de farine par de la farine complète et ajoutez 1 c. à s. d'eau."
     }
   ]
 }
