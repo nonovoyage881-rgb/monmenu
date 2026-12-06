@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "maj": "2026-12-03",
+  "maj": "2026-12-06",
   "recettes": [
     {
       "id": "c-briochettes",
@@ -44,6 +44,210 @@
         "Laissez tiédir 10 min sous un torchon, puis rangez-les encore tièdes dans un sac congélation fermé : c'est le secret pour qu'elles restent moelleuses."
       ],
       "tip": "Pour encore plus de goût, faites la première pousse une nuit au réfrigérateur. Sans mode pétrin : vitesse 4 en sens inverse. Congélation des brioches cuites : laissez-les refroidir complètement, mettez-les dans un sac congélation sans air (2 mois). Décongelez 1 à 2 h à température ambiante dans le sac fermé, puis 5 min au four à 160 °C pour l'effet sortie du four (ou 15 à 20 s au micro-ondes, à manger aussitôt). Congélation de la pâte crue : congelez les boules façonnées avant la 2e pousse, 2 h sur une plaque puis en sac (1 mois). La veille, décongelez-les une nuit au réfrigérateur dans les moules, laissez pousser 1 h 30 à 2 h au tiède, dorez et faites cuire. Jamais au réfrigérateur une fois cuites : c'est ce qui les rassit le plus vite."
+    },
+    {
+      "id": "c-boules-neige",
+      "t": "Boules de neige aux amandes",
+      "c": "noel",
+      "pour": "24 biscuits",
+      "lvl": "Très facile",
+      "prep": 15,
+      "cook": 13,
+      "rest": 0,
+      "temp": "Four 170 °C",
+      "kcal": "100 kcal / biscuit",
+      "intro": "Fondantes, sablées et poudrées de sucre glace : elles fondent dans la bouche, sans moule ni rouleau.",
+      "art": {
+        "k": "plate",
+        "base": "#fbf6ea",
+        "swirl": null,
+        "g": [
+          "#ffffff",
+          "#f1e6cf"
+        ],
+        "cookie": true
+      },
+      "ing": [
+        "125 g de beurre mou en morceaux",
+        "50 g de sucre glace + 60 g pour l'enrobage",
+        "1 sachet de sucre vanillé",
+        "100 g de poudre d'amandes",
+        "150 g de farine",
+        "1 pincée de sel"
+      ],
+      "st": [
+        "Préchauffez le four à 170 °C. Mettez le beurre, 50 g de sucre glace et le sucre vanillé dans le bol. Mélangez {30 s|vit. 4}.",
+        "Ajoutez la poudre d'amandes, la farine et le sel. Mélangez {20 s|vit. 4} jusqu'à ce que la pâte forme des miettes qui se tiennent.",
+        "Formez 24 boules de la taille d'une noix (environ 18 g) et posez-les sur une plaque recouverte de papier cuisson.",
+        "Faites cuire : elles doivent rester pâles, juste blondes dessous. {13 min|four 170 °C}",
+        "Laissez tiédir 5 min, roulez-les dans le sucre glace, puis roulez-les une seconde fois une fois froides."
+      ],
+      "tip": "Remplacez la poudre d'amandes par des noisettes en poudre pour un goût plus grillé. Elles se gardent 2 semaines dans une boîte en fer."
+    },
+    {
+      "id": "c-crinkles",
+      "t": "Crinkles au chocolat",
+      "c": "noel",
+      "pour": "20 biscuits",
+      "lvl": "Facile",
+      "prep": 15,
+      "cook": 10,
+      "rest": 30,
+      "temp": "Robot 50 °C + four 180 °C",
+      "kcal": "110 kcal / biscuit",
+      "intro": "Craquelés et blancs dehors, fondants comme un brownie dedans : l'effet « neige » fait toujours sensation.",
+      "art": {
+        "k": "plate",
+        "base": "#4a2c17",
+        "swirl": null,
+        "g": [
+          "#f5f0e6",
+          "#ffffff"
+        ],
+        "dots": true
+      },
+      "ing": [
+        "100 g de chocolat noir",
+        "50 g de beurre",
+        "100 g de sucre",
+        "2 œufs",
+        "160 g de farine",
+        "1 c. à c. de levure chimique",
+        "1 pincée de sel",
+        "2 c. à s. de sucre semoule (enrobage)",
+        "60 g de sucre glace (enrobage)"
+      ],
+      "st": [
+        "Mixez le chocolat {10 s|vit. 8}. Ajoutez le beurre et faites fondre {3 min|50 °C|vit. 2}.",
+        "Ajoutez le sucre et les œufs. Mélangez {20 s|vit. 4}.",
+        "Ajoutez la farine, la levure et le sel. Mélangez {20 s|vit. 3}. Placez la pâte au réfrigérateur pour qu'elle se roule facilement. {30 min|repos}",
+        "Préchauffez le four à 180 °C. Formez 20 boules, roulez-les d'abord dans le sucre semoule, puis généreusement dans le sucre glace.",
+        "Posez-les espacées de 4 cm sur une plaque recouverte de papier cuisson et faites cuire. Le centre doit rester un peu mou : ils durcissent en refroidissant. {10 min|four 180 °C}"
+      ],
+      "tip": "Le passage dans le sucre semoule avant le sucre glace, c'est ce qui donne de belles craquelures bien blanches."
+    },
+    {
+      "id": "c-bonshommes-epices",
+      "t": "Bonshommes pain d'épices",
+      "c": "noel",
+      "pour": "25 biscuits",
+      "lvl": "Facile",
+      "prep": 25,
+      "cook": 9,
+      "rest": 30,
+      "temp": "Four 180 °C",
+      "kcal": "95 kcal / biscuit",
+      "intro": "Le biscuit de Noël à découper avec les enfants, parfumé au miel et aux épices, à décorer de glaçage blanc.",
+      "art": {
+        "k": "plate",
+        "base": "#b5652b",
+        "swirl": null,
+        "g": [
+          "#ffffff"
+        ],
+        "cookie": true
+      },
+      "ing": [
+        "250 g de farine",
+        "80 g de sucre roux",
+        "1 c. à c. de levure chimique",
+        "2 c. à c. de mélange d'épices à pain d'épices (ou 1 c. à c. de cannelle + 1/2 c. à c. de gingembre)",
+        "1 pincée de sel",
+        "60 g de beurre mou",
+        "100 g de miel",
+        "1 œuf",
+        "100 g de sucre glace + 1 c. à s. de jus de citron (glaçage)"
+      ],
+      "st": [
+        "Mettez tous les ingrédients sauf le glaçage dans le bol. Mélangez {30 s|vit. 4}, puis pétrissez {1 min|mode pétrin}.",
+        "Formez une boule, filmez-la et placez-la au réfrigérateur. {30 min|repos}",
+        "Préchauffez le four à 180 °C. Étalez la pâte sur 4 mm entre deux feuilles de papier cuisson et découpez les bonshommes à l'emporte-pièce.",
+        "Posez-les sur une plaque recouverte de papier cuisson et faites cuire, ils doivent juste dorer sur les bords. {9 min|four 180 °C}",
+        "Laissez refroidir. Mélangez à la cuillère le sucre glace et le jus de citron, puis décorez à la poche ou avec un cornet de papier."
+      ],
+      "tip": "Percez un petit trou avant cuisson avec une paille pour les accrocher au sapin. Ils se gardent 3 semaines dans une boîte en fer."
+    },
+    {
+      "id": "c-spritz",
+      "t": "Spritz à la poche (bredele)",
+      "c": "noel",
+      "pour": "40 biscuits",
+      "lvl": "Facile",
+      "prep": 20,
+      "cook": 10,
+      "rest": 0,
+      "temp": "Four 180 °C",
+      "kcal": "85 kcal / biscuit",
+      "intro": "Les petits sablés alsaciens au beurre, dressés à la poche en S ou en rosaces, à tremper dans le chocolat.",
+      "art": {
+        "k": "plate",
+        "base": "#e9c27a",
+        "swirl": null,
+        "g": [
+          "#3e2410"
+        ],
+        "cookie": true
+      },
+      "ing": [
+        "200 g de beurre très mou",
+        "100 g de sucre glace",
+        "1 sachet de sucre vanillé",
+        "1 œuf",
+        "280 g de farine",
+        "50 g de poudre d'amandes",
+        "1 pincée de sel",
+        "50 g de chocolat noir (facultatif)"
+      ],
+      "st": [
+        "Préchauffez le four à 180 °C. Mettez le beurre, le sucre glace et le sucre vanillé dans le bol. Mélangez {30 s|vit. 4}.",
+        "Raclez les parois, ajoutez l'œuf et mélangez {15 s|vit. 4}.",
+        "Ajoutez la farine, la poudre d'amandes et le sel. Mélangez {20 s|vit. 4}. La pâte doit être souple.",
+        "Remplissez une poche munie d'une douille cannelée et dressez des S, des bâtonnets ou des rosaces sur une plaque recouverte de papier cuisson.",
+        "Faites cuire jusqu'à ce que les bords soient dorés. {10 min|four 180 °C}",
+        "Facultatif : rincez le bol, mixez le chocolat {10 s|vit. 8} puis faites-le fondre {3 min|50 °C|vit. 2}. Trempez un bout de chaque biscuit refroidi."
+      ],
+      "tip": "Si la pâte est trop ferme pour la poche, ajoutez 1 c. à s. de lait. Avec une presse à biscuits, c'est encore plus rapide."
+    },
+    {
+      "id": "c-cannelle-sucre",
+      "t": "Biscuits moelleux cannelle-sucre",
+      "c": "noel",
+      "pour": "20 biscuits",
+      "lvl": "Très facile",
+      "prep": 10,
+      "cook": 10,
+      "rest": 0,
+      "temp": "Four 180 °C",
+      "kcal": "115 kcal / biscuit",
+      "intro": "Moelleux au cœur, croustillants de sucre à la cannelle dehors : prêts en 20 minutes, sans repos ni rouleau.",
+      "art": {
+        "k": "plate",
+        "base": "#e3b06a",
+        "swirl": null,
+        "g": [
+          "#8a5a2b"
+        ],
+        "cookie": true
+      },
+      "ing": [
+        "115 g de beurre mou",
+        "150 g de sucre",
+        "1 œuf",
+        "1 c. à c. d'extrait de vanille",
+        "200 g de farine",
+        "1/2 c. à c. de bicarbonate (ou 1 c. à c. de levure chimique)",
+        "1 pincée de sel",
+        "2 c. à s. de sucre + 2 c. à c. de cannelle (enrobage)"
+      ],
+      "st": [
+        "Préchauffez le four à 180 °C. Mettez le beurre et le sucre dans le bol. Mélangez {30 s|vit. 4}.",
+        "Ajoutez l'œuf et la vanille. Mélangez {15 s|vit. 4}.",
+        "Ajoutez la farine, le bicarbonate et le sel. Mélangez {20 s|vit. 3}.",
+        "Mélangez le sucre et la cannelle dans une assiette. Formez 20 boules, roulez-les dedans et posez-les espacées de 5 cm sur une plaque recouverte de papier cuisson.",
+        "Faites cuire : ils doivent être encore pâles et mous au centre. {10 min|four 180 °C}",
+        "Laissez-les 5 min sur la plaque avant de les déplacer : ils finissent de prendre en refroidissant."
+      ],
+      "tip": "Ajoutez une pincée de muscade ou de gingembre à l'enrobage pour un parfum encore plus Noël."
     }
   ]
 }
