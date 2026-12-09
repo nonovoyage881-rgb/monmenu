@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "maj": "2026-12-06",
+  "maj": "2026-12-09",
   "recettes": [
     {
       "id": "c-briochettes",
@@ -286,6 +286,85 @@
         "Empilez les tortillas au fur et à mesure dans un torchon propre, bien enveloppées : la vapeur les garde souples."
       ],
       "tip": "Elles se gardent 3 jours dans un sac fermé ou 2 mois au congélateur, séparées par du papier cuisson. Réchauffez-les 10 s par face à la poêle. Pour des tortillas complètes, remplacez 100 g de farine par de la farine complète et ajoutez 1 c. à s. d'eau."
+    },
+    {
+      "id": "c-zezettes",
+      "t": "Zézettes de Sète",
+      "c": "dessert",
+      "pour": "40 biscuits",
+      "lvl": "Facile",
+      "prep": 25,
+      "cook": 18,
+      "rest": 0,
+      "temp": "Four 180 °C",
+      "kcal": "105 kcal / biscuit",
+      "intro": "Le biscuit sétois en forme de navette, au vin blanc et à l'huile, croquant et enrobé de sucre. Sans beurre ni œuf.",
+      "art": {
+        "k": "plate",
+        "base": "#f0d9a0",
+        "swirl": null,
+        "g": [
+          "#ffffff"
+        ],
+        "cookie": true
+      },
+      "ing": [
+        "150 ml de vin blanc sec (ou muscat de Frontignan, plus parfumé)",
+        "150 ml d'huile neutre (tournesol) ou d'olive douce",
+        "200 g de sucre + 100 g pour l'enrobage",
+        "1 pincée de sel",
+        "500 g de farine"
+      ],
+      "st": [
+        "Préchauffez le four à 180 °C. Mettez le vin blanc, l'huile, 200 g de sucre et le sel dans le bol. Mélangez {20 s|vit. 4}.",
+        "Ajoutez la farine. Mélangez {30 s|vit. 4}, puis pétrissez {1 min|mode pétrin}. La pâte doit être souple et ne plus coller aux doigts ; si elle colle, ajoutez 1 à 2 c. à s. de farine.",
+        "Prélevez des morceaux de 25 g, roulez-les en boudins de 10 cm, puis aplatissez-les légèrement à la paume pour former des ovales allongés d'environ 1 cm d'épaisseur.",
+        "Versez 100 g de sucre dans une assiette et passez chaque zézette des deux côtés en appuyant bien pour que le sucre accroche. Posez-les sur une plaque recouverte de papier cuisson.",
+        "Faites cuire jusqu'à ce qu'elles soient juste blondes : elles durcissent en refroidissant. {18 min|four 180 °C}",
+        "Laissez-les refroidir complètement sur une grille."
+      ],
+      "tip": "Traditionnellement, on les trempe dans un verre de muscat. Elles se gardent 3 semaines dans une boîte en fer. Pour un parfum anisé, ajoutez 1 c. à c. de graines d'anis vert avec le vin."
+    },
+    {
+      "id": "c-sables-bretons",
+      "t": "Sablés bretons (palets)",
+      "c": "dessert",
+      "pour": "15 palets",
+      "lvl": "Facile",
+      "prep": 20,
+      "cook": 15,
+      "rest": 60,
+      "temp": "Four 180 °C",
+      "kcal": "150 kcal / palet",
+      "intro": "Épais, friables et bien beurrés au beurre demi-sel : le vrai palet breton, doré et strié à la fourchette.",
+      "art": {
+        "k": "plate",
+        "base": "#e3a24a",
+        "swirl": null,
+        "g": [
+          "#b8742a"
+        ],
+        "cookie": true
+      },
+      "ing": [
+        "3 jaunes d'œufs",
+        "130 g de sucre",
+        "130 g de beurre demi-sel bien mou en morceaux",
+        "180 g de farine",
+        "1 sachet de levure chimique (11 g)",
+        "1 jaune d'œuf + 1 c. à s. de lait (dorure)"
+      ],
+      "st": [
+        "Clipsez le fouet sur les lames. Mettez les 3 jaunes et le sucre, puis fouettez jusqu'à ce que le mélange blanchisse. {2 min|vit. 4} Retirez le fouet.",
+        "Ajoutez le beurre et mélangez {30 s|vit. 4}.",
+        "Ajoutez la farine et la levure. Mélangez {20 s|vit. 4}, juste ce qu'il faut pour obtenir une pâte homogène.",
+        "Sur un film alimentaire, formez un boudin de 5 cm de diamètre, enroulez-le et placez-le au réfrigérateur. {60 min|repos}",
+        "Préchauffez le four à 180 °C. Coupez le boudin en tranches de 1,5 cm et placez-les dans des moules à muffins beurrés ou des cercles : ils gardent ainsi leur belle forme ronde.",
+        "Dorez au jaune d'œuf mélangé au lait, puis tracez des croisillons à la fourchette.",
+        "Faites cuire jusqu'à ce qu'ils soient bien dorés. {15 min|four 180 °C}",
+        "Attendez 10 min avant de les démouler : ils sont très friables à chaud."
+      ],
+      "tip": "Sans moules, ils s'étalent un peu mais restent délicieux. Ajoutez une pincée de fleur de sel sur la dorure pour un goût encore plus breton. Ils se gardent 10 jours dans une boîte en fer."
     }
   ]
 }
