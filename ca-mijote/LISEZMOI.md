@@ -30,3 +30,19 @@ Ajouter un objet dans `recettes` de `ajouts.json`, puis committer et pousser. L'
 
 `c` : entree, plat, porc, sauce, dessert, boulange, noel, apero, express.
 Réglages du robot entre accolades `{durée|température|vitesse|↺}` : un minuteur apparaît tout seul.
+
+## Synchronisation entre appareils
+
+`sync.js` synchronise recettes, photos, favoris et notes via Firebase Firestore (offre gratuite, API REST).
+Renseigner `apiKey` et `projectId` dans `sync-config.js`. Règles Firestore :
+
+```
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /espaces/{code}/items/{id} {
+      allow read, write: if code.size() >= 24;
+    }
+  }
+}
+```

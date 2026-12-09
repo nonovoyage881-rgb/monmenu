@@ -16,13 +16,11 @@ const DB = (() => {
   function open() {
     if (dbp) return dbp;
     dbp = new Promise((res, rej) => {
-      const rq = indexedDB.open("ca-mijote", 1);
+      const rq = indexedDB.open("ca-mijote", 2);
       rq.onupgradeneeded = () => {
-        const d = rq.result;
-        d.createObjectStore("recipes", {keyPath: "id"});
-        d.createObjectStore("photos");
-        d.createObjectStore("thumbs");
-        d.createObjectStore("kv");
+        const d = rq.result, have = n => d.objectStoreNames.contains(n);
+        if (!have("recipes")) d.createObjectStore("recipes", {keyPath: "id"});
+        for (const n of ["photos", "thumbs", "kv", "pimg"]) if (!have(n)) d.createObjectStore(n);
       };
       rq.onsuccess = () => res(rq.result);
       rq.onerror = () => rej(rq.error);
@@ -68,6 +66,9 @@ const S = {
   q: "",
 };
 let ALL = [];
+
+/* ---------- Synchronisation entre appareils (voir sync.js) ---------- */
+const markDirty = id => { if (window.Sync) window.Sync.mark(id); };
 
 /* ---------- Outils ---------- */
 const $ = s => document.querySelector(s);
@@ -318,7 +319,7 @@ $("#detail").addEventListener("click", async e => {
   if (!b) return;
   const act = b.dataset.act;
   if (act === "close") closeSheet();
-  else if (act === "fav") { S.favs.has(cur.id) ? S.favs.delete(cur.id) : S.favs.add(cur.id); await DB.put("kv", [...S.favs], "favs"); drawRecipe(); renderMain(); toast(S.favs.has(cur.id) ? "Ajoutée aux favoris ♥" : "Retirée des favoris"); }
+  else if (act === "fav") { S.favs.has(cur.id) ? S.favs.delete(cur.id) : S.favs.add(cur.id); await DB.put("kv", [...S.favs], "favs"); markDirty("favs"); drawRecipe(); renderMain(); toast(S.favs.has(cur.id) ? "Ajoutée aux favoris ♥" : "Retirée des favoris"); }
   else if (act === "edit") openEditor(cur);
   else if (act === "ph") { curIdx = +b.dataset.i; drawRecipe(); }
   else if (act === "rmphoto") { if (!confirm("Retirer cette photo ?")) return; curPhotos.splice(curIdx, 1); curIdx = 0; await savePhotos(cur.id, curPhotos); drawRecipe(); renderMain(); }
@@ -334,7 +335,7 @@ $("#detail").addEventListener("change", async e => {
   }
 });
 $("#detail").addEventListener("input", e => {
-  if (e.target.dataset.act === "note") { S.notes[cur.id] = e.target.value; clearTimeout(drawRecipe.nt); drawRecipe.nt = setTimeout(() => DB.put("kv", S.notes, "notes"), 400); }
+  if (e.target.dataset.act === "note") { S.notes[cur.id] = e.target.value; clearTimeout(drawRecipe.nt); drawRecipe.nt = setTimeout(() => { DB.put("kv", S.notes, "notes"); markDirty("notes"); }, 400); }
 });
 
 /* Photos */
@@ -349,7 +350,8 @@ function resizeImg(file, max, q){
 function thumbOf(dataUrl){
   return new Promise(res => { const img = new Image(); img.onload = () => { const k = Math.min(1, 480 / Math.max(img.width, img.height)); const cv = document.createElement("canvas"); cv.width = Math.round(img.width*k); cv.height = Math.round(img.height*k); cv.getContext("2d").drawImage(img,0,0,cv.width,cv.height); res(cv.toDataURL("image/jpeg", .72)); }; img.onerror = () => res(null); img.src = dataUrl; });
 }
-async function savePhotos(id, list){
+async function savePhotos(id, list, silent){
+  if (!silent) markDirty("ph_" + id);
   if (list.length) { await DB.put("photos", list, id); const t = await thumbOf(list[0]); S.thumbs[id] = t; await DB.put("thumbs", t, id); }
   else { await DB.del("photos", id); await DB.del("thumbs", id); delete S.thumbs[id]; }
 }
@@ -442,8 +444,8 @@ $("#editor").addEventListener("click", async e => {
   const act = b.dataset.act;
   if (act === "close") closeSheet();
   else if (act === "rmp") { edPhotos.splice(+b.dataset.i, 1); drawEdPhotos(); }
-  else if (act === "delete") { if (!confirm("Supprimer définitivement cette recette et ses photos ?")) return; await DB.del("recipes", edRecipe.id); await savePhotos(edRecipe.id, []); await loadMine(); afterEditClose(null); toast("Recette supprimée"); }
-  else if (act === "restore") { if (!confirm("Effacer vos modifications et revenir à la recette d'origine ?")) return; await DB.del("recipes", edRecipe.id); await loadMine(); afterEditClose(edRecipe.id); toast("Recette d'origine restaurée"); }
+  else if (act === "delete") { if (!confirm("Supprimer définitivement cette recette et ses photos ?")) return; await DB.del("recipes", edRecipe.id); markDirty("r_" + edRecipe.id); await savePhotos(edRecipe.id, []); await loadMine(); afterEditClose(null); toast("Recette supprimée"); }
+  else if (act === "restore") { if (!confirm("Effacer vos modifications et revenir à la recette d'origine ?")) return; await DB.del("recipes", edRecipe.id); markDirty("r_" + edRecipe.id); await loadMine(); afterEditClose(edRecipe.id); toast("Recette d'origine restaurée"); }
   else if (act === "save") {
     const f = new FormData($("#ed-form")); const g = k => String(f.get(k) || "").trim();
     if (!g("t")) { toast("Donnez un nom à la recette"); $("#ed-form [name=t]").focus(); return; }
@@ -452,7 +454,7 @@ $("#editor").addEventListener("click", async e => {
     let rec;
     if (edRecipe && edRecipe.src !== "mine") rec = normalize({...edRecipe, ...data, edited: true, src: edRecipe.src}, edRecipe.src);
     else rec = normalize({...(edRecipe || {}), ...data, id: edRecipe ? edRecipe.id : "u-" + Date.now().toString(36), src: "mine", created: edRecipe?.created || Date.now()}, "mine");
-    await DB.put("recipes", rec);
+    await DB.put("recipes", rec); markDirty("r_" + rec.id);
     await savePhotos(rec.id, edPhotos);
     await loadMine();
     afterEditClose(rec.id);
@@ -552,7 +554,7 @@ function openImport(){
 async function doImport(){
   const list = parseRecipeText($("#imp-txt").value);
   if (!list.length) { toast("Je n'ai pas reconnu de recette dans ce texte"); return; }
-  for (const r of list) { r.src = "mine"; await DB.put("recipes", r); }
+  for (const r of list) { r.src = "mine"; await DB.put("recipes", r); markDirty("r_" + r.id); }
   await loadMine(); await closeSheet();
   S.filter = "mine"; setNav("tout"); render(); if (list.length === 1) openRecipe(list[0].id); toast(list.length > 1 ? list.length + " recettes importées ✔" : "Recette importée ✔ Ajoutez-lui une photo !");
 }
@@ -569,6 +571,7 @@ function openPlus(){
       ios ? `<p>Sur iPhone / iPad : ouvrez cette page dans <b>Safari</b>, touchez le bouton <b>Partager</b> (carré avec une flèche), puis <b>« Sur l'écran d'accueil »</b>.</p>` :
       `<p>Sur Android : dans Chrome, touchez le menu <b>⋮</b> puis <b>« Installer l'application »</b> ou <b>« Ajouter à l'écran d'accueil »</b>. Si l'appli est déjà installée, tout est bon.</p>`}
     </div>
+    ${window.Sync ? window.Sync.card() : ""}
     <div class="card-box"><h3>💾 Sauvegarder mes recettes et photos</h3>
       <p>Vos ${mineN} recette(s), photos, favoris et notes sont enregistrés sur cet appareil uniquement. Faites une sauvegarde de temps en temps, ou pour les transférer sur une tablette.</p>
       <div class="actions"><button class="btn dark" data-act="export">⬇ Exporter une sauvegarde</button><label class="btn">⬆ Restaurer une sauvegarde<input type="file" accept=".json,application/json" data-act="restore"></label></div>
@@ -595,6 +598,7 @@ async function restoreBackup(file){
     for (const [id, list] of Object.entries(d.photos || {})) await savePhotos(id, list);
     (d.favs || []).forEach(x => S.favs.add(x)); await DB.put("kv", [...S.favs], "favs");
     Object.assign(S.notes, d.notes || {}); await DB.put("kv", S.notes, "notes");
+    if (window.Sync) await window.Sync.markAll();
     await loadMine(); await closeSheet(); render(); toast("Sauvegarde restaurée ✔");
   } catch (e) { toast("Ce fichier n'est pas une sauvegarde Ça mijote"); }
 }
@@ -653,7 +657,7 @@ window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); instal
 
 /* ---------- Démarrage ---------- */
 async function loadMine(){ S.mine = await DB.all("recipes"); rebuild(); }
-(async function init(){
+window.appReady = (async function init(){
   rebuild(); render();
   try {
     const [favs, notes, seen, claude, th] = await Promise.all([DB.get("kv","favs"), DB.get("kv","notes"), DB.get("kv","seen"), DB.get("kv","claude"), DB.entries("thumbs")]);
