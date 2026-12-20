@@ -55,7 +55,7 @@ const DB = (() => {
 
 /* ---------- État ---------- */
 const S = {
-  ebook: E.recipes.map(r => ({...r, src: "ebook"})),
+  ebook: [],       // recettes de l'ebook (normalisées au démarrage)
   claude: [],      // recettes ajoutées par Claude (ajouts.json)
   mine: [],        // recettes créées ou modifiées sur l'appareil
   thumbs: {},      // id -> miniature
@@ -178,6 +178,8 @@ function rebuild(){
   $("#count").textContent = ALL.length + " recettes au robot";
 }
 
+S.ebook = E.recipes.map(r => normalize({...r, src: "ebook"}, "ebook"));
+
 /* ---------- Liste ---------- */
 function renderChips(){
   const items = [["tout","Tout"],["fav",SPEC.fav],["mine",SPEC.mine],["claude",SPEC.claude], ...ORDER.map(k => [k, CATS[k].name]), ["pommes","Spécial pommes"],["nutella","Spécial Nutella"]];
@@ -197,7 +199,7 @@ function matches(r){
 function cardHTML(r){
   const th = S.thumbs[r.id] || r.img;
   const tag = r.src === "claude" ? `<span class="tag claude">${S.seen.has(r.id) ? "Claude" : "Nouveau ✨"}</span>` : r.src === "mine" ? `<span class="tag mine">Ma recette</span>` : "";
-  return `<button class="card k-${r.c}" data-id="${esc(r.id)}"><div class="art">${tag}<span class="badge">${esc(r.time||"")}</span>${art(r)}${th ? `<img src="${th}" alt="" loading="lazy">` : ""}${S.favs.has(r.id) ? `<span class="heart">♥</span>` : ""}</div><div class="txt"><h3>${esc(r.t)}</h3><span class="meta">${esc(r.acc ? "Avec " + r.acc : [r.lvl, r.kcal].filter(Boolean).join(" · "))}</span></div></button>`;
+  return `<button class="card k-${r.c}" data-id="${esc(r.id)}"><div class="art">${tag}<span class="badge">${esc(r.time||"")}</span>${art(r)}${th ? `<img src="${th}" alt="" loading="lazy" onerror="this.remove()">` : ""}${S.favs.has(r.id) ? `<span class="heart">♥</span>` : ""}</div><div class="txt"><h3>${esc(r.t)}</h3><span class="meta">${esc(r.acc ? "Avec " + r.acc : [r.lvl, r.kcal].filter(Boolean).join(" · "))}</span></div></button>`;
 }
 function renderMain(){
   const list = ALL.filter(matches);
@@ -233,7 +235,9 @@ window.addEventListener("popstate", e => {
 });
 
 /* ---------- Fiche recette ---------- */
-let cur = null, curPhotos = [], curIdx = 0, timers = [], factor = 1;
+let cur = null, curPhotos = [], curIdx = 0, factor = 1;
+/* État de la fiche ouverte, gardé quand la fiche se redessine (portions, favori, photo…) */
+let TS = {}, tick = null, chk = new Set(), doneSt = new Set();
 function baseServings(r){ const m = String(r.pour || "").match(/(\d+)/); return m ? +m[1] : 0; }
 function fracFmt(x){
   if (x >= 20) return String(Math.round(x));
@@ -252,7 +256,8 @@ function scaleTxt(s, k){
 }
 async function openRecipe(id, keepFactor){
   const r = ALL.find(x => x.id === id); if (!r) return;
-  cur = r; if (!keepFactor) factor = 1; clearTimers();
+  if (!cur || cur.id !== r.id) { clearTimers(); chk = new Set(); doneSt = new Set(); }
+  cur = r; if (!keepFactor) factor = 1;
   curPhotos = (await DB.get("photos", r.id)) || []; curIdx = 0;
   if (r.src === "claude" && !S.seen.has(r.id)) { S.seen.add(r.id); DB.put("kv", [...S.seen], "seen"); }
   drawRecipe();
@@ -269,7 +274,7 @@ function drawRecipe(){
     <button class="round light ${fav ? "fav-on" : ""}" data-act="fav" aria-label="${fav ? "Retirer des favoris" : "Ajouter aux favoris"}">${fav ? "♥" : "♡"}</button>
     <button class="round light" data-act="edit" aria-label="Modifier">✎</button></div>
   <div class="d-top">
-    <div><div class="d-art">${art(r)}${photo ? `<img src="${photo}" alt="Photo : ${esc(r.t)}">` : ""}</div>
+    <div><div class="d-art">${art(r)}${photo ? `<img src="${photo}" alt="Photo : ${esc(r.t)}" onerror="this.remove()">` : ""}</div>
       ${curPhotos.length > 1 ? `<div class="gal">${curPhotos.map((p,i) => `<button data-act="ph" data-i="${i}" class="${i===curIdx?"on":""}" aria-label="Photo ${i+1}"><img src="${p}" alt=""></button>`).join("")}</div>` : ""}
     </div>
     <div class="d-head">
@@ -290,7 +295,7 @@ function drawRecipe(){
       <div class="actions">
         <label class="btn ghost">📷 ${curPhotos.length ? "Ajouter une photo" : "Ajouter ma photo"}<input type="file" accept="image/*" data-act="addphoto" multiple></label>
         ${ownPhoto ? `<button class="btn ghost" data-act="rmphoto">Retirer cette photo</button>` : ""}
-        <button class="btn" data-act="wake">💡 Écran allumé</button>
+        <button class="btn ${wake ? "wake-on" : ""}" data-act="wake">💡 Écran allumé</button>
         <button class="btn" data-act="share">↗ Partager</button>
       </div>
     </div>
@@ -300,12 +305,12 @@ function drawRecipe(){
       ${kitCodes.length ? `<div class="kit"><h3>Accessoires</h3>${kitCodes.map(x => `<span class="tool t-${x}">${esc(KIT[x])}</span>`).join("")}<span class="tool t-S">${esc(KIT.S || "🥄 Spatule")}</span></div>` : ""}
       <h3>Ingrédients</h3>
       ${n ? `<div class="portions" style="margin-bottom:10px"><button data-act="less" aria-label="Moins">−</button><b>${Math.round(n*k*10)/10} ${esc(String(r.pour).replace(/^[^\d]*\d+\s*/, "") || "pers.")}</b><button data-act="more" aria-label="Plus">+</button></div>` : ""}
-      <ul class="ing">${r.ing.map((x,i) => `<li><label><input type="checkbox"><span>${esc(scaleTxt(x, k))}</span></label></li>`).join("")}</ul>
+      <ul class="ing">${r.ing.map((x,i) => `<li><label><input type="checkbox" data-ing="${i}" ${chk.has(i) ? "checked" : ""}><span>${esc(scaleTxt(x, k))}</span></label></li>`).join("")}</ul>
     </div>
     <div>
       <h3>Préparation</h3>
       ${k !== 1 ? `<p class="help" style="margin:0 0 12px">Quantités recalculées : les temps du robot restent indicatifs, surveillez la cuisson.</p>` : ""}
-      <ol class="steps">${r.st.map((x,i) => { const s = stepSecs(x), a = (r.ac || "")[i]; return `<li>${a && TOOLS[a] ? `<span class="tool t-${a}">${esc(TOOLS[a])}</span>` : ""}${chipsTxt(x)}${s ? `<br><button class="timer" data-s="${s}">▶ Minuteur ${fmtS(s)}</button>` : ""}</li>`; }).join("")}</ol>
+      <ol class="steps">${r.st.map((x,i) => { const s = stepSecs(x), a = (r.ac || "")[i]; return `<li data-st="${i}" class="${doneSt.has(i) ? "done" : ""}">${a && TOOLS[a] ? `<span class="tool t-${a}">${esc(TOOLS[a])}</span>` : ""}${chipsTxt(x)}${s ? `<br>${timerBtn(i, s)}` : ""}</li>`; }).join("")}</ol>
       ${r.tip ? `<p class="astuce"><strong>L'astuce :</strong> ${esc(r.tip)}</p>` : ""}
       <div class="note-box"><strong>📝 Mes notes</strong><textarea data-act="note" placeholder="Ex. : un peu moins de sel la prochaine fois…">${esc(S.notes[r.id] || "")}</textarea></div>
     </div>
@@ -314,11 +319,11 @@ function drawRecipe(){
 $("#detail").addEventListener("click", async e => {
   const b = e.target.closest("[data-act]");
   const tm = e.target.closest(".timer");
-  if (tm) return startTimer(tm);
-  const li = e.target.closest(".steps li"); if (li && !b) { li.classList.toggle("done"); return; }
+  if (tm) return startTimer(+tm.dataset.i, +tm.dataset.s);
+  const li = e.target.closest(".steps li"); if (li && !b) { const i = +li.dataset.st; doneSt.has(i) ? doneSt.delete(i) : doneSt.add(i); li.classList.toggle("done", doneSt.has(i)); return; }
   if (!b) return;
   const act = b.dataset.act;
-  if (act === "close") closeSheet();
+  if (act === "close") { if (Object.values(TS).some(t => t.end) && !confirm("Un minuteur est en cours. Fermer la recette quand même ?")) return; closeSheet(); }
   else if (act === "fav") { S.favs.has(cur.id) ? S.favs.delete(cur.id) : S.favs.add(cur.id); await DB.put("kv", [...S.favs], "favs"); markDirty("favs"); drawRecipe(); renderMain(); toast(S.favs.has(cur.id) ? "Ajoutée aux favoris ♥" : "Retirée des favoris"); }
   else if (act === "edit") openEditor(cur);
   else if (act === "ph") { curIdx = +b.dataset.i; drawRecipe(); }
@@ -328,6 +333,7 @@ $("#detail").addEventListener("click", async e => {
   else if (act === "share") shareRecipe(cur);
 });
 $("#detail").addEventListener("change", async e => {
+  if (e.target.dataset.ing !== undefined) { const i = +e.target.dataset.ing; e.target.checked ? chk.add(i) : chk.delete(i); return; }
   if (e.target.dataset.act === "addphoto" && e.target.files.length) {
     toast("Ajout de la photo…");
     for (const f of e.target.files) curPhotos.push(await resizeImg(f, 1400, .82));
@@ -362,28 +368,43 @@ function beep(){
   try { actx = actx || new (window.AudioContext || window.webkitAudioContext)(); [0, .35, .7].forEach(t => { const o = actx.createOscillator(), g = actx.createGain(); o.frequency.value = 880; o.connect(g); g.connect(actx.destination); g.gain.setValueAtTime(.25, actx.currentTime + t); g.gain.exponentialRampToValueAtTime(.001, actx.currentTime + t + .3); o.start(actx.currentTime + t); o.stop(actx.currentTime + t + .3); }); } catch (e) {}
   try { navigator.vibrate && navigator.vibrate([300, 150, 300, 150, 300]); } catch (e) {}
 }
-function startTimer(t){
-  try { actx = actx || new (window.AudioContext || window.webkitAudioContext)(); actx.resume(); } catch (e) {}
-  if (t.classList.contains("run")) { clearInterval(+t.dataset.iv); t.classList.remove("run"); t.textContent = "▶ Reprendre " + fmtS(+t.dataset.left); return; }
-  let left = +(t.dataset.left || t.dataset.s); if (left <= 0) left = +t.dataset.s;
-  const end = Date.now() + left * 1000;
-  t.classList.remove("ok"); t.classList.add("run"); t.textContent = "⏸ " + fmtS(left);
-  const iv = setInterval(() => {
-    left = Math.max(0, Math.round((end - Date.now()) / 1000)); t.dataset.left = left; t.textContent = "⏸ " + fmtS(left);
-    if (left <= 0) { clearInterval(iv); t.classList.remove("run"); t.classList.add("ok"); t.textContent = "✓ C'est prêt !"; t.dataset.left = 0; beep(); toast("⏰ Minuteur terminé : " + cur.t); }
-  }, 500);
-  t.dataset.iv = iv; timers.push(iv);
+function timerBtn(i, s){
+  const t = TS[i];
+  if (!t) return `<button class="timer" data-i="${i}" data-s="${s}">▶ Minuteur ${fmtS(s)}</button>`;
+  if (t.ok) return `<button class="timer ok" data-i="${i}" data-s="${s}">✓ C'est prêt ! (relancer)</button>`;
+  if (t.end) return `<button class="timer run" data-i="${i}" data-s="${s}">⏸ ${fmtS(Math.max(0, Math.round((t.end - Date.now()) / 1000)))}</button>`;
+  return `<button class="timer" data-i="${i}" data-s="${s}">▶ Reprendre ${fmtS(t.left)}</button>`;
 }
-function clearTimers(){ timers.forEach(clearInterval); timers = []; }
+function startTimer(i, s){
+  try { actx = actx || new (window.AudioContext || window.webkitAudioContext)(); actx.resume(); } catch (e) {}
+  const t = TS[i];
+  if (t && t.end) TS[i] = {left: Math.max(1, Math.round((t.end - Date.now()) / 1000))};      // pause
+  else TS[i] = {end: Date.now() + ((t && !t.ok && t.left) || s) * 1000};                      // départ / reprise / relance
+  paintTimers();
+  if (!tick) tick = setInterval(paintTimers, 500);
+}
+function paintTimers(){
+  let running = false;
+  for (const [i, t] of Object.entries(TS)) {
+    if (t.end && t.end <= Date.now()) { TS[i] = {ok: true}; beep(); toast("⏰ Minuteur terminé : " + (cur ? cur.t : "")); }
+    if (TS[i].end) running = true;
+    const btn = document.querySelector(`#detail .timer[data-i="${i}"]`);
+    if (btn) btn.outerHTML = timerBtn(i, +btn.dataset.s);
+  }
+  if (!running && tick) { clearInterval(tick); tick = null; }
+}
+function clearTimers(){ TS = {}; if (tick) { clearInterval(tick); tick = null; } }
 
 /* Écran toujours allumé */
 let wake = null;
 async function toggleWake(b){
-  if (wake) { releaseWake(); b.classList.remove("wake-on"); toast("L'écran peut de nouveau se mettre en veille"); return; }
-  try { wake = await navigator.wakeLock.request("screen"); b.classList.add("wake-on"); toast("L'écran reste allumé pendant la recette 💡"); wake.addEventListener("release", () => { wake = null; }); }
+  if (wantWake) { releaseWake(); b.classList.remove("wake-on"); toast("L'écran peut de nouveau se mettre en veille"); return; }
+  try { await acquireWake(); b.classList.add("wake-on"); toast("L'écran reste allumé pendant la recette 💡"); }
   catch (e) { toast("Votre appareil ne permet pas de garder l'écran allumé"); }
 }
-function releaseWake(){ if (wake) { wake.release().catch(() => {}); wake = null; } }
+let wantWake = false;
+async function acquireWake(){ wantWake = true; const w = await navigator.wakeLock.request("screen"); wake = w; w.addEventListener("release", () => { if (wake === w) wake = null; }); }
+function releaseWake(){ wantWake = false; if (wake) { const w = wake; wake = null; w.release().catch(() => {}); } }
 
 function recipeText(r){
   return `${r.t}\n${r.intro ? r.intro + "\n" : ""}\nPour : ${r.pour} · ${r.time || ""} · ${r.lvl}\n\nIngrédients :\n${r.ing.map(x => "- " + x).join("\n")}\n\nÉtapes :\n${r.st.map((x,i) => `${i+1}. ${x.replace(/\{([^}]+)\}/g, (m, y) => "[" + y.split("|").join(" · ") + "]")}`).join("\n")}${r.tip ? "\n\nAstuce : " + r.tip : ""}\n\n— Ça mijote au robot`;
@@ -714,7 +735,7 @@ $("#main").addEventListener("click", e => { const c = e.target.closest(".card");
 $("#q").addEventListener("input", e => { S.q = e.target.value.trim(); renderMain(); });
 $("#btn-sync").addEventListener("click", () => syncClaude(true));
 document.addEventListener("keydown", e => { if (e.key === "Escape" && stack.length) closeSheet(); });
-document.addEventListener("visibilitychange", async () => { if (document.visibilityState === "visible" && wake === null && document.querySelector(".btn.wake-on")) { try { wake = await navigator.wakeLock.request("screen"); } catch (e) {} } });
+document.addEventListener("visibilitychange", async () => { if (document.visibilityState === "visible" && wantWake && !wake) { try { await acquireWake(); } catch (e) {} } });
 
 let installEvt = null;
 window.addEventListener("beforeinstallprompt", e => { e.preventDefault(); installEvt = e; });

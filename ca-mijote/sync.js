@@ -191,7 +191,7 @@ window.Sync = (() => {
   /* ---- carte dans « Plus » ---- */
   function ago(t){ if (!t) return "jamais"; const s = Math.round((Date.now() - t) / 1000); if (s < 60) return "à l'instant"; if (s < 3600) return "il y a " + Math.round(s / 60) + " min"; if (s < 86400) return "il y a " + Math.round(s / 3600) + " h"; return "le " + new Date(t).toLocaleDateString("fr-FR"); }
   function card(){
-    if (!ready()) return `<div class="card-box" id="sync-card"><h3>🔄 Synchroniser mes appareils</h3><p>La synchronisation n'est pas encore configurée sur cette appli.</p></div>`;
+    if (!ready()) return "";
     if (!st.code) return `<div class="card-box" id="sync-card"><h3>🔄 Synchroniser tablette et téléphone</h3>
       <p>Vos photos, vos recettes, vos favoris et vos notes apparaissent automatiquement sur tous vos appareils.</p>
       <ol class="steps-n"><li>Sur le <b>premier appareil</b> (celui qui a vos photos), touchez « Activer ».</li><li>Touchez ensuite « Relier un autre appareil » et envoyez-vous le lien.</li><li>Ouvrez ce lien sur l'autre appareil, puis ouvrez l'appli installée : c'est fait.</li></ol>
