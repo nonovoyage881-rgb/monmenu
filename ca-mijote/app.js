@@ -212,7 +212,7 @@ const render = () => { renderChips(); renderMain(); };
 
 /* ---------- Pile de fenêtres (le bouton retour Android les ferme) ---------- */
 const stack = [];
-function openSheet(el){ el.hidden = false; el.scrollTop = 0; document.body.style.overflow = "hidden"; stack.push(el); history.pushState({sheet: stack.length}, ""); }
+function openSheet(el){ el.style.zIndex = 30 + stack.length; el.hidden = false; el.scrollTop = 0; document.body.style.overflow = "hidden"; stack.push(el); history.pushState({sheet: stack.length}, ""); }
 function hideTop(){ const el = stack.pop(); if (!el) return; el.hidden = true; if (el.id === "detail") { clearTimers(); releaseWake(); } if (!stack.length) document.body.style.overflow = ""; }
 let waiters = [];
 function goBack(n){
@@ -534,8 +534,12 @@ function parseOne(txt){
 function openImport(){
   const P = $("#panel");
   P.innerHTML = `<div class="wrap">
-  <div class="sheet-bar"><button class="round" data-act="close" aria-label="Fermer">✕</button><h2>Ajouter des recettes avec Claude</h2></div>
+  <div class="sheet-bar"><button class="round" data-act="close" aria-label="Fermer">✕</button><h2>Importer</h2></div>
   <div class="form">
+    <div class="card-box"><h3>📷 Ajouter des photos en lot</h3>
+      <p>Choisissez plusieurs photos d'un coup dans votre galerie, puis indiquez pour chacune la recette qui va avec.</p>
+      <label class="btn primary">📷 Choisir mes photos<input type="file" accept="image/*" multiple data-act="bulk"></label>
+    </div>
     <div class="card-box"><h3>✨ Automatique</h3>
       <p>Demandez à Claude, dans Claude Code : <em>« Ajoute la recette de la tartiflette à mon appli Ça mijote »</em>. Claude l'ajoute au fichier de l'appli en ligne : elle apparaît ici toute seule au prochain lancement (ou en touchant ⟳ en haut).</p>
       <button class="btn dark" data-act="sync">⟳ Chercher les nouvelles recettes maintenant</button>
@@ -572,6 +576,11 @@ function openPlus(){
       `<p>Sur Android : dans Chrome, touchez le menu <b>⋮</b> puis <b>« Installer l'application »</b> ou <b>« Ajouter à l'écran d'accueil »</b>. Si l'appli est déjà installée, tout est bon.</p>`}
     </div>
     ${window.Sync ? window.Sync.card() : ""}
+    <div class="card-box"><h3>📷 Ajouter des photos en lot</h3>
+      <p>Choisissez plusieurs photos d'un coup dans votre galerie, puis indiquez pour chacune la recette qui va avec.</p>
+      <label class="btn primary">📷 Choisir mes photos<input type="file" accept="image/*" multiple data-act="bulk"></label>
+    </div>
+
     <div class="card-box"><h3>💾 Sauvegarder mes recettes et photos</h3>
       <p>Vos ${mineN} recette(s), photos, favoris et notes sont enregistrés sur cet appareil uniquement. Faites une sauvegarde de temps en temps, ou pour les transférer sur une tablette.</p>
       <div class="actions"><button class="btn dark" data-act="export">⬇ Exporter une sauvegarde</button><label class="btn">⬆ Restaurer une sauvegarde<input type="file" accept=".json,application/json" data-act="restore"></label></div>
@@ -613,7 +622,62 @@ $("#panel").addEventListener("click", async e => {
   else if (a === "export") exportBackup();
   else if (a === "install" && installEvt) { installEvt.prompt(); installEvt = null; }
 });
-$("#panel").addEventListener("change", e => { if (e.target.dataset.act === "restore" && e.target.files[0]) restoreBackup(e.target.files[0]); });
+$("#panel").addEventListener("change", e => {
+  if (e.target.dataset.act === "restore" && e.target.files[0]) restoreBackup(e.target.files[0]);
+  if (e.target.dataset.act === "bulk" && e.target.files.length) { openBulk([...e.target.files]); e.target.value = ""; }
+});
+
+/* ---------- Photos en lot ---------- */
+let bulk = [];
+function guessRecipe(name){
+  const w = norm(name.replace(/\.[a-z0-9]+$/i, "")).split(/[^a-z0-9]+/).filter(x => x.length > 3 && !/^(img|dsc|photo|image|pxl|\d+)$/.test(x));
+  if (!w.length) return "";
+  let best = "", score = 0;
+  for (const r of ALL) { const t = norm(r.t); const n = w.filter(x => t.includes(x)).length; if (n > score) { score = n; best = r.id; } }
+  return best;
+}
+function recipeOptions(sel){
+  return `<option value="">— Choisir la recette —</option>` + ORDER.map(k => {
+    const l = ALL.filter(r => r.c === k).sort((a, b) => a.t.localeCompare(b.t, "fr"));
+    return l.length ? `<optgroup label="${esc(CATS[k].name)}">${l.map(r => `<option value="${esc(r.id)}" ${r.id === sel ? "selected" : ""}>${esc(r.t)}</option>`).join("")}</optgroup>` : "";
+  }).join("");
+}
+function openBulk(files){
+  bulk.forEach(b => URL.revokeObjectURL(b.url));
+  bulk = files.map(f => ({file: f, url: URL.createObjectURL(f), rid: guessRecipe(f.name)}));
+  const X = $("#editor");
+  X.className = "sheet";
+  X.innerHTML = `<div class="wrap">
+  <div class="sheet-bar"><button class="round" data-act="close" aria-label="Annuler">✕</button><h2>${bulk.length} photo${bulk.length > 1 ? "s" : ""}</h2><button class="btn primary" data-bulk="save">Enregistrer</button></div>
+  <p class="help" style="margin:0 0 14px">Choisissez la recette de chaque photo. Les photos sans recette sont ignorées. Astuce : si plusieurs photos se suivent pour le même plat, utilisez « Même recette que la précédente ».</p>
+  <div class="grid" id="bulk-grid">${bulk.map((b, i) => `<div class="card-box" style="padding:10px;gap:8px">
+    <div style="aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:var(--soft)"><img src="${b.url}" alt="" style="width:100%;height:100%;object-fit:cover" loading="lazy"></div>
+    <select data-bulk-i="${i}" style="width:100%;border:2px solid var(--line);border-radius:12px;padding:8px;font-size:15px;background:#fff">${recipeOptions(b.rid)}</select>
+    ${i ? `<button class="btn" data-bulk="same" data-i="${i}" style="font-size:13px;padding:6px 10px">↑ Même recette que la précédente</button>` : ""}
+  </div>`).join("")}</div>
+  <div style="padding:20px 0"><button class="btn primary" data-bulk="save" style="width:100%">Enregistrer les photos</button></div></div>`;
+  openSheet(X);
+}
+$("#editor").addEventListener("change", e => { const i = e.target.dataset.bulkI; if (i !== undefined) bulk[+i].rid = e.target.value; });
+$("#editor").addEventListener("click", async e => {
+  const b = e.target.closest("[data-bulk]"); if (!b) return;
+  if (b.dataset.bulk === "same") { const i = +b.dataset.i; bulk[i].rid = bulk[i - 1].rid; const sel = document.querySelector(`[data-bulk-i="${i}"]`); if (sel) sel.value = bulk[i].rid; return; }
+  if (b.dataset.bulk !== "save" || b.disabled) return;
+  const todo = bulk.filter(x => x.rid);
+  if (!todo.length) { toast("Choisissez au moins une recette"); return; }
+  document.querySelectorAll('[data-bulk="save"]').forEach(x => { x.disabled = true; });
+  const by = {};
+  let n = 0;
+  for (const x of todo) {
+    toast(`Enregistrement… ${++n}/${todo.length}`);
+    try { (by[x.rid] = by[x.rid] || []).push(await resizeImg(x.file, 1400, .82)); } catch (er) {}
+  }
+  for (const [rid, imgs] of Object.entries(by)) { const list = (await DB.get("photos", rid)) || []; await savePhotos(rid, list.concat(imgs)); }
+  bulk.forEach(x => URL.revokeObjectURL(x.url)); bulk = [];
+  await closeAll(); render();
+  const k = Object.keys(by).length;
+  toast(`${n} photo${n > 1 ? "s" : ""} ajoutée${n > 1 ? "s" : ""} à ${k} recette${k > 1 ? "s" : ""} ✔`);
+});
 
 /* ---------- Recettes ajoutées par Claude (fichier ajouts.json en ligne) ---------- */
 async function syncClaude(manual){
