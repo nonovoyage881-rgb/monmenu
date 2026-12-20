@@ -204,5 +204,10 @@ window.CREDITS={
 "a": "Ocdp",
 "l": "CC0",
 "u": "https://commons.wikimedia.org/wiki/File:Flour_Tortillas_001.jpg"
+},
+"c-riz-espagnole": {
+"a": "Kobako",
+"l": "CC BY-SA 2.5",
+"u": "https://commons.wikimedia.org/wiki/File:Arroz-con-Pollo.jpg"
 }
 };

@@ -1,5 +1,5 @@
 {
- "version": 2,
+ "version": 3,
  "maj": "2026-12-20",
  "recettes": [
   {
@@ -292,6 +292,54 @@
    ],
    "ac": "LLLFFHHHHHH",
    "tip": "Variantes : remplacez la garniture par de la crème de marrons, de la confiture de framboises ou du Nutella, et gardez la ganache pour le dessus. La bûche se prépare la veille et se congèle très bien, sans le sucre glace (1 mois ; décongelez-la 6 h au réfrigérateur)."
+  },
+  {
+   "id": "c-riz-espagnole",
+   "t": "Riz à l'espagnole au poulet",
+   "c": "plat",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 30,
+   "rest": 0,
+   "temp": "Feu vif puis doux",
+   "kcal": "520 kcal / part",
+   "intro": "Un plat complet en une seule cocotte, parfumé au paprika, qui se prépare à l'avance et se réchauffe en 3 minutes. À préparer mardi pendant la séance d'avance ; jeudi midi, chacun réchauffe sa boîte.",
+   "art": {
+    "k": "dish",
+    "base": "#e0a23a",
+    "swirl": "#c8452c",
+    "g": [
+     "#7fae4a",
+     "#f3d27a"
+    ]
+   },
+   "ing": [
+    "500 g de hauts de cuisse de poulet désossés, sans peau",
+    "220 g de riz",
+    "300 g de petits pois surgelés",
+    "1 poivron",
+    "1 oignon",
+    "1 gousse d'ail",
+    "2 c. à café de paprika",
+    "1 boîte de tomates concassées (400 g)",
+    "500 ml d'eau chaude + 1 cube de bouillon",
+    "1 c. à café d'huile",
+    "Sel"
+   ],
+   "st": [
+    "Dans une cocotte ou une sauteuse, chauffez l'huile à feu vif. Faites dorer le poulet coupé en morceaux et salez-le. {6 min}",
+    "Ajoutez l'oignon, le poivron en dés et l'ail. {3 min}",
+    "Ajoutez le paprika et le riz (non rincé) et remuez : le riz devient nacré. {1 min}",
+    "Ajoutez les tomates, l'eau chaude et le cube de bouillon. Couvrez et laissez cuire à feu doux sans remuer. {15 min}",
+    "Ajoutez les petits pois, mélangez et couvrez encore : le riz est tendre, le liquide absorbé et le poulet blanc à cœur. {5 min}",
+    "Répartissez dans 4 boîtes, laissez tiédir 30 min maximum, puis mettez au réfrigérateur.",
+    "Pour servir : ajoutez 1 c. à soupe d'eau sur le riz et réchauffez au micro-ondes, couvercle entrouvert, en mélangeant à mi-temps, jusqu'à ce que ce soit bien chaud à cœur. {3 min}"
+   ],
+   "ac": "HHHHHHH",
+   "acc": "Petits pois et poivron dans le riz",
+   "tip": "La cuillère d'eau ajoutée avant de réchauffer garde le riz moelleux. Les boîtes se gardent 3 jours au réfrigérateur.",
+   "img": "photos/c-riz-espagnole.jpg"
   }
  ],
  "retirees": [
