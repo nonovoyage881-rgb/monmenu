@@ -1,6 +1,6 @@
 {
- "version": 1,
- "maj": "2026-12-09",
+ "version": 2,
+ "maj": "2026-12-20",
  "recettes": [
   {
    "id": "c-briochettes",
@@ -243,6 +243,55 @@
     "Attendez 10 min avant de les démouler : ils sont très friables à chaud."
    ],
    "tip": "Sans moules, ils s'étalent un peu mais restent délicieux. Ajoutez une pincée de fleur de sel sur la dorure pour un goût encore plus breton. Ils se gardent 10 jours dans une boîte en fer."
+  },
+  {
+   "id": "c-buche-noel",
+   "t": "Bûche de Noël au chocolat",
+   "c": "noel",
+   "pour": "8 parts",
+   "lvl": "Facile",
+   "prep": 30,
+   "cook": 25,
+   "rest": 80,
+   "temp": "Four 200 °C",
+   "kcal": "390 kcal / part",
+   "intro": "Un biscuit roulé tout léger, une ganache au chocolat qui sert à la fois de garniture et de glaçage : la bûche classique, sans stress.",
+   "art": {
+    "k": "cake",
+    "base": "#4a2c17",
+    "swirl": "#6b4226",
+    "g": [
+     "#f5f0e6"
+    ],
+    "sugar": true
+   },
+   "ing": [
+    "4 œufs à température ambiante",
+    "100 g de sucre",
+    "1 sachet de sucre vanillé",
+    "80 g de farine",
+    "20 g de cacao en poudre non sucré",
+    "1 pincée de sel",
+    "Ganache : 200 g de chocolat noir pâtissier",
+    "Ganache : 200 g de crème liquide entière",
+    "Ganache : 30 g de beurre",
+    "Déco : sucre glace, cacao, petits sujets de Noël (facultatif)"
+   ],
+   "st": [
+    "Ganache : mettez le chocolat en morceaux dans le bol et mixez. {10 s|vit. 8}",
+    "Ajoutez la crème et faites fondre. {4 min|50 °C|vit. 2}",
+    "Ajoutez le beurre et mélangez jusqu'à obtenir une ganache lisse et brillante. {20 s|vit. 3} Versez-la dans un saladier et laissez-la refroidir à température ambiante, environ 1 h, jusqu'à ce qu'elle soit tartinable. Lavez et séchez bien le bol.",
+    "Biscuit : préchauffez le four à 200 °C. Mettez le fouet, puis les œufs, le sucre, le sucre vanillé et le sel. Fouettez à chaud. {8 min|37 °C|vit. 4}",
+    "Continuez à fouetter sans chauffer : le mélange doit tripler de volume et former un ruban. {4 min|vit. 4}",
+    "Tamisez la farine et le cacao au-dessus du bol et incorporez-les délicatement à la spatule, en soulevant la pâte, pour ne pas la faire retomber.",
+    "Étalez la pâte sur une plaque (30 × 40 cm) recouverte de papier cuisson, en couche régulière, et faites cuire. Le biscuit doit rester souple. {9 min|four 200 °C}",
+    "À la sortie du four, retournez le biscuit sur un torchon propre légèrement humide, retirez le papier et roulez-le aussitôt avec le torchon. Laissez-le refroidir roulé. {20 min}",
+    "Déroulez le biscuit, étalez un tiers de la ganache dessus et roulez-le bien serré, sans le torchon.",
+    "Couvrez la bûche avec le reste de la ganache et striez-la à la fourchette pour imiter l'écorce. Coupez les extrémités en biais et posez un morceau sur le dessus pour faire une branche.",
+    "Réservez au frais au moins 1 h. Juste avant de servir, saupoudrez d'un peu de sucre glace (la « neige ») et décorez."
+   ],
+   "ac": "LLLFFHHHHHH",
+   "tip": "Variantes : remplacez la garniture par de la crème de marrons, de la confiture de framboises ou du Nutella, et gardez la ganache pour le dessus. La bûche se prépare la veille et se congèle très bien, sans le sucre glace (1 mois ; décongelez-la 6 h au réfrigérateur)."
   }
  ],
  "retirees": [
