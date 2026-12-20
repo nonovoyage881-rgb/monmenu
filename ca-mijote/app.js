@@ -275,6 +275,7 @@ function drawRecipe(){
     <button class="round light" data-act="edit" aria-label="Modifier">✎</button></div>
   <div class="d-top">
     <div><div class="d-art">${art(r)}${photo ? `<img src="${photo}" alt="Photo : ${esc(r.t)}" onerror="this.remove()">` : ""}</div>
+      ${!ownPhoto && photo && (window.CREDITS||{})[r.id] ? `<p class="credit">Photo : ${esc(CREDITS[r.id].a)} · <a href="${esc(CREDITS[r.id].u)}" target="_blank" rel="noopener">${esc(CREDITS[r.id].l)}</a></p>` : ""}
       ${curPhotos.length > 1 ? `<div class="gal">${curPhotos.map((p,i) => `<button data-act="ph" data-i="${i}" class="${i===curIdx?"on":""}" aria-label="Photo ${i+1}"><img src="${p}" alt=""></button>`).join("")}</div>` : ""}
     </div>
     <div class="d-head">
@@ -607,7 +608,8 @@ function openPlus(){
       <div class="actions"><button class="btn dark" data-act="export">⬇ Exporter une sauvegarde</button><label class="btn">⬆ Restaurer une sauvegarde<input type="file" accept=".json,application/json" data-act="restore"></label></div>
     </div>
     <div class="card-box"><h3>ℹ️ À propos</h3>
-      <p>${S.ebook.length} recettes de l'ebook, ${S.claude.length} ajoutée(s) par Claude, ${mineN} à vous. Application gratuite, sans compte ni publicité. Photos des recettes : Unsplash (licence Unsplash). Elle fonctionne hors connexion une fois ouverte.</p>
+      <p>${S.ebook.length} recettes de l'ebook, ${S.claude.length} ajoutée(s) par Claude, ${mineN} à vous. Application gratuite, sans compte ni publicité. Photos des recettes : Unsplash (licence Unsplash) et Wikimedia Commons (licences libres, photos recadrées). Elle fonctionne hors connexion une fois ouverte.</p>
+      <details class="credits"><summary>Crédits des photos</summary><ul>${Object.entries(window.CREDITS||{}).map(([id,c]) => { const r = ALL.find(x => x.id === id); return r ? `<li>${esc(r.t)} : ${esc(c.a)}, <a href="${esc(c.u)}" target="_blank" rel="noopener">${esc(c.l)}</a></li>` : ""; }).join("")}</ul></details>
     </div>
   </div></div>`;
   openSheet(P);

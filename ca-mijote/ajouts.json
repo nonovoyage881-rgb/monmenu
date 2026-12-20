@@ -1,251 +1,253 @@
 {
-  "version": 1,
-  "maj": "2026-12-09",
-  "recettes": [
-    {
-      "id": "c-briochettes",
-      "t": "Petites brioches ultra moelleuses",
-      "c": "boulange",
-      "pour": "12 brioches",
-      "lvl": "Moyen",
-      "prep": 25,
-      "cook": 17,
-      "rest": 150,
-      "temp": "Robot 37 °C + four 180 °C",
-      "kcal": "225 kcal / brioche",
-      "intro": "Des briochettes dorées, filantes et parfumées, qui restent moelleuses deux jours grâce à une pâte riche en beurre et bien pétrie.",
-      "art": {
-        "k": "buns",
-        "base": "#e0a040",
-        "swirl": "#f7d58c",
-        "g": [
-          "#fffaf0"
-        ]
-      },
-      "ing": [
-        "120 ml de lait entier",
-        "10 g de levure boulangère fraîche (ou 4 g de levure sèche)",
-        "60 g de sucre",
-        "2 œufs à température ambiante",
-        "400 g de farine T45",
-        "6 g de sel",
-        "100 g de beurre mou en morceaux",
-        "1 c. à s. d'eau de fleur d'oranger (facultatif)",
-        "1 jaune d'œuf + 1 c. à s. de lait (dorure)",
-        "Sucre perlé (facultatif)"
-      ],
-      "st": [
-        "Mettez le lait, le sucre et la levure émiettée dans le bol. Tiédissez {2 min|37 °C|vit. 2}.",
-        "Ajoutez les œufs, la farine, le sel et la fleur d'oranger. Pétrissez {3 min|mode pétrin}.",
-        "Ajoutez le beurre en 3 fois par l'ouverture du couvercle, puis pétrissez {5 min|mode pétrin}. La pâte doit être souple, brillante et un peu collante : n'ajoutez pas de farine.",
-        "Mettez la pâte dans un saladier légèrement beurré, couvrez et laissez doubler dans un endroit tiède. {90 min|pousse}",
-        "Dégazez la pâte, divisez-la en 12 pâtons d'environ 55 g et façonnez des boules bien serrées. Posez-les dans des moules à muffins beurrés ou sur une plaque, espacées de 3 cm. Laissez gonfler sous un torchon. {60 min|pousse}",
-        "Préchauffez le four à 180 °C. Dorez délicatement au jaune d'œuf battu avec le lait, parsemez de sucre perlé et enfournez. {15 min|four 180 °C}",
-        "Laissez tiédir 10 min sous un torchon, puis rangez-les encore tièdes dans un sac congélation fermé : c'est le secret pour qu'elles restent moelleuses."
-      ],
-      "tip": "Pour encore plus de goût, faites la première pousse une nuit au réfrigérateur. Sans mode pétrin : vitesse 4 en sens inverse. Congélation des brioches cuites : laissez-les refroidir complètement, mettez-les dans un sac congélation sans air (2 mois). Décongelez 1 à 2 h à température ambiante dans le sac fermé, puis 5 min au four à 160 °C pour l'effet sortie du four (ou 15 à 20 s au micro-ondes, à manger aussitôt). Congélation de la pâte crue : congelez les boules façonnées avant la 2e pousse, 2 h sur une plaque puis en sac (1 mois). La veille, décongelez-les une nuit au réfrigérateur dans les moules, laissez pousser 1 h 30 à 2 h au tiède, dorez et faites cuire. Jamais au réfrigérateur une fois cuites : c'est ce qui les rassit le plus vite."
-    },
-    {
-      "id": "c-boules-neige",
-      "t": "Boules de neige aux amandes",
-      "c": "noel",
-      "pour": "24 biscuits",
-      "lvl": "Très facile",
-      "prep": 15,
-      "cook": 13,
-      "rest": 0,
-      "temp": "Four 170 °C",
-      "kcal": "100 kcal / biscuit",
-      "intro": "Fondantes, sablées et poudrées de sucre glace : elles fondent dans la bouche, sans moule ni rouleau.",
-      "art": {
-        "k": "plate",
-        "base": "#fbf6ea",
-        "swirl": null,
-        "g": [
-          "#ffffff",
-          "#f1e6cf"
-        ],
-        "cookie": true
-      },
-      "ing": [
-        "125 g de beurre mou en morceaux",
-        "50 g de sucre glace + 60 g pour l'enrobage",
-        "1 sachet de sucre vanillé",
-        "100 g de poudre d'amandes",
-        "150 g de farine",
-        "1 pincée de sel"
-      ],
-      "st": [
-        "Préchauffez le four à 170 °C. Mettez le beurre, 50 g de sucre glace et le sucre vanillé dans le bol. Mélangez {30 s|vit. 4}.",
-        "Ajoutez la poudre d'amandes, la farine et le sel. Mélangez {20 s|vit. 4} jusqu'à ce que la pâte forme des miettes qui se tiennent.",
-        "Formez 24 boules de la taille d'une noix (environ 18 g) et posez-les sur une plaque recouverte de papier cuisson.",
-        "Faites cuire : elles doivent rester pâles, juste blondes dessous. {13 min|four 170 °C}",
-        "Laissez tiédir 5 min, roulez-les dans le sucre glace, puis roulez-les une seconde fois une fois froides."
-      ],
-      "tip": "Remplacez la poudre d'amandes par des noisettes en poudre pour un goût plus grillé. Elles se gardent 2 semaines dans une boîte en fer."
-    },
-    {
-      "id": "c-cannelle-sucre",
-      "t": "Biscuits moelleux cannelle-sucre",
-      "c": "noel",
-      "pour": "20 biscuits",
-      "lvl": "Très facile",
-      "prep": 10,
-      "cook": 10,
-      "rest": 0,
-      "temp": "Four 180 °C",
-      "kcal": "115 kcal / biscuit",
-      "intro": "Moelleux au cœur, croustillants de sucre à la cannelle dehors : prêts en 20 minutes, sans repos ni rouleau.",
-      "art": {
-        "k": "plate",
-        "base": "#e3b06a",
-        "swirl": null,
-        "g": [
-          "#8a5a2b"
-        ],
-        "cookie": true
-      },
-      "ing": [
-        "115 g de beurre mou",
-        "150 g de sucre",
-        "1 œuf",
-        "1 c. à c. d'extrait de vanille",
-        "200 g de farine",
-        "1/2 c. à c. de bicarbonate (ou 1 c. à c. de levure chimique)",
-        "1 pincée de sel",
-        "2 c. à s. de sucre + 2 c. à c. de cannelle (enrobage)"
-      ],
-      "st": [
-        "Préchauffez le four à 180 °C. Mettez le beurre et le sucre dans le bol. Mélangez {30 s|vit. 4}.",
-        "Ajoutez l'œuf et la vanille. Mélangez {15 s|vit. 4}.",
-        "Ajoutez la farine, le bicarbonate et le sel. Mélangez {20 s|vit. 3}.",
-        "Mélangez le sucre et la cannelle dans une assiette. Formez 20 boules, roulez-les dedans et posez-les espacées de 5 cm sur une plaque recouverte de papier cuisson.",
-        "Faites cuire : ils doivent être encore pâles et mous au centre. {10 min|four 180 °C}",
-        "Laissez-les 5 min sur la plaque avant de les déplacer : ils finissent de prendre en refroidissant."
-      ],
-      "tip": "Ajoutez une pincée de muscade ou de gingembre à l'enrobage pour un parfum encore plus Noël."
-    },
-    {
-      "id": "c-tortillas",
-      "t": "Tortillas de blé pour fajitas",
-      "c": "boulange",
-      "pour": "8 tortillas",
-      "lvl": "Facile",
-      "prep": 20,
-      "cook": 12,
-      "rest": 20,
-      "temp": "Poêle très chaude, sans matière grasse",
-      "kcal": "175 kcal / tortilla",
-      "intro": "Souples, fines et bien meilleures que celles du commerce, pour les fajitas, les wraps ou les burritos.",
-      "art": {
-        "k": "plate",
-        "base": "#f3dfae",
-        "swirl": null,
-        "g": [
-          "#c98a3a"
-        ],
-        "naan": true
-      },
-      "ing": [
-        "300 g de farine T55",
-        "1 c. à c. de levure chimique",
-        "6 g de sel (1 c. à c.)",
-        "40 g d'huile neutre (ou 50 g de beurre mou)",
-        "170 ml d'eau tiède"
-      ],
-      "st": [
-        "Mettez la farine, la levure, le sel, l'huile et l'eau tiède dans le bol. Mélangez {20 s|vit. 4}.",
-        "Pétrissez {2 min|mode pétrin}. La pâte doit être lisse, souple et ne plus coller.",
-        "Formez une boule, couvrez-la d'un torchon ou d'un film et laissez-la reposer : le gluten se détend et la pâte s'étalera sans se rétracter. {20 min|repos}",
-        "Divisez en 8 boules d'environ 60 g. Sur le plan de travail légèrement fariné, étalez chacune au rouleau en un disque très fin d'environ 20 cm (1 à 2 mm).",
-        "Faites chauffer une grande poêle à feu vif, sans matière grasse. Faites cuire chaque tortilla 30 à 45 s par face : des bulles se forment et de petites taches dorées apparaissent. Ne la laissez pas plus longtemps, sinon elle devient cassante.",
-        "Empilez les tortillas au fur et à mesure dans un torchon propre, bien enveloppées : la vapeur les garde souples."
-      ],
-      "tip": "Elles se gardent 3 jours dans un sac fermé ou 2 mois au congélateur, séparées par du papier cuisson. Réchauffez-les 10 s par face à la poêle. Pour des tortillas complètes, remplacez 100 g de farine par de la farine complète et ajoutez 1 c. à s. d'eau."
-    },
-    {
-      "id": "c-zezettes",
-      "t": "Zézettes de Sète",
-      "c": "dessert",
-      "pour": "40 biscuits",
-      "lvl": "Facile",
-      "prep": 25,
-      "cook": 18,
-      "rest": 0,
-      "temp": "Four 180 °C",
-      "kcal": "105 kcal / biscuit",
-      "intro": "Le biscuit sétois en forme de navette, au vin blanc et à l'huile, croquant et enrobé de sucre. Sans beurre ni œuf.",
-      "art": {
-        "k": "plate",
-        "base": "#f0d9a0",
-        "swirl": null,
-        "g": [
-          "#ffffff"
-        ],
-        "cookie": true
-      },
-      "ing": [
-        "150 ml de vin blanc sec (ou muscat de Frontignan, plus parfumé)",
-        "150 ml d'huile neutre (tournesol) ou d'olive douce",
-        "200 g de sucre + 100 g pour l'enrobage",
-        "1 pincée de sel",
-        "500 g de farine"
-      ],
-      "st": [
-        "Préchauffez le four à 180 °C. Mettez le vin blanc, l'huile, 200 g de sucre et le sel dans le bol. Mélangez {20 s|vit. 4}.",
-        "Ajoutez la farine. Mélangez {30 s|vit. 4}, puis pétrissez {1 min|mode pétrin}. La pâte doit être souple et ne plus coller aux doigts ; si elle colle, ajoutez 1 à 2 c. à s. de farine.",
-        "Prélevez des morceaux de 25 g, roulez-les en boudins de 10 cm, puis aplatissez-les légèrement à la paume pour former des ovales allongés d'environ 1 cm d'épaisseur.",
-        "Versez 100 g de sucre dans une assiette et passez chaque zézette des deux côtés en appuyant bien pour que le sucre accroche. Posez-les sur une plaque recouverte de papier cuisson.",
-        "Faites cuire jusqu'à ce qu'elles soient juste blondes : elles durcissent en refroidissant. {18 min|four 180 °C}",
-        "Laissez-les refroidir complètement sur une grille."
-      ],
-      "tip": "Traditionnellement, on les trempe dans un verre de muscat. Elles se gardent 3 semaines dans une boîte en fer. Pour un parfum anisé, ajoutez 1 c. à c. de graines d'anis vert avec le vin."
-    },
-    {
-      "id": "c-sables-bretons",
-      "t": "Sablés bretons (palets)",
-      "c": "dessert",
-      "pour": "15 palets",
-      "lvl": "Facile",
-      "prep": 20,
-      "cook": 15,
-      "rest": 60,
-      "temp": "Four 180 °C",
-      "kcal": "150 kcal / palet",
-      "intro": "Épais, friables et bien beurrés au beurre demi-sel : le vrai palet breton, doré et strié à la fourchette.",
-      "art": {
-        "k": "plate",
-        "base": "#e3a24a",
-        "swirl": null,
-        "g": [
-          "#b8742a"
-        ],
-        "cookie": true
-      },
-      "ing": [
-        "3 jaunes d'œufs",
-        "130 g de sucre",
-        "130 g de beurre demi-sel bien mou en morceaux",
-        "180 g de farine",
-        "1 sachet de levure chimique (11 g)",
-        "1 jaune d'œuf + 1 c. à s. de lait (dorure)"
-      ],
-      "st": [
-        "Clipsez le fouet sur les lames. Mettez les 3 jaunes et le sucre, puis fouettez jusqu'à ce que le mélange blanchisse. {2 min|vit. 4} Retirez le fouet.",
-        "Ajoutez le beurre et mélangez {30 s|vit. 4}.",
-        "Ajoutez la farine et la levure. Mélangez {20 s|vit. 4}, juste ce qu'il faut pour obtenir une pâte homogène.",
-        "Sur un film alimentaire, formez un boudin de 5 cm de diamètre, enroulez-le et placez-le au réfrigérateur. {60 min|repos}",
-        "Préchauffez le four à 180 °C. Coupez le boudin en tranches de 1,5 cm et placez-les dans des moules à muffins beurrés ou des cercles : ils gardent ainsi leur belle forme ronde.",
-        "Dorez au jaune d'œuf mélangé au lait, puis tracez des croisillons à la fourchette.",
-        "Faites cuire jusqu'à ce qu'ils soient bien dorés. {15 min|four 180 °C}",
-        "Attendez 10 min avant de les démouler : ils sont très friables à chaud."
-      ],
-      "tip": "Sans moules, ils s'étalent un peu mais restent délicieux. Ajoutez une pincée de fleur de sel sur la dorure pour un goût encore plus breton. Ils se gardent 10 jours dans une boîte en fer."
-    }
-  ],
-  "retirees": [
-    "c-bonshommes-epices",
-    "c-crinkles",
-    "c-spritz"
-  ]
+ "version": 1,
+ "maj": "2026-12-09",
+ "recettes": [
+  {
+   "id": "c-briochettes",
+   "t": "Petites brioches ultra moelleuses",
+   "c": "boulange",
+   "pour": "12 brioches",
+   "lvl": "Moyen",
+   "prep": 25,
+   "cook": 17,
+   "rest": 150,
+   "temp": "Robot 37 °C + four 180 °C",
+   "kcal": "225 kcal / brioche",
+   "intro": "Des briochettes dorées, filantes et parfumées, qui restent moelleuses deux jours grâce à une pâte riche en beurre et bien pétrie.",
+   "art": {
+    "k": "buns",
+    "base": "#e0a040",
+    "swirl": "#f7d58c",
+    "g": [
+     "#fffaf0"
+    ]
+   },
+   "ing": [
+    "120 ml de lait entier",
+    "10 g de levure boulangère fraîche (ou 4 g de levure sèche)",
+    "60 g de sucre",
+    "2 œufs à température ambiante",
+    "400 g de farine T45",
+    "6 g de sel",
+    "100 g de beurre mou en morceaux",
+    "1 c. à s. d'eau de fleur d'oranger (facultatif)",
+    "1 jaune d'œuf + 1 c. à s. de lait (dorure)",
+    "Sucre perlé (facultatif)"
+   ],
+   "st": [
+    "Mettez le lait, le sucre et la levure émiettée dans le bol. Tiédissez {2 min|37 °C|vit. 2}.",
+    "Ajoutez les œufs, la farine, le sel et la fleur d'oranger. Pétrissez {3 min|mode pétrin}.",
+    "Ajoutez le beurre en 3 fois par l'ouverture du couvercle, puis pétrissez {5 min|mode pétrin}. La pâte doit être souple, brillante et un peu collante : n'ajoutez pas de farine.",
+    "Mettez la pâte dans un saladier légèrement beurré, couvrez et laissez doubler dans un endroit tiède. {90 min|pousse}",
+    "Dégazez la pâte, divisez-la en 12 pâtons d'environ 55 g et façonnez des boules bien serrées. Posez-les dans des moules à muffins beurrés ou sur une plaque, espacées de 3 cm. Laissez gonfler sous un torchon. {60 min|pousse}",
+    "Préchauffez le four à 180 °C. Dorez délicatement au jaune d'œuf battu avec le lait, parsemez de sucre perlé et enfournez. {15 min|four 180 °C}",
+    "Laissez tiédir 10 min sous un torchon, puis rangez-les encore tièdes dans un sac congélation fermé : c'est le secret pour qu'elles restent moelleuses."
+   ],
+   "tip": "Pour encore plus de goût, faites la première pousse une nuit au réfrigérateur. Sans mode pétrin : vitesse 4 en sens inverse. Congélation des brioches cuites : laissez-les refroidir complètement, mettez-les dans un sac congélation sans air (2 mois). Décongelez 1 à 2 h à température ambiante dans le sac fermé, puis 5 min au four à 160 °C pour l'effet sortie du four (ou 15 à 20 s au micro-ondes, à manger aussitôt). Congélation de la pâte crue : congelez les boules façonnées avant la 2e pousse, 2 h sur une plaque puis en sac (1 mois). La veille, décongelez-les une nuit au réfrigérateur dans les moules, laissez pousser 1 h 30 à 2 h au tiède, dorez et faites cuire. Jamais au réfrigérateur une fois cuites : c'est ce qui les rassit le plus vite."
+  },
+  {
+   "id": "c-boules-neige",
+   "t": "Boules de neige aux amandes",
+   "c": "noel",
+   "pour": "24 biscuits",
+   "lvl": "Très facile",
+   "prep": 15,
+   "cook": 13,
+   "rest": 0,
+   "temp": "Four 170 °C",
+   "kcal": "100 kcal / biscuit",
+   "intro": "Fondantes, sablées et poudrées de sucre glace : elles fondent dans la bouche, sans moule ni rouleau.",
+   "art": {
+    "k": "plate",
+    "base": "#fbf6ea",
+    "swirl": null,
+    "g": [
+     "#ffffff",
+     "#f1e6cf"
+    ],
+    "cookie": true
+   },
+   "ing": [
+    "125 g de beurre mou en morceaux",
+    "50 g de sucre glace + 60 g pour l'enrobage",
+    "1 sachet de sucre vanillé",
+    "100 g de poudre d'amandes",
+    "150 g de farine",
+    "1 pincée de sel"
+   ],
+   "st": [
+    "Préchauffez le four à 170 °C. Mettez le beurre, 50 g de sucre glace et le sucre vanillé dans le bol. Mélangez {30 s|vit. 4}.",
+    "Ajoutez la poudre d'amandes, la farine et le sel. Mélangez {20 s|vit. 4} jusqu'à ce que la pâte forme des miettes qui se tiennent.",
+    "Formez 24 boules de la taille d'une noix (environ 18 g) et posez-les sur une plaque recouverte de papier cuisson.",
+    "Faites cuire : elles doivent rester pâles, juste blondes dessous. {13 min|four 170 °C}",
+    "Laissez tiédir 5 min, roulez-les dans le sucre glace, puis roulez-les une seconde fois une fois froides."
+   ],
+   "tip": "Remplacez la poudre d'amandes par des noisettes en poudre pour un goût plus grillé. Elles se gardent 2 semaines dans une boîte en fer.",
+   "img": "photos/c-boules-neige.jpg"
+  },
+  {
+   "id": "c-cannelle-sucre",
+   "t": "Biscuits moelleux cannelle-sucre",
+   "c": "noel",
+   "pour": "20 biscuits",
+   "lvl": "Très facile",
+   "prep": 10,
+   "cook": 10,
+   "rest": 0,
+   "temp": "Four 180 °C",
+   "kcal": "115 kcal / biscuit",
+   "intro": "Moelleux au cœur, croustillants de sucre à la cannelle dehors : prêts en 20 minutes, sans repos ni rouleau.",
+   "art": {
+    "k": "plate",
+    "base": "#e3b06a",
+    "swirl": null,
+    "g": [
+     "#8a5a2b"
+    ],
+    "cookie": true
+   },
+   "ing": [
+    "115 g de beurre mou",
+    "150 g de sucre",
+    "1 œuf",
+    "1 c. à c. d'extrait de vanille",
+    "200 g de farine",
+    "1/2 c. à c. de bicarbonate (ou 1 c. à c. de levure chimique)",
+    "1 pincée de sel",
+    "2 c. à s. de sucre + 2 c. à c. de cannelle (enrobage)"
+   ],
+   "st": [
+    "Préchauffez le four à 180 °C. Mettez le beurre et le sucre dans le bol. Mélangez {30 s|vit. 4}.",
+    "Ajoutez l'œuf et la vanille. Mélangez {15 s|vit. 4}.",
+    "Ajoutez la farine, le bicarbonate et le sel. Mélangez {20 s|vit. 3}.",
+    "Mélangez le sucre et la cannelle dans une assiette. Formez 20 boules, roulez-les dedans et posez-les espacées de 5 cm sur une plaque recouverte de papier cuisson.",
+    "Faites cuire : ils doivent être encore pâles et mous au centre. {10 min|four 180 °C}",
+    "Laissez-les 5 min sur la plaque avant de les déplacer : ils finissent de prendre en refroidissant."
+   ],
+   "tip": "Ajoutez une pincée de muscade ou de gingembre à l'enrobage pour un parfum encore plus Noël."
+  },
+  {
+   "id": "c-tortillas",
+   "t": "Tortillas de blé pour fajitas",
+   "c": "boulange",
+   "pour": "8 tortillas",
+   "lvl": "Facile",
+   "prep": 20,
+   "cook": 12,
+   "rest": 20,
+   "temp": "Poêle très chaude, sans matière grasse",
+   "kcal": "175 kcal / tortilla",
+   "intro": "Souples, fines et bien meilleures que celles du commerce, pour les fajitas, les wraps ou les burritos.",
+   "art": {
+    "k": "plate",
+    "base": "#f3dfae",
+    "swirl": null,
+    "g": [
+     "#c98a3a"
+    ],
+    "naan": true
+   },
+   "ing": [
+    "300 g de farine T55",
+    "1 c. à c. de levure chimique",
+    "6 g de sel (1 c. à c.)",
+    "40 g d'huile neutre (ou 50 g de beurre mou)",
+    "170 ml d'eau tiède"
+   ],
+   "st": [
+    "Mettez la farine, la levure, le sel, l'huile et l'eau tiède dans le bol. Mélangez {20 s|vit. 4}.",
+    "Pétrissez {2 min|mode pétrin}. La pâte doit être lisse, souple et ne plus coller.",
+    "Formez une boule, couvrez-la d'un torchon ou d'un film et laissez-la reposer : le gluten se détend et la pâte s'étalera sans se rétracter. {20 min|repos}",
+    "Divisez en 8 boules d'environ 60 g. Sur le plan de travail légèrement fariné, étalez chacune au rouleau en un disque très fin d'environ 20 cm (1 à 2 mm).",
+    "Faites chauffer une grande poêle à feu vif, sans matière grasse. Faites cuire chaque tortilla 30 à 45 s par face : des bulles se forment et de petites taches dorées apparaissent. Ne la laissez pas plus longtemps, sinon elle devient cassante.",
+    "Empilez les tortillas au fur et à mesure dans un torchon propre, bien enveloppées : la vapeur les garde souples."
+   ],
+   "tip": "Elles se gardent 3 jours dans un sac fermé ou 2 mois au congélateur, séparées par du papier cuisson. Réchauffez-les 10 s par face à la poêle. Pour des tortillas complètes, remplacez 100 g de farine par de la farine complète et ajoutez 1 c. à s. d'eau.",
+   "img": "photos/c-tortillas.jpg"
+  },
+  {
+   "id": "c-zezettes",
+   "t": "Zézettes de Sète",
+   "c": "dessert",
+   "pour": "40 biscuits",
+   "lvl": "Facile",
+   "prep": 25,
+   "cook": 18,
+   "rest": 0,
+   "temp": "Four 180 °C",
+   "kcal": "105 kcal / biscuit",
+   "intro": "Le biscuit sétois en forme de navette, au vin blanc et à l'huile, croquant et enrobé de sucre. Sans beurre ni œuf.",
+   "art": {
+    "k": "plate",
+    "base": "#f0d9a0",
+    "swirl": null,
+    "g": [
+     "#ffffff"
+    ],
+    "cookie": true
+   },
+   "ing": [
+    "150 ml de vin blanc sec (ou muscat de Frontignan, plus parfumé)",
+    "150 ml d'huile neutre (tournesol) ou d'olive douce",
+    "200 g de sucre + 100 g pour l'enrobage",
+    "1 pincée de sel",
+    "500 g de farine"
+   ],
+   "st": [
+    "Préchauffez le four à 180 °C. Mettez le vin blanc, l'huile, 200 g de sucre et le sel dans le bol. Mélangez {20 s|vit. 4}.",
+    "Ajoutez la farine. Mélangez {30 s|vit. 4}, puis pétrissez {1 min|mode pétrin}. La pâte doit être souple et ne plus coller aux doigts ; si elle colle, ajoutez 1 à 2 c. à s. de farine.",
+    "Prélevez des morceaux de 25 g, roulez-les en boudins de 10 cm, puis aplatissez-les légèrement à la paume pour former des ovales allongés d'environ 1 cm d'épaisseur.",
+    "Versez 100 g de sucre dans une assiette et passez chaque zézette des deux côtés en appuyant bien pour que le sucre accroche. Posez-les sur une plaque recouverte de papier cuisson.",
+    "Faites cuire jusqu'à ce qu'elles soient juste blondes : elles durcissent en refroidissant. {18 min|four 180 °C}",
+    "Laissez-les refroidir complètement sur une grille."
+   ],
+   "tip": "Traditionnellement, on les trempe dans un verre de muscat. Elles se gardent 3 semaines dans une boîte en fer. Pour un parfum anisé, ajoutez 1 c. à c. de graines d'anis vert avec le vin."
+  },
+  {
+   "id": "c-sables-bretons",
+   "t": "Sablés bretons (palets)",
+   "c": "dessert",
+   "pour": "15 palets",
+   "lvl": "Facile",
+   "prep": 20,
+   "cook": 15,
+   "rest": 60,
+   "temp": "Four 180 °C",
+   "kcal": "150 kcal / palet",
+   "intro": "Épais, friables et bien beurrés au beurre demi-sel : le vrai palet breton, doré et strié à la fourchette.",
+   "art": {
+    "k": "plate",
+    "base": "#e3a24a",
+    "swirl": null,
+    "g": [
+     "#b8742a"
+    ],
+    "cookie": true
+   },
+   "ing": [
+    "3 jaunes d'œufs",
+    "130 g de sucre",
+    "130 g de beurre demi-sel bien mou en morceaux",
+    "180 g de farine",
+    "1 sachet de levure chimique (11 g)",
+    "1 jaune d'œuf + 1 c. à s. de lait (dorure)"
+   ],
+   "st": [
+    "Clipsez le fouet sur les lames. Mettez les 3 jaunes et le sucre, puis fouettez jusqu'à ce que le mélange blanchisse. {2 min|vit. 4} Retirez le fouet.",
+    "Ajoutez le beurre et mélangez {30 s|vit. 4}.",
+    "Ajoutez la farine et la levure. Mélangez {20 s|vit. 4}, juste ce qu'il faut pour obtenir une pâte homogène.",
+    "Sur un film alimentaire, formez un boudin de 5 cm de diamètre, enroulez-le et placez-le au réfrigérateur. {60 min|repos}",
+    "Préchauffez le four à 180 °C. Coupez le boudin en tranches de 1,5 cm et placez-les dans des moules à muffins beurrés ou des cercles : ils gardent ainsi leur belle forme ronde.",
+    "Dorez au jaune d'œuf mélangé au lait, puis tracez des croisillons à la fourchette.",
+    "Faites cuire jusqu'à ce qu'ils soient bien dorés. {15 min|four 180 °C}",
+    "Attendez 10 min avant de les démouler : ils sont très friables à chaud."
+   ],
+   "tip": "Sans moules, ils s'étalent un peu mais restent délicieux. Ajoutez une pincée de fleur de sel sur la dorure pour un goût encore plus breton. Ils se gardent 10 jours dans une boîte en fer."
+  }
+ ],
+ "retirees": [
+  "c-bonshommes-epices",
+  "c-crinkles",
+  "c-spritz"
+ ]
 }
