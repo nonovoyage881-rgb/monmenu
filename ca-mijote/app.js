@@ -195,7 +195,7 @@ function matches(r){
   return true;
 }
 function cardHTML(r){
-  const th = S.thumbs[r.id];
+  const th = S.thumbs[r.id] || r.img;
   const tag = r.src === "claude" ? `<span class="tag claude">${S.seen.has(r.id) ? "Claude" : "Nouveau ✨"}</span>` : r.src === "mine" ? `<span class="tag mine">Ma recette</span>` : "";
   return `<button class="card k-${r.c}" data-id="${esc(r.id)}"><div class="art">${tag}<span class="badge">${esc(r.time||"")}</span>${art(r)}${th ? `<img src="${th}" alt="" loading="lazy">` : ""}${S.favs.has(r.id) ? `<span class="heart">♥</span>` : ""}</div><div class="txt"><h3>${esc(r.t)}</h3><span class="meta">${esc(r.acc ? "Avec " + r.acc : [r.lvl, r.kcal].filter(Boolean).join(" · "))}</span></div></button>`;
 }
@@ -260,7 +260,7 @@ async function openRecipe(id, keepFactor){
 }
 function drawRecipe(){
   const r = cur, c = CATS[r.c], fav = S.favs.has(r.id), n = baseServings(r), k = factor;
-  const photo = curPhotos[curIdx];
+  const photo = curPhotos[curIdx] || r.img, ownPhoto = !!curPhotos[curIdx];
   const kitCodes = [...new Set((r.ac || "").replace(/P/g, "LB").split(""))].filter(x => x && x !== "H" && KIT[x]);
   const D = $("#detail");
   D.className = "sheet k-" + r.c;
@@ -289,7 +289,7 @@ function drawRecipe(){
       </div>
       <div class="actions">
         <label class="btn ghost">📷 ${curPhotos.length ? "Ajouter une photo" : "Ajouter ma photo"}<input type="file" accept="image/*" data-act="addphoto" multiple></label>
-        ${photo ? `<button class="btn ghost" data-act="rmphoto">Retirer cette photo</button>` : ""}
+        ${ownPhoto ? `<button class="btn ghost" data-act="rmphoto">Retirer cette photo</button>` : ""}
         <button class="btn" data-act="wake">💡 Écran allumé</button>
         <button class="btn" data-act="share">↗ Partager</button>
       </div>
@@ -577,7 +577,7 @@ function openPlus(){
       <div class="actions"><button class="btn dark" data-act="export">⬇ Exporter une sauvegarde</button><label class="btn">⬆ Restaurer une sauvegarde<input type="file" accept=".json,application/json" data-act="restore"></label></div>
     </div>
     <div class="card-box"><h3>ℹ️ À propos</h3>
-      <p>${S.ebook.length} recettes de l'ebook, ${S.claude.length} ajoutée(s) par Claude, ${mineN} à vous. Application gratuite, sans compte ni publicité. Elle fonctionne hors connexion une fois ouverte.</p>
+      <p>${S.ebook.length} recettes de l'ebook, ${S.claude.length} ajoutée(s) par Claude, ${mineN} à vous. Application gratuite, sans compte ni publicité. Photos des recettes : Unsplash (licence Unsplash). Elle fonctionne hors connexion une fois ouverte.</p>
     </div>
   </div></div>`;
   openSheet(P);
