@@ -125,6 +125,27 @@ label.btn.alt{background:var(--lilac);color:var(--ink)}
 .rule h3{font-size:24px;margin-bottom:8px}
 .rule ul{margin:0;padding-left:18px}
 .yes{background:var(--bubble);border-color:transparent}
+.net{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:700;border-radius:999px;padding:3px 12px;background:var(--card);margin-top:10px}
+.net i{width:10px;height:10px;border-radius:50%;background:#1f9d55}
+.net.off i{background:#9a9a9a}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chip{background:var(--card);border-radius:999px;padding:3px 12px;font-size:13px}
+.daytip{background:var(--lilac);border-radius:24px;padding:14px 16px;margin:0 auto 22px;max-width:520px;display:grid;gap:6px}
+.daytip small{font-weight:700;color:var(--pink2)}
+.daytip b{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:22px;line-height:1.1}
+.daytip p{margin:0;font-size:15px}
+.ccats{display:flex;gap:6px;overflow-x:auto;margin:0 0 14px;padding-bottom:4px}
+.ccats button{flex:none;background:var(--card);color:var(--ink);border:2px solid var(--line);padding:6px 14px;font-size:14px}
+.ccats button[aria-pressed=true]{background:var(--pink);color:#fff;border-color:var(--pink)}
+.clist{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:12px}
+.cc{background:var(--card);border:2px solid var(--line);border-radius:22px;padding:14px 16px;display:grid;gap:6px;align-content:start}
+.cc small{font-weight:700;color:var(--pink2);font-size:12px}
+.cc b{font-size:17px}
+.cc p{margin:0;font-size:15px;color:var(--soft)}
+.cc a{font-weight:700;font-size:14px}
+.pour{background:var(--bubble);border-radius:24px;padding:16px;margin:14px 0;display:grid;gap:6px}
+.pour h3{font-size:24px}
+.pour ul{margin:0;padding-left:18px}
 .install{background:var(--ink);color:var(--bg);border-radius:20px;padding:12px 16px;margin:14px 0;display:none;gap:10px;align-items:center;justify-content:space-between}
 .install.on{display:flex}
 .install button{background:var(--pink)}
@@ -135,10 +156,13 @@ label.btn.alt{background:var(--lilac);color:var(--ink)}
   <h1>Mon styliste perso</h1>
   <p>Ton mood du jour ? Je te sors un look en pantalon taillé pour ta silhouette.</p>
   <div class="vibes" id="vibes" role="group" aria-label="Mon mood"></div>
+  <div class="chips" id="chips"></div>
+  <span class="net" id="net" role="status"><i></i><span>Connexion…</span></span>
 </div></header>
 
 <nav><div class="wrap" role="tablist">
   <button role="tab" data-t="home" aria-selected="true">Look du jour</button>
+  <button role="tab" data-t="conseils" aria-selected="false">Conseils</button>
   <button role="tab" data-t="ward" aria-selected="false">Mon dressing</button>
   <button role="tab" data-t="nouv" aria-selected="false">Nouveautés</button>
   <button role="tab" data-t="inspi" aria-selected="false">Moodboard</button>
@@ -150,6 +174,7 @@ label.btn.alt{background:var(--lilac);color:var(--ink)}
 <div class="install" id="install"><span>Installe l'appli sur ton téléphone</span><button id="installBtn">Installer</button></div>
 
 <section id="home" class="on">
+  <div class="daytip" id="daytip"></div>
   <div class="deck">
     <article class="mix" id="mix" aria-live="polite">
       <span class="tag">Look du jour</span>
@@ -173,6 +198,14 @@ label.btn.alt{background:var(--lilac);color:var(--ink)}
   <div class="bar"><div id="defiBar"></div></div>
   <div id="defi"></div>
   <button class="ghost" id="defiReset" style="margin-top:12px">Recommencer le défi</button>
+</section>
+
+<section id="conseils">
+  <h2>Conseils & astuces</h2>
+  <p class="lead">Les secrets de styliste pour ta silhouette A, des hauts aux chaussures et aux accessoires.</p>
+  <div id="pourToi"></div>
+  <div class="ccats" id="ccats" role="group" aria-label="Thème"></div>
+  <div class="clist" id="clist"></div>
 </section>
 
 <section id="ward">
@@ -222,6 +255,22 @@ label.btn.alt{background:var(--lilac);color:var(--ink)}
     <div class="rule yes"><h3>Bien choisir sa taille</h3><ul><li>Le bas se choisit selon les hanches : une taille au-dessus si le tissu est rigide</li><li>Ceinture qui baille dans le dos : ceinture ou retouche</li><li>Le haut dans ta taille habituelle, une au-dessus pour les blouses ajustées</li><li>L'ourlet se fait avec tes chaussures : le pantalon frôle le sol</li></ul></div>
     <div class="rule"><h3>Chaussures</h3><ul><li>Bout pointu, nude ou couleur du pantalon : la jambe s'allonge</li><li>Pas de brides de cheville</li><li>Les semelles épaisses te grandissent</li></ul></div>
   </div>
+  <h3 class="sub">Mon profil</h3>
+  <p class="note" style="margin-top:0">Tes mesures restent sur ton téléphone : elles ne sont envoyées nulle part. L'appli s'en sert pour adapter les conseils.</p>
+  <div class="grid">
+    <div><label for="pH">Ma hauteur (cm)</label><input type="text" id="pH" inputmode="numeric" placeholder="ex. 160"></div>
+    <div><label for="pHaut">Ma taille en haut</label><input type="text" id="pHaut" placeholder="ex. 38 / M"></div>
+    <div><label for="pBas">Ma taille en bas</label><input type="text" id="pBas" placeholder="ex. 40 / L"></div>
+    <div><label for="pPied">Ma pointure</label><input type="text" id="pPied" inputmode="numeric" placeholder="ex. 38"></div>
+    <div><label for="pPoi">Tour de poitrine (cm, facultatif)</label><input type="text" id="pPoi" inputmode="numeric"></div>
+    <div><label for="pTai">Tour de taille (cm, facultatif)</label><input type="text" id="pTai" inputmode="numeric"></div>
+    <div><label for="pHan">Tour de hanches (cm, facultatif)</label><input type="text" id="pHan" inputmode="numeric"></div>
+  </div>
+  <button id="saveP">Enregistrer mon profil</button> <span class="note" id="savedP"></span>
+  <div id="morpho"></div>
+  <h3 class="sub">Ma connexion</h3>
+  <p class="note" style="margin-top:0">Hors ligne, l'appli marche quand même. Internet sert pour les liens Pinterest, TikTok et boutiques, et pour recevoir les nouveautés.</p>
+  <button class="ghost" id="testNet">Tester ma connexion</button> <span class="note" id="netRes"></span>
   <h3 class="sub">Voir en vrai</h3>
   <div class="see" id="real"></div>
   <h3 class="sub">Ma sauvegarde</h3>
@@ -289,7 +338,8 @@ let mix={};
 const LBL={t:'Le haut',b:'Le pantalon',c:'Les chaussures',a:"L'accessoire"};
 function newMix(){mix={name:pick(NAMES[vibe]||NAMES.P),t:pick(filt(T)),b:pick(filt(B)),c:pick(filt(C)),a:pick(filt(A))};drawMix()}
 function drawMix(){
-  $('mixName').textContent=mix.name;$('mixWhy').textContent=mix.t[3]+'. '+mix.b[3]+'.';
+  const hh=parseFloat(String(store.get('sty.profil',{}).pH||'').replace(',','.'))||null;
+  $('mixName').textContent=mix.name;$('mixWhy').textContent=mix.t[3]+'. '+mix.b[3]+'.'+(hh&&hh<163?' Fais l\'ourlet avec tes chaussures : le pantalon frôle le sol.':'');
   $('mixPieces').innerHTML=['t','b','c','a'].map(k=>`<button class="pc" data-k="${k}"><i style="background:${mix[k][1]}"></i><span><small>${LBL[k]}</small>${esc(mix[k][0])}</span><em>changer</em></button>`).join('');
   const q=`${mix.t[0]} ${mix.b[0]} silhouette poire`;
   $('mixSee').innerHTML=`<a class="main" href="${pin(q)}" target="_blank" rel="noopener">Voir ce look sur de vraies femmes</a><a href="${shopQ(mix.b[0],'Kiabi')}" target="_blank" rel="noopener">Shopper le pantalon</a>`;
@@ -423,9 +473,11 @@ const NOUV={date:'21 décembre 2026',titre:'Ta première sélection : 5 tenues p
 {titre:'Soirée couleur',idee:'Un pantalon large noir fluide et un haut cache-cœur vif : taille marquée, jambe interminable.',recherche_photo:'pantalon large noir fluide top cache-coeur couleur soirée',pieces:[{nom:'Pantalon large fluide noir taille haute, effet satiné',magasin:'Kiabi',prix:'env. 20-25 €'},{nom:'Top cache-cœur manches bouffantes, bordeaux ou émeraude',magasin:'Primark',prix:'env. 12-15 €'},{nom:'Escarpins nude ou noirs à bout pointu',magasin:'Primark',prix:'env. 15-20 €'}],astuce:"Fais faire l'ourlet avec tes talons : le pantalon doit frôler le sol."},
 {titre:'Week-end chic',idee:'Un pull court coloré sur un flare foncé, avec des bottines de la couleur du pantalon.',recherche_photo:'pull court col bateau couleur jean flare foncé bottines',pieces:[{nom:'Pull court côtelé col bateau, couleur vive',magasin:'Primark',prix:'env. 12-15 €'},{nom:'Pantalon flare foncé taille haute',magasin:'Kiabi',prix:'env. 20-25 €'},{nom:'Bottines à talon bloc, de la couleur du pantalon',magasin:'Kiabi',prix:'env. 25-30 €'}],astuce:'Ajoute un foulard noué au cou ou un sac coloré.'},
 {titre:'Sport et confort',idee:'Bas noir, haut court et clair : le confort sans perdre ta silhouette.',recherche_photo:'legging noir sweat court rose baskets',pieces:[{nom:'Legging noir taille haute, opaque',magasin:'Primark',prix:'env. 8-12 €'},{nom:'Sweat court ou gilet zippé court, rose ou blanc',magasin:'Kiabi',prix:'env. 15-20 €'},{nom:'Baskets à semelle épaisse',magasin:'Primark',prix:'env. 15-20 €'}],astuce:'Évite les sweats longs qui s’arrêtent sur les hanches.'}]};
-$('nouvTitre').textContent=NOUV.titre;$('nouvIntro').textContent=NOUV.intro;
-$('nouvList').innerHTML=`<span class="ed-date">${NOUV.date}</span>`+NOUV.tenues.map((t,i)=>card(t,i)).join('');
-$('nouvList').onclick=e=>{const i=e.target.dataset.fav;if(i==null)return;addFav(NOUV.tenues[i]);e.target.textContent='Gardé ♥';e.target.disabled=true};
+let nouvT=NOUV.tenues;
+function drawNouv(e){nouvT=e.tenues||[];$('nouvTitre').textContent=e.titre||'Tes nouveautés';$('nouvIntro').textContent=e.intro||'';$('nouvList').innerHTML=`<span class="ed-date">${esc(e.date||'')}</span>`+nouvT.map((t,i)=>card(t,i)).join('')}
+drawNouv(NOUV);
+fetch('nouveautes.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(d=>{const e=d&&d.editions&&d.editions[0];if(e&&e.tenues)drawNouv(e)}).catch(()=>{});
+$('nouvList').onclick=e=>{const i=e.target.dataset.fav;if(i==null)return;addFav(nouvT[i]);e.target.textContent='Gardé ♥';e.target.disabled=true};
 
 /* Favoris */
 function drawFavs(){const f=store.get('sty.favs',[]);$('favList').innerHTML=f.length?f.map((t,i)=>card(t,i,true)).join(''):'<p class="note">Pas encore de coup de cœur. Swipe à droite dans Look du jour pour en garder un.</p>';fillImgs($('favList'))}
@@ -453,6 +505,55 @@ $('imp').onchange=async()=>{
   const f=$('imp').files[0];$('imp').value='';if(!f)return;
   try{const d=JSON.parse(await f.text());for(const [k,u] of Object.entries(d.photos||{})){const r=await fetch(u);await putPhoto(k,await r.blob())}for(const v of d.items||[])await putItem(v);for(const [k,v] of Object.entries(d.local||{}))if(k.startsWith('sty.'))localStorage.setItem(k,v);$('bkNote').textContent='Sauvegarde restaurée.';setTimeout(()=>location.reload(),600)}catch(e){$('bkNote').textContent="Ce fichier n'est pas une sauvegarde valide."}
 };
+
+
+/* Profil */
+const PF=['pH','pHaut','pBas','pPied','pPoi','pTai','pHan'];
+let prof=store.get('sty.profil',{});
+PF.forEach(k=>$(k).value=prof[k]||'');
+const num=v=>{const n=parseFloat(String(v||'').replace(',','.'));return isFinite(n)?n:null};
+function chips(){const c=[];if(num(prof.pH))c.push(num(prof.pH)+' cm');if(prof.pHaut)c.push('Haut '+prof.pHaut);if(prof.pBas)c.push('Bas '+prof.pBas);if(prof.pPied)c.push('Pointure '+prof.pPied);$('chips').innerHTML=c.map(x=>`<span class="chip">${esc(x)}</span>`).join('')}
+function morpho(){
+  const b=num(prof.pPoi),w=num(prof.pTai),h=num(prof.pHan);
+  if(!(b&&w&&h)){$('morpho').innerHTML='';return}
+  let m,txt;
+  if(h-b>=5){m='A';txt=w<=0.75*h?'Silhouette A avec une taille bien marquée : tes hanches dépassent ta poitrine, et ta taille est ton atout.':'Silhouette A : tes hanches dépassent ta poitrine. Les conseils de l\'appli sont faits pour toi.'}
+  else if(b-h>=5){m='V';txt='Silhouette V : ta poitrine dépasse tes hanches. Inverse les règles : volume et couleur en bas.'}
+  else if(w<=0.75*Math.min(b,h)){m='X';txt='Silhouette X ou 8 : épaules et hanches équilibrées, taille marquée. Souligne simplement ta taille.'}
+  else{m='H';txt='Silhouette H : épaules, taille et hanches alignées. Crée une taille avec ceintures et basques.'}
+  $('morpho').innerHTML=`<div class="pour"><h3>D'après tes mesures : ${m}</h3><p style="margin:0">${esc(txt)}</p></div>`;
+}
+$('saveP').onclick=()=>{PF.forEach(k=>prof[k]=$(k).value.trim());store.set('sty.profil',prof);chips();morpho();drawPour();$('savedP').textContent='Profil enregistré.'};
+chips();morpho();
+function forHeight(){
+  const h=num(prof.pH);if(!h)return null;
+  if(h<163)return ['Tu es petite (moins d\'1,63 m) : tout ce qui fait une ligne continue te grandit.',['Taille haute, toujours : elle allonge tes jambes','Pantalon qui frôle le sol avec un petit talon ou une semelle épaisse','Pas de 7/8 ni de pantacourt avec des chaussures plates','Vestes courtes qui s\'arrêtent à la taille','Total look ou chaussures de la couleur du pantalon','Accessoires à ton échelle : pas de sac XXL qui écrase ta silhouette']];
+  if(h<=172)return ['Ta taille est dans la moyenne : tu peux jouer avec toutes les longueurs.',['Flare et large en longueur sol, avec ou sans talons','Une veste courte ou une veste longue ouverte, les deux marchent','Le 7/8 passe avec des mocassins ou des bottines']];
+  return ['Tu es grande : tu peux te permettre les volumes et les contrastes.',['Pantalons larges et palazzo très longs','Vestes longues et manteaux oversize','Ceintures larges à la taille','Contraste haut et bas sans crainte']];
+}
+function drawPour(){const f=forHeight();$('pourToi').innerHTML=f?`<div class="pour"><h3>Pour ta taille</h3><p style="margin:0">${esc(f[0])}</p><ul>${f[1].map(x=>`<li>${esc(x)}</li>`).join('')}</ul></div>`:`<div class="pour"><p style="margin:0">Renseigne ta hauteur dans « Mon guide » pour avoir des conseils adaptés à ta taille.</p></div>`}
+
+/* Conseils */
+const CONSEILS={
+'Chaussures':[['Le bout pointu',"Il prolonge la ligne de la jambe, même en ballerines ou en baskets fines.",'chaussures bout pointu pantalon large'],['Le nude, ton meilleur ami',"Des escarpins ou ballerines couleur peau rallongent la jambe : idéal sous un pantalon court ou cheville.",'escarpins nude pantalon'],['Chaussures = pantalon',"Des bottines de la même couleur que le pantalon : la jambe paraît continue et plus longue.",'bottines noires pantalon noir flare'],['La semelle épaisse',"Des baskets ou mocassins à plateforme te grandissent sans faire mal aux pieds.",'baskets plateforme jean flare'],['Le talon bloc caché',"Sous un flare ou un pantalon large qui couvre le talon, tu gagnes des centimètres invisibles.",'flare jean talon bloc caché'],['Bye les brides de cheville',"Elles coupent la jambe à l'endroit le plus fin : préfère les escarpins décolletés ou les mules.",'escarpins décolletés sans bride'],['Les mocassins chunky',"Avec un jean droit et des chaussettes blanches côtelées : le look tendance qui ne fait jamais fade.",'mocassins chunky chaussettes blanches jean droit'],['La règle sandwich',"Chaussures de la couleur de ton haut : la tenue s'équilibre de la tête aux pieds.",'sandwich rule outfit chaussures haut couleur']],
+'Accessoires':[['Le sac porté haut',"Un sac court sous le bras ou porté à la main, pas à hauteur des hanches : il ne les élargit pas.",'sac porté épaule court tenue'],['Pas de banane sur la hanche',"Si tu adores la banane, porte-la en bandoulière sur la poitrine : elle attire le regard en haut.",'sac banane porté en bandoulière poitrine'],['La ceinture à la taille naturelle',"Fine et dorée ou noire, placée au point le plus fin : ta taille marquée devient la star.",'ceinture fine taille haute pantalon'],['La ceinture sur la veste',"Sur un blazer ou un cardigan fermé : épaules structurées, taille dessinée.",'ceinture sur blazer'],['Les créoles XL',"Les bijoux d'oreilles attirent le regard vers ton visage et équilibrent tes hanches.",'créoles dorées xl look'],['Le foulard noué',"Au cou, dans les cheveux ou sur l'anse du sac : la touche de couleur qui réveille un look neutre.",'foulard soie noué au cou look'],['Les colliers superposés',"Avec un col V ou une chemise ouverte : ils allongent le buste et ajoutent du volume en haut.",'colliers superposés col v'],['Les lunettes statement',"Œil-de-chat ou grosses montures : un accessoire en haut, effet immédiat.",'lunettes oeil de chat look'],['Le sac qui claque',"Un sac rouge cerise, fuchsia ou vert sur un look neutre : fini le fade.",'sac rouge look neutre']],
+'Hauts':[['Le col bateau',"Il élargit visuellement les épaules pour équilibrer tes hanches.",'haut col bateau femme'],['Les manches bouffantes',"Du volume aux épaules : le contrepoids parfait.",'blouse manches bouffantes pantalon'],['Les rayures horizontales en haut',"La marinière est faite pour toi : elle élargit le haut, pas le bas.",'marinière jean taille haute'],['Le french tuck',"Rentre juste le devant du haut dans le pantalon : ta taille apparaît.",'french tuck'],['Le haut court',"Un pull ou sweat qui s'arrête à la taille, jamais aux hanches.",'pull court pantalon taille haute'],['Le cache-cœur',"Il croise sur la poitrine et dessine la taille.",'top cache-coeur pantalon']],
+'Pantalons':[['Taille haute, toujours',"Elle marque ta taille fine et allonge les jambes.",'pantalon taille haute femme'],['Le flare et le bootcut',"L'évasé en bas équilibre la largeur des hanches.",'jean flare taille haute'],['Le large fluide',"Il tombe droit depuis la hanche sans la mouler.",'pantalon large fluide taille haute'],['Le foncé et uni',"Noir, brut, bordeaux, chocolat : le bas s'affine.",'pantalon foncé uni look'],["L'ourlet au sol","Fais l'ourlet avec tes chaussures : le pantalon doit frôler le sol.",'pantalon longueur sol talons'],['Pas de poches sur les hanches',"Cargos, poches plaquées et zips sur les côtés élargissent : choisis des poches passepoilées.",'pantalon poches passepoilées']],
+'Couleurs':[['La couleur en haut',"Le vif, le clair et les imprimés en haut, le foncé en bas.",'haut couleur pantalon noir'],['Le total look',"Une seule couleur de la tête aux pieds : tu parais plus grande.",'total look monochrome'],['La règle des 3 couleurs',"Pas plus de 3 couleurs par tenue, accessoires compris.",'règle des 3 couleurs tenue'],['Une seule pièce forte',"Une couleur vive, un imprimé ou une matière brillante : une par tenue.",'look une pièce forte'],['Tes couleurs près du visage',"Argent qui te va ? Vise fuchsia, bleu roi, émeraude. Or qui te va ? Corail, moutarde, camel.",'colorimétrie couleurs visage']],
+'Matières':[['Fluide en bas',"Crêpe, viscose, satin : le tissu glisse sur les hanches au lieu de les marquer.",'pantalon fluide crêpe'],['De la texture en haut',"Maille côtelée, satin, broderie anglaise : le regard monte.",'pull côtelé texture look'],['Évite le stretch brillant en bas',"Il reflète la lumière et accentue les volumes : garde le brillant pour le haut.",'pantalon mat look'],['Le cuir en haut ou en noir',"Une veste en cuir courte ou un flare enduit noir : rock et flatteur.",'veste cuir courte pantalon flare']]
+};
+const CK=Object.keys(CONSEILS);let ccat=CK[0];
+function drawConseils(){$('ccats').innerHTML=CK.map(k=>`<button data-c="${k}" aria-pressed="${k===ccat}">${k}</button>`).join('');$('clist').innerHTML=CONSEILS[ccat].map(([t,d,q])=>`<div class="cc"><small>${esc(ccat)}</small><b>${esc(t)}</b><p>${esc(d)}</p><a href="${pin(q)}" target="_blank" rel="noopener">Voir des exemples</a></div>`).join('')}
+$('ccats').onclick=e=>{const c=e.target.dataset.c;if(!c)return;ccat=c;drawConseils()};
+drawConseils();drawPour();
+{const all=CK.flatMap(k=>CONSEILS[k].map(x=>[k,...x])),d=Math.floor((Date.now()-new Date().getTimezoneOffset()*60000)/864e5),t=all[d%all.length];
+$('daytip').innerHTML=`<small>L'astuce du jour · ${esc(t[0])}</small><b>${esc(t[1])}</b><p>${esc(t[2])}</p><div class="row"><a href="${pin(t[3])}" target="_blank" rel="noopener">Voir des exemples</a><button class="ghost" id="allTips" style="min-height:36px;padding:4px 14px;font-size:14px">Toutes les astuces</button></div>`;
+$('allTips').onclick=()=>tab('conseils');}
+
+/* Connexion */
+function netState(){const on=navigator.onLine;$('net').classList.toggle('off',!on);$('net').lastElementChild.textContent=on?'En ligne':'Hors ligne : tout marche quand même'}
+addEventListener('online',netState);addEventListener('offline',netState);netState();
+$('testNet').onclick=async()=>{$('netRes').textContent='Test en cours…';try{const t=Date.now(),r=await fetch('nouveautes.json?t='+t,{cache:'no-store'});if(!r.ok)throw 0;await r.json();$('netRes').textContent=`Connexion OK (${Date.now()-t} ms). Les nouveautés sont à jour.`}catch(e){$('netRes').textContent=navigator.onLine?"Le site ne répond pas pour l'instant. Réessaie dans un moment.":"Pas d'internet en ce moment. L'appli marche quand même."}};
 
 /* Installation */
 let promptEv=null;

@@ -1,0 +1,167 @@
+{
+ "editions": [
+  {
+   "date": "21 décembre 2026",
+   "titre": "Ta première sélection : 5 tenues pour allonger la silhouette",
+   "intro": "Pour une silhouette A, 100 % pantalons : taille haute, bas qui couvre la chaussure, du volume et de la couleur en haut.",
+   "tenues": [
+    {
+     "titre": "Décontracté marin",
+     "idee": "La marinière élargit les épaules, le flare foncé allonge la jambe, la semelle épaisse te grandit.",
+     "recherche_photo": "jean flare foncé marinière baskets",
+     "pieces": [
+      {
+       "nom": "Jean flare taille haute brut, longueur courte",
+       "magasin": "Kiabi",
+       "prix": "env. 20-25 €",
+       "pourquoi": "Le bas évasé équilibre les hanches et couvre la basket."
+      },
+      {
+       "nom": "Alternative : jean flare taille haute denim brut ONLY",
+       "magasin": "La Redoute",
+       "prix": "14,99 € (outlet, à vérifier)",
+       "url": "https://www.laredoute.fr/ppdp/prod-602218895.aspx",
+       "pourquoi": "Même coupe, à prix cassé tant qu'il en reste."
+      },
+      {
+       "nom": "Marinière col bateau, rentrée dans le jean",
+       "magasin": "Primark",
+       "prix": "env. 8-12 €",
+       "pourquoi": "Les rayures horizontales et le col bateau élargissent le haut."
+      },
+      {
+       "nom": "Baskets blanches à semelle épaisse",
+       "magasin": "Primark",
+       "prix": "env. 15-20 €",
+       "pourquoi": "Quelques centimètres de plus sans talons."
+      }
+     ],
+     "astuce": "Ajoute des créoles dorées : le regard monte vers le visage."
+    },
+    {
+     "titre": "Bureau ligne longue",
+     "idee": "Pantalon noir taille haute, blouse claire à volume en haut et ceinture fine : élégant et allongeant.",
+     "recherche_photo": "pantalon large noir blouse blanche manches bouffantes ceinture",
+     "pieces": [
+      {
+       "nom": "Pantalon large noir taille haute, fluide",
+       "magasin": "Kiabi",
+       "prix": "env. 20-25 €",
+       "pourquoi": "La jambe tombe droit depuis la hanche et fait une longue ligne."
+      },
+      {
+       "nom": "Blouse à manches bouffantes, blanche ou à pois",
+       "magasin": "Primark",
+       "prix": "env. 12-15 €",
+       "pourquoi": "Le volume aux épaules équilibre les hanches."
+      },
+      {
+       "nom": "Alternative : blouse à nouettes, à pois, manches bouffantes",
+       "magasin": "La Redoute",
+       "prix": "29,99 € (à vérifier)",
+       "url": "https://www.laredoute.fr/ppdp/prod-602768242.aspx",
+       "pourquoi": "Liens et effet basque marquent la taille."
+      },
+      {
+       "nom": "Ceinture fine noire ou dorée",
+       "magasin": "Primark",
+       "prix": "env. 4-6 €",
+       "pourquoi": "Souligne ta taille, ton point fort."
+      },
+      {
+       "nom": "Bottines à petit talon bloc, bout pointu",
+       "magasin": "Kiabi",
+       "prix": "env. 25-30 €",
+       "pourquoi": "Le bout pointu sous le pantalon allonge la jambe."
+      }
+     ],
+     "astuce": "Rentre la blouse dans le pantalon : sans ça, tu perds ta taille."
+    },
+    {
+     "titre": "Soirée couleur",
+     "idee": "Un pantalon large noir fluide et un haut cache-cœur vif : taille marquée, jambe interminable.",
+     "recherche_photo": "pantalon large noir fluide top cache-coeur couleur soirée",
+     "pieces": [
+      {
+       "nom": "Pantalon large fluide noir taille haute, effet satiné",
+       "magasin": "Kiabi",
+       "prix": "env. 20-25 €",
+       "pourquoi": "Il tombe droit depuis la hanche et couvre le talon : la jambe paraît très longue."
+      },
+      {
+       "nom": "Top cache-cœur manches bouffantes, bordeaux, émeraude ou bleu roi",
+       "magasin": "Primark",
+       "prix": "env. 12-15 €",
+       "pourquoi": "Le croisé marque la taille et les manches donnent du volume en haut."
+      },
+      {
+       "nom": "Escarpins nude ou noirs à bout pointu",
+       "magasin": "Primark",
+       "prix": "env. 15-20 €",
+       "pourquoi": "Le bout pointu qui dépasse du pantalon allonge la silhouette."
+      },
+      {
+       "nom": "Boucles d'oreilles pendantes dorées",
+       "magasin": "Primark",
+       "prix": "env. 4-6 €",
+       "pourquoi": "Le regard monte vers le visage."
+      }
+     ],
+     "astuce": "Fais faire l'ourlet avec tes talons : le pantalon doit frôler le sol."
+    },
+    {
+     "titre": "Week-end chic",
+     "idee": "Un pull court coloré sur un flare foncé, avec des bottines de la même couleur que le pantalon.",
+     "recherche_photo": "pull court col bateau couleur jean flare foncé bottines",
+     "pieces": [
+      {
+       "nom": "Pull court côtelé col bateau, couleur vive",
+       "magasin": "Primark",
+       "prix": "env. 12-15 €",
+       "pourquoi": "Le col bateau élargit les épaules et la coupe courte montre la taille."
+      },
+      {
+       "nom": "Pantalon flare ou jean flare foncé taille haute",
+       "magasin": "Kiabi",
+       "prix": "env. 20-25 €",
+       "pourquoi": "L'évasé en bas équilibre les hanches."
+      },
+      {
+       "nom": "Bottines à talon bloc, de la couleur du pantalon",
+       "magasin": "Kiabi",
+       "prix": "env. 25-30 €",
+       "pourquoi": "Pantalon et bottines de la même couleur : la jambe semble continue."
+      }
+     ],
+     "astuce": "Ajoute un foulard noué au cou ou un sac coloré pour la touche anti-fade."
+    },
+    {
+     "titre": "Sport et confort",
+     "idee": "Bas noir, haut court et clair : le confort sans perdre ta silhouette.",
+     "recherche_photo": "legging noir sweat court rose baskets",
+     "pieces": [
+      {
+       "nom": "Legging noir taille haute, opaque",
+       "magasin": "Primark",
+       "prix": "env. 8-12 €",
+       "pourquoi": "Le noir affine le bas, la taille haute garde la taille marquée."
+      },
+      {
+       "nom": "Sweat court ou gilet zippé court, rose ou blanc",
+       "magasin": "Kiabi",
+       "prix": "env. 15-20 €",
+       "pourquoi": "La couleur claire en haut équilibre les hanches."
+      },
+      {
+       "nom": "Baskets à semelle épaisse",
+       "magasin": "Primark",
+       "prix": "env. 15-20 €",
+       "pourquoi": "Un peu de hauteur, même en sport."
+      }
+     ],
+     "astuce": "Évite les sweats longs qui s'arrêtent sur les hanches : prends-les courts ou noue-les."
+    }
+   ]
+  }
+ ]
+}
