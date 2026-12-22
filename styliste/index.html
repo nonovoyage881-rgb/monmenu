@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mon styliste perso</title>
+<meta name="theme-color" content="#ff2e88">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff5f9,#1f0a17);--bubble:light-dark(#ffd6e8,#3a1230);--lilac:light-dark(#ece0ff,#2e2148);--ink:light-dark(#2a0d1f,#ffeaf4);--soft:light-dark(#8a4f6c,#e3b3ca);--pink:#ff2e88;--pink2:light-dark(#c4005f,#ff7ab5);--card:light-dark(#fff,#2a1023);--line:light-dark(#ffc2dc,#5a2445)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 "Quicksand","Nunito",system-ui,sans-serif;overflow-x:clip;padding-bottom:env(safe-area-inset-bottom)}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-weight:700;line-height:1.05;margin:0}
+button,select,input{font:inherit;font-size:16px;color:inherit}
+button{cursor:pointer;min-height:44px;border-radius:999px;border:0;padding:10px 20px;background:var(--pink);color:#fff;font-weight:700}
+button.ghost{background:transparent;color:var(--pink2);border:2px solid var(--pink2)}
+button:disabled{opacity:.5}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+select,input[type=text]{width:100%;min-height:44px;padding:10px 14px;border-radius:16px;border:2px solid var(--line);background:var(--card)}
+label{display:block;font-size:14px;font-weight:700;color:var(--soft);margin:0 0 4px}
+a{color:var(--pink2)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.note{font-size:13px;color:var(--soft)}
+.lead{color:var(--soft);margin:0 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-bottom:12px}
+.see{display:flex;flex-wrap:wrap;gap:8px;margin:4px 0 12px}
+.see a{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:999px;background:var(--lilac);color:var(--ink);font-weight:700;text-decoration:none}
+.see a.main{background:var(--ink);color:var(--bg)}
+h3.sub{font-size:26px;margin:30px 0 8px}
+.err{background:var(--bubble);border-radius:16px;padding:12px 14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{background:var(--bubble);padding-top:env(safe-area-inset-top)}
+.hero .wrap{padding-top:18px;padding-bottom:14px}
+.hero h1{font-size:clamp(34px,9vw,50px)}
+.hero p{color:var(--soft);margin:6px 0 12px}
+.vibes{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px}
+.vibes button{flex:none;background:var(--card);color:var(--ink);border:2px solid var(--line);padding:8px 16px}
+.vibes button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:2px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding-top:8px;padding-bottom:8px}
+nav button{flex:none;background:transparent;color:var(--soft);padding:8px 14px}
+nav button[aria-selected=true]{background:var(--pink);color:#fff}
+main section{display:none;padding:20px 0 70px}
+main section.on{display:block}
+main h2{font-size:clamp(28px,7vw,40px);margin-bottom:6px}
+
+.deck{max-width:520px;margin:0 auto}
+.mix{background:var(--card);border:2px solid var(--line);border-radius:28px;padding:16px;touch-action:pan-y;user-select:none;transition:transform .25s,opacity .25s;position:relative}
+.mix.drag{transition:none}
+.tag{position:absolute;top:-14px;right:18px;background:var(--pink);color:#fff;font-weight:700;font-size:13px;padding:4px 14px;border-radius:999px;transform:rotate(4deg)}
+.mix h3{font-size:clamp(26px,7vw,36px);margin:0 0 4px}
+.why{color:var(--soft);margin:0 0 12px;font-size:15px}
+.pc{display:flex;align-items:center;gap:10px;width:100%;background:var(--bg);color:var(--ink);border-radius:18px;padding:6px 12px;margin-bottom:6px;text-align:start;font-weight:500;font-size:15px;line-height:1.3}
+.pc i{flex:none;width:28px;height:28px;border-radius:50%;border:2px solid var(--line)}
+.pc small{display:block;color:var(--soft);font-size:12px;font-weight:700}
+.pc span{flex:1}
+.pc em{font-style:normal;color:var(--pink2);font-size:13px;font-weight:700}
+.acts{display:flex;justify-content:center;gap:14px;margin-top:14px}
+.acts button{width:64px;height:64px;padding:0;font-size:26px;line-height:1}
+.acts .no{background:var(--card);color:var(--soft);border:2px solid var(--line)}
+.acts .re{background:var(--lilac);color:var(--ink);font-size:22px}
+.stamp{position:absolute;top:24px;left:20px;font-weight:700;font-size:22px;padding:4px 12px;border:3px solid;border-radius:10px;transform:rotate(-10deg);color:var(--pink);opacity:var(--y,0)}
+.stamp.n{left:auto;right:20px;color:var(--soft);opacity:var(--n,0);transform:rotate(10deg)}
+.tips{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+.tip{flex:none;width:min(78vw,280px);scroll-snap-align:start;border-radius:24px;padding:18px;display:grid;gap:8px;align-content:start}
+.tip:nth-child(3n+1){background:var(--bubble)}.tip:nth-child(3n+2){background:var(--lilac)}.tip:nth-child(3n){background:var(--card);border:2px solid var(--line)}
+.tip b{font-family:"Playfair Display",Georgia,serif;font-style:italic;font-size:22px;line-height:1.1}
+.tip p{margin:0;font-size:15px}
+.bar{height:14px;border-radius:999px;background:var(--bubble);overflow:hidden;margin:8px 0 6px}
+.bar div{height:100%;background:var(--pink);border-radius:999px;transition:width .3s}
+.day{display:flex;align-items:center;gap:12px;padding:10px 0;border-bottom:1px solid var(--line);margin:0;font-size:16px;color:var(--ink);font-weight:500}
+.day input{flex:none;width:24px;height:24px;accent-color:var(--pink)}
+.day b{color:var(--pink2)}
+
+.wtools{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:8px}
+label.btn{display:inline-flex;align-items:center;min-height:44px;border-radius:999px;padding:10px 20px;background:var(--pink);color:#fff;font-weight:700;cursor:pointer;margin:0}
+label.btn.alt{background:var(--lilac);color:var(--ink)}
+.hidef{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.cats{display:flex;gap:6px;overflow-x:auto;margin:14px 0 4px;padding-bottom:4px}
+.cats button{flex:none;background:var(--card);color:var(--ink);border:2px solid var(--line);padding:6px 14px;font-size:14px}
+.cats button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.wgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,180px),1fr));gap:10px;margin-top:12px}
+.wi{background:var(--card);border:2px solid var(--line);border-radius:20px;overflow:hidden;display:grid}
+.wi img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:var(--bubble)}
+.wi .bd{padding:8px 10px 10px;display:grid;gap:6px;font-size:14px}
+.wi select{min-height:36px;padding:4px 8px;font-size:14px;border-radius:10px}
+.wi .acts2{display:flex;flex-wrap:wrap;gap:6px}
+.wi .acts2 button{min-height:36px;padding:6px 12px;font-size:13px}
+.compose{background:var(--bubble);border-radius:28px;padding:16px;margin:18px 0}
+.compose h3{font-size:26px;margin-bottom:8px}
+.tenue{background:var(--card);border:2px solid var(--line);border-radius:28px;padding:18px;margin:14px 0;overflow:hidden}
+.tenue h3{font-size:28px}
+.tenue .idee{color:var(--soft);margin:6px 0 12px}
+.piece{border-top:1px solid var(--line);padding:10px 0;display:grid;gap:2px}
+.piece b{font-weight:700}
+.piece .meta{font-size:14px;color:var(--soft)}
+.piece .links{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;font-weight:700}
+.col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;margin:-18px -18px 14px}
+.col img{width:100%;aspect-ratio:1;object-fit:cover;display:block;background:var(--bubble)}
+.lookpic{margin:-18px -18px 14px;background:var(--bubble);display:grid;gap:10px;justify-items:center;text-align:center;padding:18px}
+.lookpic img{width:calc(100% + 36px);margin:-18px -18px 0;aspect-ratio:4/5;object-fit:cover;display:block}
+.lookpic p{margin:0;font-size:15px;color:var(--soft);max-width:36ch}
+.astuce{background:var(--lilac);border-radius:16px;padding:10px 14px;margin-top:8px;font-size:15px}
+.ed-date{display:inline-block;background:var(--pink);color:#fff;border-radius:999px;padding:2px 12px;font-size:13px;font-weight:700;margin-bottom:6px}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(46%,180px),1fr));gap:10px;margin-top:14px}
+.gal figure{margin:0;position:relative}
+.gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:20px;display:block;background:var(--bubble)}
+.gal button{position:absolute;bottom:8px;right:8px;min-height:36px;padding:4px 12px;font-size:13px;background:var(--card);color:var(--ink)}
+.sheet{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;align-items:flex-end;justify-content:center;z-index:20}
+.sheet.on{display:flex}
+.sheet .in{background:var(--bg);border-radius:28px 28px 0 0;padding:20px 16px calc(20px + env(safe-area-inset-bottom));width:100%;max-width:560px;display:grid;gap:12px}
+.sheet img{width:120px;height:120px;object-fit:cover;border-radius:16px;justify-self:center}
+.choices{display:flex;flex-wrap:wrap;gap:8px}
+.choices button{background:var(--card);color:var(--ink);border:2px solid var(--line)}
+.choices button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.swr{display:flex;flex-wrap:wrap;gap:8px}
+.swr button{width:40px;height:40px;min-height:40px;padding:0;border:3px solid var(--line)}
+.swr button[aria-pressed=true]{border-color:var(--pink);box-shadow:0 0 0 3px var(--bg) inset}
+.rules{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.rule{border-radius:24px;padding:16px;background:var(--card);border:2px solid var(--line)}
+.rule h3{font-size:24px;margin-bottom:8px}
+.rule ul{margin:0;padding-left:18px}
+.yes{background:var(--bubble);border-color:transparent}
+.install{background:var(--ink);color:var(--bg);border-radius:20px;padding:12px 16px;margin:14px 0;display:none;gap:10px;align-items:center;justify-content:space-between}
+.install.on{display:flex}
+.install button{background:var(--pink)}
+</style>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+  <h1>Mon styliste perso</h1>
+  <p>Ton mood du jour ? Je te sors un look en pantalon taillé pour ta silhouette.</p>
+  <div class="vibes" id="vibes" role="group" aria-label="Mon mood"></div>
+</div></header>
+
+<nav><div class="wrap" role="tablist">
+  <button role="tab" data-t="home" aria-selected="true">Look du jour</button>
+  <button role="tab" data-t="ward" aria-selected="false">Mon dressing</button>
+  <button role="tab" data-t="nouv" aria-selected="false">Nouveautés</button>
+  <button role="tab" data-t="inspi" aria-selected="false">Moodboard</button>
+  <button role="tab" data-t="favs" aria-selected="false">Favoris</button>
+  <button role="tab" data-t="guide" aria-selected="false">Mon guide</button>
+</div></nav>
+
+<main class="wrap">
+<div class="install" id="install"><span>Installe l'appli sur ton téléphone</span><button id="installBtn">Installer</button></div>
+
+<section id="home" class="on">
+  <div class="deck">
+    <article class="mix" id="mix" aria-live="polite">
+      <span class="tag">Look du jour</span>
+      <span class="stamp">JE GARDE</span><span class="stamp n">NEXT</span>
+      <h3 id="mixName"></h3>
+      <p class="why" id="mixWhy"></p>
+      <div id="mixPieces"></div>
+      <div class="see" id="mixSee"></div>
+    </article>
+    <div class="acts">
+      <button class="no" id="mNo" aria-label="Passer ce look">✕</button>
+      <button class="re" id="mRe" aria-label="Tout mélanger">↻</button>
+      <button id="mYes" aria-label="Garder ce look en favori">♥</button>
+    </div>
+    <p class="note" style="text-align:center">Swipe à droite pour garder, à gauche pour passer. Touche une pièce pour la changer.</p>
+  </div>
+  <h3 class="sub">Astuces d'influenceuse</h3>
+  <div class="tips" id="tips"></div>
+  <h3 class="sub">Défi 7 jours, zéro look fade</h3>
+  <p class="note" style="margin:0" id="defiMsg"></p>
+  <div class="bar"><div id="defiBar"></div></div>
+  <div id="defi"></div>
+  <button class="ghost" id="defiReset" style="margin-top:12px">Recommencer le défi</button>
+</section>
+
+<section id="ward">
+  <h2>Mon dressing</h2>
+  <p class="lead">Photographie tes vêtements, un par photo. L'appli repère leur couleur et les assortit selon les règles de ta silhouette.</p>
+  <div class="wtools">
+    <label class="btn" for="wCam">Prendre une photo</label><input class="hidef" type="file" id="wCam" accept="image/*" capture="environment">
+    <label class="btn alt" for="wGal">Depuis ma galerie</label><input class="hidef" type="file" id="wGal" accept="image/*" multiple>
+  </div>
+  <p class="note">Astuce : pose la pièce à plat ou sur un cintre, devant un fond uni, à la lumière du jour.</p>
+  <div class="compose">
+    <h3>Habille-moi avec mon dressing</h3>
+    <div class="grid"><div><label for="wOcc">Occasion</label><select id="wOcc"><option>Décontracté</option><option>Bureau</option><option>Soirée</option><option>Sport / confort</option></select></div></div>
+    <div class="row"><button id="wGo">Crée-moi 3 tenues</button><button class="ghost" id="wMix">Mix surprise</button></div>
+    <div id="wOut"></div>
+  </div>
+  <div class="cats" id="wCats" role="group" aria-label="Filtrer"></div>
+  <div class="wgrid" id="wGrid"></div>
+</section>
+
+<section id="nouv">
+  <h2 id="nouvTitre"></h2>
+  <p class="lead" id="nouvIntro"></p>
+  <div id="nouvList"></div>
+</section>
+
+<section id="inspi">
+  <h2>Mon moodboard</h2>
+  <p class="lead">Les vraies femmes qui t'inspirent. Ouvre Pinterest ou TikTok, fais une capture d'écran du look, puis ajoute-la ici.</p>
+  <div class="see" id="seeInspi"></div>
+  <label class="btn" for="insFile">Ajouter une photo</label><input class="hidef" type="file" id="insFile" accept="image/*" multiple>
+  <div class="gal" id="gal"></div>
+</section>
+
+<section id="favs">
+  <h2>Mes favoris</h2>
+  <p class="lead">Tes coups de cœur, gardés sur ce téléphone.</p>
+  <div id="favList"></div>
+</section>
+
+<section id="guide">
+  <h2>Ma silhouette en A</h2>
+  <p class="lead">Hanches plus larges que les épaules, poitrine menue, taille très marquée, 100 % pantalons. Ton atout : ta taille fine. Le but : équilibrer, jamais cacher.</p>
+  <div class="rules">
+    <div class="rule yes"><h3>Je mise sur</h3><ul><li>Les cols bateau, carrés ou en V</li><li>Les manches bouffantes, les épaulettes</li><li>La couleur, les rayures et les motifs en haut</li><li>Les jeans flare, bootcut ou droits, taille haute</li><li>Les pantalons larges ou palazzo, fluides</li><li>Une ceinture à la taille, des vestes courtes</li></ul></div>
+    <div class="rule"><h3>J'évite</h3><ul><li>Les slims clairs très moulants</li><li>Les pantacourts et 7/8 avec des chaussures plates</li><li>Les poches, cargos et zips sur les hanches</li><li>Les hauts qui s'arrêtent pile aux hanches</li></ul></div>
+    <div class="rule yes"><h3>Bien choisir sa taille</h3><ul><li>Le bas se choisit selon les hanches : une taille au-dessus si le tissu est rigide</li><li>Ceinture qui baille dans le dos : ceinture ou retouche</li><li>Le haut dans ta taille habituelle, une au-dessus pour les blouses ajustées</li><li>L'ourlet se fait avec tes chaussures : le pantalon frôle le sol</li></ul></div>
+    <div class="rule"><h3>Chaussures</h3><ul><li>Bout pointu, nude ou couleur du pantalon : la jambe s'allonge</li><li>Pas de brides de cheville</li><li>Les semelles épaisses te grandissent</li></ul></div>
+  </div>
+  <h3 class="sub">Voir en vrai</h3>
+  <div class="see" id="real"></div>
+  <h3 class="sub">Ma sauvegarde</h3>
+  <p class="note" style="margin-top:0">Tout reste sur ce téléphone. Fais une sauvegarde de temps en temps, pour ne rien perdre si tu changes de téléphone.</p>
+  <div class="row"><button id="exp">Sauvegarder mes données</button><label class="btn alt" for="imp">Restaurer une sauvegarde</label><input class="hidef" type="file" id="imp" accept="application/json,.json"></div>
+  <p class="note" id="bkNote"></p>
+</section>
+</main>
+
+<div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="shT"><div class="in">
+  <h3 id="shT">C'est quoi, cette pièce ?</h3>
+  <img id="shImg" alt="">
+  <div class="choices" id="shCat"></div>
+  <label>Sa couleur (je l'ai devinée, corrige si besoin)</label>
+  <div class="swr" id="shCol"></div>
+  <div><label for="shName">Son petit nom (facultatif)</label><input type="text" id="shName" placeholder="ex. mon jean flare préféré"></div>
+  <div class="row"><button id="shOk">Ajouter à mon dressing</button><button class="ghost" id="shNo">Annuler</button></div>
+</div></div>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const pin=q=>'https://www.pinterest.fr/search/pins/?q='+encodeURIComponent(q);
+const tik=q=>'https://www.tiktok.com/search?q='+encodeURIComponent(q);
+const g=q=>'https://www.google.com/search?q='+encodeURIComponent(q);
+const gi=q=>'https://www.google.com/search?tbm=isch&q='+encodeURIComponent(q);
+const shopQ=(nom,mag)=>{const m=(mag||'').toLowerCase();return g(nom+(m.includes('kiabi')?' site:kiabi.com':m.includes('primark')?' site:primark.com':' '+(mag||'')))};
+const pick=a=>a[Math.floor(Math.random()*a.length)];
+
+/* Stockage des photos : IndexedDB, sur le téléphone */
+const DB=new Promise((ok,ko)=>{const r=indexedDB.open('styliste',1);r.onupgradeneeded=()=>{r.result.createObjectStore('photos');r.result.createObjectStore('items',{keyPath:'id'})};r.onsuccess=()=>ok(r.result);r.onerror=()=>ko(r.error)});
+const tx=async(st,mode,fn)=>{const d=await DB;return new Promise((ok,ko)=>{const t=d.transaction(st,mode);const s=t.objectStore(st);const r=fn(s);t.oncomplete=()=>ok(r&&r.result);t.onerror=()=>ko(t.error)})};
+const putPhoto=(id,blob)=>tx('photos','readwrite',s=>s.put(blob,id));
+const getPhoto=id=>tx('photos','readonly',s=>s.get(id));
+const delPhoto=id=>tx('photos','readwrite',s=>s.delete(id));
+const allKeys=()=>tx('photos','readonly',s=>s.getAllKeys());
+const putItem=v=>tx('items','readwrite',s=>s.put(v));
+const delItemDB=id=>tx('items','readwrite',s=>s.delete(id));
+const allItems=()=>tx('items','readonly',s=>s.getAll());
+const urls=new Map();
+async function urlOf(id){if(urls.has(id))return urls.get(id);const b=await getPhoto(id);if(!b)return '';const u=URL.createObjectURL(b);urls.set(id,u);return u}
+async function fillImgs(root=document){for(const im of root.querySelectorAll('img[data-pid]')){if(!im.src||im.dataset.done!=='1'){im.dataset.done='1';im.src=await urlOf(im.dataset.pid)}}}
+const newId=()=>Date.now().toString(36)+Math.random().toString(36).slice(2,7);
+async function shrink(file,max=1100){try{const bmp=await createImageBitmap(file);const s=Math.min(1,max/Math.max(bmp.width,bmp.height));const c=document.createElement('canvas');c.width=Math.round(bmp.width*s);c.height=Math.round(bmp.height*s);c.getContext('2d').drawImage(bmp,0,0,c.width,c.height);return await new Promise(r=>c.toBlob(b=>r(b||file),'image/jpeg',.85))}catch(e){return file}}
+
+/* Moods */
+const VIBES=[['P','Parisienne'],['C','Clean girl'],['G','Glam'],['S','Sporty chic'],['R','Rock'],['K','Coquette']];
+let vibe=store.get('sty.vibe','P');
+const vibeName=()=>(VIBES.find(v=>v[0]===vibe)||VIBES[0])[1];
+function drawVibes(){$('vibes').innerHTML=VIBES.map(([k,n])=>`<button data-v="${k}" aria-pressed="${k===vibe}">${n}</button>`).join('')}
+drawVibes();
+$('vibes').onclick=e=>{const v=e.target.dataset.v;if(!v)return;vibe=v;store.set('sty.vibe',v);drawVibes();newMix()};
+
+/* Look du jour */
+const T=[['Marinière col bateau','#ffffff','PCK','Les rayures et le col bateau élargissent les épaules'],['Blouse à manches bouffantes blanche','#ffffff','PCK','Le volume aux épaules équilibre tes hanches'],['Pull court col bateau fuchsia','#e0115f','PGK','Couleur + col bateau : tous les regards en haut'],['Top cache-cœur émeraude','#047857','GC','Le croisé dessine ta taille'],['Body col carré noir','#111111','CGR','Le col carré ouvre le haut du corps'],['Chemise satinée rose poudré','#f4b6c2','GKC','La matière brillante attire la lumière en haut'],['Top épaules dénudées rouge','#c8102e','GR','Tes épaules deviennent la star'],['Sweat court rose bonbon','#ff8fc0','SK','Court et clair : il montre ta taille'],['T-shirt blanc ajusté rentré','#ffffff','SCR','Simple, rentré, ta taille fait le reste'],['Top à basque bleu roi','#1d4ed8','GP','La basque marque la taille'],['Cardigan court boutonné porté seul','#ff6f9e','KPC',"Le petit gilet boutonné, l'it-pièce du moment"]];
+const B=[['Jean flare brut taille haute','#2b3a67','PCRS','Le flare équilibre les hanches'],['Pantalon large noir fluide','#111111','GCP','Il tombe droit et allonge la jambe'],['Jean droit foncé taille haute','#34446e','PCRS','La valeur sûre, foncée et nette'],['Pantalon à pinces camel','#c19a6b','PC','Les pinces marquent la taille'],['Pantalon palazzo bordeaux','#7a1631','GK','Le palazzo fluide glisse sur les hanches'],['Jean flare noir enduit','#1a1a1a','RG','Effet cuir, ligne longue'],['Jogging large noir taille haute','#222222','S','Version confort, toujours taille haute'],['Pantalon flare côtelé chocolat','#4a2c20','PK','La matière chaude, la coupe flatteuse'],['Pantalon de tailleur gris anthracite','#3d3d45','CP','Le chic du bureau, en version longue']];
+const C=[['Baskets blanches à semelle épaisse','#ffffff','SCPR'],['Bottines pointues à talon bloc noires','#111111','PRGC'],['Escarpins nude à bout pointu','#e3bfa4','GCK'],['Mocassins chunky noirs','#111111','PCR'],['Santiags noires','#111111','R'],['Ballerines pointues rouges','#c8102e','KP'],['Mules à talon pointues noires','#111111','G']];
+const A=[['Ceinture fine dorée','#d4af37','PCGK'],['Créoles dorées XL','#d4af37','GCRS'],['Nœud en satin dans les cheveux','#f4b6c2','K'],['Sac rouge cerise','#c8102e','PGK'],['Foulard en soie noué au cou','#1d4ed8','P'],['Collier de perles','#f5f0e6','KC'],['Lunettes œil-de-chat','#111111','PR'],['Casquette et chaussettes blanches','#ffffff','S'],['Ceinture cloutée noire','#111111','R'],['Blazer cintré à épaulettes','#111111','PCG']];
+const NAMES={P:['Café en terrasse','Rive gauche','Dimanche à Paris','Parisienne sans effort'],C:['Clean & chic','Quiet luxury à petit prix','Minimal mais jamais fade','That girl au bureau'],G:['Main character','Soirée qui brille','Red carpet du samedi','Night out'],S:['Sporty chic','Brunch & baskets','Off-duty','Running errands en beauté'],R:['Rock & chic','Concert du vendredi','Bad girl élégante','Cuir & attitude'],K:['Coquette','Nœuds & perles','Rose bonbon','Romantique moderne']};
+const TIPS=[['Le french tuck','Rentre juste le devant de ton haut dans le pantalon : ta taille apparaît sans effort.','french tuck pantalon taille haute'],['La règle sandwich','Chaussures de la même couleur que ton haut : le look est équilibré.','sandwich rule outfit couleur chaussures haut'],['Ceinture sur le blazer','Ferme ta veste avec une ceinture fine : épaules structurées et taille marquée.','ceinture sur blazer tenue'],['Le total look','Une seule couleur de la tête aux pieds : tu parais plus grande et tellement chic.','total look monochrome pantalon large'],['Le sac qui claque','Look neutre + un sac rouge cerise ou fuchsia : fini le fade en une seconde.','sac rouge look neutre pantalon'],["L'ourlet au sol",'Ton pantalon doit frôler le sol avec tes chaussures : des jambes plus longues.','pantalon large ourlet long talons'],['Les épaules en vedette','Col bateau, épaules dénudées ou épaulettes : ton haut équilibre tes hanches.','top épaules dénudées pantalon flare'],['Le jean brut + blanc','Jean foncé taille haute et haut blanc lumineux : le combo intemporel.','jean brut haut blanc look'],['Les bijoux en haut','Créoles XL, colliers, foulard : on attire le regard vers ton visage.','créoles dorées look minimal']];
+const filt=a=>{const f=a.filter(x=>x[2].includes(vibe));return f.length?f:a};
+let mix={};
+const LBL={t:'Le haut',b:'Le pantalon',c:'Les chaussures',a:"L'accessoire"};
+function newMix(){mix={name:pick(NAMES[vibe]||NAMES.P),t:pick(filt(T)),b:pick(filt(B)),c:pick(filt(C)),a:pick(filt(A))};drawMix()}
+function drawMix(){
+  $('mixName').textContent=mix.name;$('mixWhy').textContent=mix.t[3]+'. '+mix.b[3]+'.';
+  $('mixPieces').innerHTML=['t','b','c','a'].map(k=>`<button class="pc" data-k="${k}"><i style="background:${mix[k][1]}"></i><span><small>${LBL[k]}</small>${esc(mix[k][0])}</span><em>changer</em></button>`).join('');
+  const q=`${mix.t[0]} ${mix.b[0]} silhouette poire`;
+  $('mixSee').innerHTML=`<a class="main" href="${pin(q)}" target="_blank" rel="noopener">Voir ce look sur de vraies femmes</a><a href="${shopQ(mix.b[0],'Kiabi')}" target="_blank" rel="noopener">Shopper le pantalon</a>`;
+}
+$('mixPieces').onclick=e=>{const b=e.target.closest('.pc');if(!b)return;const k=b.dataset.k,src=filt({t:T,b:B,c:C,a:A}[k]);let n;do{n=pick(src)}while(src.length>1&&n===mix[k]);mix[k]=n;drawMix()};
+function addFav(t){const f=store.get('sty.favs',[]);f.unshift(Object.assign({quand:new Date().toLocaleDateString('fr-FR')},t));store.set('sty.favs',f)}
+const mixFav=()=>({titre:mix.name,idee:`Mon look ${vibeName()} en mix & match.`,recherche_photo:mix.t[0]+' '+mix.b[0],pieces:['t','b','c','a'].map(k=>({nom:mix[k][0],magasin:'Kiabi ou Primark',prix:'',pourquoi:mix[k][3]||''})),astuce:pick(TIPS)[1]});
+const card0=$('mix');
+function swipe(dir){if(dir>0)addFav(mixFav());card0.style.transform=`translateX(${dir*120}%) rotate(${dir*14}deg)`;card0.style.opacity='0';setTimeout(()=>{card0.style.transition='none';card0.style.transform='';card0.style.setProperty('--y',0);card0.style.setProperty('--n',0);newMix();requestAnimationFrame(()=>{card0.style.transition='';card0.style.opacity='1'})},250)}
+$('mYes').onclick=()=>swipe(1);$('mNo').onclick=()=>swipe(-1);$('mRe').onclick=newMix;
+{let x0=null,dx=0;card0.addEventListener('pointerdown',e=>{if(e.target.closest('a,button'))return;x0=e.clientX;dx=0;card0.classList.add('drag')});addEventListener('pointermove',e=>{if(x0==null)return;dx=e.clientX-x0;card0.style.transform=`translateX(${dx}px) rotate(${dx/20}deg)`;card0.style.setProperty('--y',Math.max(0,dx/100));card0.style.setProperty('--n',Math.max(0,-dx/100))});addEventListener('pointerup',()=>{if(x0==null)return;x0=null;card0.classList.remove('drag');if(Math.abs(dx)>90)swipe(Math.sign(dx));else{card0.style.transform='';card0.style.setProperty('--y',0);card0.style.setProperty('--n',0)}})}
+newMix();
+$('tips').innerHTML=TIPS.map(([t,d,q])=>`<div class="tip"><b>${t}</b><p>${d}</p><a href="${pin(q)}" target="_blank" rel="noopener">Voir des exemples</a></div>`).join('');
+
+/* Défi */
+const DEFI=['Le french tuck dans ton pantalon taille haute','Une couleur vive en haut, tout le reste foncé',"Un total look d'une seule couleur",'La ceinture par-dessus une veste ou un gilet','La règle sandwich : chaussures de la couleur du haut','Un accessoire qui claque : sac, foulard ou créoles XL','Ton look préféré de la semaine, en photo dans ton moodboard'];
+let defi=store.get('sty.defi',[]);
+function drawDefi(){$('defi').innerHTML=DEFI.map((d,i)=>`<label class="day"><input type="checkbox" data-d="${i}" ${defi[i]?'checked':''}><span><b>Jour ${i+1}</b> · ${esc(d)}</span></label>`).join('');const n=defi.filter(Boolean).length;$('defiBar').style.width=(n/7*100)+'%';$('defiMsg').textContent=n===7?"Défi terminé, bravo ! Tu n'es jamais fade.":n?`${n} jour${n>1?'s':''} sur 7, continue !`:"Une mission par jour pour oser. Coche quand c'est fait."}
+drawDefi();
+$('defi').onchange=e=>{const i=e.target.dataset.d;if(i==null)return;defi[i]=e.target.checked;store.set('sty.defi',defi);drawDefi()};
+$('defiReset').onclick=()=>{defi=[];store.set('sty.defi',defi);drawDefi()};
+
+/* Onglets */
+function tab(t){document.querySelectorAll('nav button').forEach(x=>x.setAttribute('aria-selected',x.dataset.t===t));document.querySelectorAll('main section').forEach(s=>s.classList.toggle('on',s.id===t));if(t==='favs')drawFavs();scrollTo({top:0})}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>tab(b.dataset.t));
+
+/* Couleurs du dressing */
+const COLS=[['noir','#111111',1],['blanc','#ffffff',1],['gris','#8a8a8f',1],['beige','#e6d3b3',1],['camel','#c19a6b',1],['marron','#5a3a26',1],['marine','#1f2a4d',1],['jean','#4a6fa5',1],['bordeaux','#7a1631',0],['rouge','#c8102e',0],['rose','#f4a6c0',0],['fuchsia','#e0115f',0],['orange','#ff7a2e',0],['jaune','#f2c230',0],['vert','#2f8f4e',0],['kaki','#6b6b3a',1],['bleu','#1d4ed8',0],['violet','#7b3fbf',0],['doré','#d4af37',1]];
+const colOf=n=>COLS.find(c=>c[0]===n)||COLS[0];
+const hex2=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const lumOf=h=>{const[r,g2,b]=hex2(h);return (0.299*r+0.587*g2+0.114*b)/255};
+async function guessColor(blob){try{const bmp=await createImageBitmap(blob);const c=document.createElement('canvas');c.width=c.height=40;const x=c.getContext('2d');const s=Math.min(bmp.width,bmp.height)*.5;x.drawImage(bmp,(bmp.width-s)/2,(bmp.height-s)/2,s,s,0,0,40,40);const d=x.getImageData(0,0,40,40).data;let r=0,g2=0,b=0,n=0;for(let i=0;i<d.length;i+=4){r+=d[i];g2+=d[i+1];b+=d[i+2];n++}r/=n;g2/=n;b/=n;let best=COLS[0],bd=1e9;for(const c2 of COLS){const[R,G,Bb]=hex2(c2[1]);const dd=(R-r)**2*.3+(G-g2)**2*.59+(Bb-b)**2*.11;if(dd<bd){bd=dd;best=c2}}return best[0]}catch(e){return 'noir'}}
+
+/* Dressing */
+const CATS=[['tout','Tout'],['haut','Hauts'],['pantalon','Pantalons'],['veste','Vestes'],['chaussures','Chaussures'],['accessoire','Accessoires']];
+const CATN={haut:'Haut',pantalon:'Pantalon',veste:'Veste',chaussures:'Chaussures',accessoire:'Accessoire'};
+let items=[],wCat='tout';
+async function loadItems(){try{items=await allItems()||[]}catch(e){items=[]}drawWard()}
+const nameOf=v=>v.nom||(CATN[v.categorie]+' '+v.couleur);
+function drawWard(){
+  const all=items.slice().sort((a,b)=>String(b.ajout).localeCompare(String(a.ajout)));
+  $('wCats').innerHTML=CATS.map(([k,n])=>`<button data-c="${k}" aria-pressed="${k===wCat}">${n} · ${k==='tout'?all.length:all.filter(x=>x.categorie===k).length}</button>`).join('');
+  const list=wCat==='tout'?all:all.filter(x=>x.categorie===wCat);
+  $('wGrid').innerHTML=list.length?list.map(v=>`<article class="wi"><img data-pid="${esc(v.id)}" alt="${esc(nameOf(v))}"><div class="bd"><b>${esc(nameOf(v))}</b><span class="note">${esc(CATN[v.categorie])} · ${esc(v.couleur)}</span><div class="acts2"><button data-with="${esc(v.id)}">Tenues avec</button><button class="ghost" data-wdel="${esc(v.id)}">Supprimer</button></div></div></article>`).join(''):`<p class="note">${all.length?'Rien dans cette catégorie.':'Ton dressing est vide. Commence par 3 pantalons, 5 hauts et 2 paires de chaussures : de quoi faire déjà plus de 20 tenues.'}</p>`;
+  fillImgs($('wGrid'));
+}
+$('wCats').onclick=e=>{const c=e.target.closest('button')?.dataset.c;if(!c)return;wCat=c;drawWard()};
+$('wGrid').onclick=async e=>{const w=e.target.dataset.with,d=e.target.dataset.wdel;if(w)compose(w);if(d){if(e.target.dataset.sure!=='1'){e.target.dataset.sure='1';e.target.textContent='Confirmer';return}await delItemDB(d);await delPhoto(d);items=items.filter(x=>x.id!==d);drawWard()}};
+
+/* Fiche d'ajout */
+let queue=[],cur=null;
+async function addFiles(fs){queue.push(...fs);if(!cur)nextSheet()}
+async function nextSheet(){
+  const f=queue.shift();if(!f){cur=null;$('sheet').classList.remove('on');return}
+  const blob=await shrink(f);cur={blob,cat:null,col:await guessColor(blob)};
+  $('shImg').src=URL.createObjectURL(blob);$('shName').value='';
+  drawSheet();$('sheet').classList.add('on');
+}
+function drawSheet(){
+  $('shCat').innerHTML=Object.entries(CATN).map(([k,n])=>`<button data-k="${k}" aria-pressed="${cur.cat===k}">${n}</button>`).join('');
+  $('shCol').innerHTML=COLS.map(([n,h])=>`<button data-n="${n}" aria-pressed="${cur.col===n}" style="background:${h}" aria-label="${n}"></button>`).join('');
+  $('shOk').disabled=!cur.cat;
+}
+$('shCat').onclick=e=>{const k=e.target.dataset.k;if(!k)return;cur.cat=k;drawSheet()};
+$('shCol').onclick=e=>{const n=e.target.dataset.n;if(!n)return;cur.col=n;drawSheet()};
+$('shOk').onclick=async()=>{const id=newId();await putPhoto(id,cur.blob);const v={id,categorie:cur.cat,couleur:cur.col,nom:$('shName').value.trim(),ajout:new Date().toISOString()};await putItem(v);items.push(v);drawWard();nextSheet()};
+$('shNo').onclick=()=>nextSheet();
+$('wCam').onchange=()=>{const f=[...$('wCam').files];$('wCam').value='';addFiles(f)};
+$('wGal').onchange=()=>{const f=[...$('wGal').files];$('wGal').value='';addFiles(f)};
+
+/* Les règles de styliste pour assortir */
+const isN=v=>colOf(v.couleur)[2]===1;
+const dark=v=>lumOf(colOf(v.couleur)[1])<.4;
+function score(t,b,s,occ){
+  let sc=0,why=[];
+  if(dark(b)){sc+=3;why.push('Pantalon foncé : il affine et allonge la jambe')}
+  if(!isN(t)){sc+=2;why.push('La couleur est en haut : elle équilibre tes hanches')}else if(!dark(t)&&dark(b)){sc+=2;why.push('Haut clair, pantalon foncé : le contraste parfait pour ta silhouette')}
+  if(!isN(t)&&!isN(b)&&t.couleur!==b.couleur){sc-=4}
+  if(t.couleur===b.couleur){sc+=1;why.push("Total look d'une couleur : tu parais plus grande")}
+  if(s){if(s.couleur===t.couleur){sc+=2;why.push('Règle sandwich : chaussures de la couleur du haut')}else if(s.couleur===b.couleur){sc+=1;why.push('Chaussures de la couleur du pantalon : la jambe continue')}else if(!isN(s)&&!isN(t)&&s.couleur!==t.couleur)sc-=2}
+  if(occ==='Bureau'&&isN(t)&&isN(b))sc+=1;
+  if(occ==='Soirée'&&(t.couleur==='noir'||!isN(t)))sc+=1;
+  return {sc:sc+Math.random()*1.5,why};
+}
+const by=c=>items.filter(v=>v.categorie===c);
+let wLooks=[];
+function build(focus,n){
+  const H=by('haut'),P=by('pantalon'),S=by('chaussures'),V=by('veste'),A2=by('accessoire'),occ=$('wOcc').value;
+  if(!H.length||!P.length)return null;
+  const f=focus&&items.find(x=>x.id===focus);
+  const combos=[];
+  for(const t of H)for(const b of P){if(f&&['haut','pantalon'].includes(f.categorie)&&f.id!==t.id&&f.id!==b.id)continue;const s=f&&f.categorie==='chaussures'?f:(S.length?S.reduce((x,y)=>score(t,b,y,occ).sc>score(t,b,x,occ).sc?y:x):null);const r=score(t,b,s,occ);combos.push({t,b,s,...r})}
+  combos.sort((a,b)=>b.sc-a.sc);
+  const out=[],used=new Set();
+  for(const c of combos){const k=c.t.id+c.b.id;if(used.has(k))continue;used.add(k);out.push(c);if(out.length>=n)break}
+  const off=Math.floor(Math.random()*4),NM=NAMES[vibe]||NAMES.P;
+  return out.map((c,i)=>{
+    const ids=[c.t.id,c.b.id];if(c.s)ids.push(c.s.id);
+    const v=f&&['veste','accessoire'].includes(f.categorie)?f:(V.length&&(occ==='Bureau'||Math.random()<.4)?pick(V):(A2.length?pick(A2):null));if(v)ids.push(v.id);
+    const ps=ids.map(id=>{const x=items.find(y=>y.id===id);return {nom:nameOf(x),magasin:'Mon dressing',prix:'',pourquoi:''}});
+    if(!S.length)ps.push({nom:'Bottines pointues noires',magasin:'Kiabi',prix:'env. 30 €',pourquoi:'Ajoute-les à ton dressing : elles vont avec tout et allongent la jambe.'});
+    return {titre:NM[(i+off)%NM.length],idee:c.why[0]||'Un mix équilibré de ton dressing.',imgs:ids,pieces:ps,astuce:c.why.slice(1).join('. ')||pick(TIPS)[1]};
+  });
+}
+function compose(focus){
+  wLooks=build(focus,3);
+  $('wOut').innerHTML=!wLooks?'<p class="err">Ajoute au moins un haut et un pantalon à ton dressing pour que je compose des tenues.</p>':wLooks.length?wLooks.map((t,i)=>card(t,i)).join(''):'<p class="err">Pas de tenue trouvée avec cette pièce.</p>';
+  fillImgs($('wOut'));$('wOut').scrollIntoView({behavior:'smooth',block:'start'});
+}
+$('wGo').onclick=()=>compose(null);
+$('wMix').onclick=()=>{const r=build(null,8);if(!r){compose(null);return}wLooks=[pick(r)];$('wOut').innerHTML=card(wLooks[0],0);fillImgs($('wOut'))};
+$('wOut').onclick=e=>{const i=e.target.dataset.fav;if(i==null)return;addFav(wLooks[i]);e.target.textContent='Gardé ♥';e.target.disabled=true};
+
+/* Cartes */
+let lp=store.get('sty.lookPics',{}),pendKey=null;
+function picSlot(key){const id=lp[key];return `<div class="lookpic" data-k="${esc(key)}">`+(id?`<img data-pid="${esc(id)}" alt="Le look porté"><button class="ghost" data-addpic="1">Changer la photo</button>`:`<p>Vois ce look sur une vraie femme : touche « Voir ce look sur de vraies femmes », fais une capture, puis ajoute-la ici.</p><button data-addpic="1">Ajouter la photo de ce look</button>`)+`</div>`}
+function card(t,i,fav){
+  const look=(t.recherche_photo||(t.pieces||[]).map(p=>p.nom).join(' '))+' femme silhouette poire';
+  const top=t.imgs&&t.imgs.length?`<div class="col">${t.imgs.slice(0,4).map(id=>`<img data-pid="${esc(id)}" alt="Ma pièce">`).join('')}</div>`:picSlot(t.titre);
+  const pcs=(t.pieces||[]).map(p=>`<div class="piece"><b>${esc(p.nom)}</b><span class="meta">${esc([p.magasin,p.prix].filter(Boolean).join(' · '))}</span>${p.pourquoi?`<span>${esc(p.pourquoi)}</span>`:''}${p.magasin==='Mon dressing'?'':`<span class="links"><a href="${p.url&&/^https:\/\//.test(p.url)?esc(p.url):shopQ(p.nom,p.magasin)}" target="_blank" rel="noopener">Trouver l'article</a><a href="${gi(p.nom+' porté femme')}" target="_blank" rel="noopener">Voir porté</a></span>`}</div>`).join('');
+  return `<article class="tenue">${top}<h3>${esc(t.titre)}</h3><p class="idee">${esc(t.idee)}</p><div class="see"><a class="main" href="${pin(look)}" target="_blank" rel="noopener">Voir ce look sur de vraies femmes</a><a href="${tik(look)}" target="_blank" rel="noopener">Sur TikTok</a></div>${pcs}${t.astuce?`<div class="astuce">${esc(t.astuce)}</div>`:''}<div class="row" style="margin-top:12px">${fav?`<button class="ghost" data-del="${i}">Retirer</button>`:`<button class="ghost" data-fav="${i}">♥ Garder en favori</button>`}</div></article>`;
+}
+const look1=$('lookFile')||(()=>{const x=document.createElement('input');x.type='file';x.accept='image/*';x.className='hidef';x.id='lookFile';document.body.append(x);return x})();
+document.addEventListener('click',e=>{if(!e.target.dataset||!e.target.dataset.addpic)return;pendKey=e.target.closest('.lookpic').dataset.k;look1.click()});
+look1.onchange=async()=>{const f=look1.files[0];look1.value='';if(!f||!pendKey)return;const id=newId();await putPhoto(id,await shrink(f));lp[pendKey]=id;store.set('sty.lookPics',lp);document.querySelectorAll('.lookpic').forEach(d=>{if(d.dataset.k===pendKey){d.outerHTML=picSlot(pendKey)}});fillImgs()};
+
+/* Nouveautés */
+const NOUV={date:'21 décembre 2026',titre:'Ta première sélection : 5 tenues pour allonger la silhouette',intro:'Pour une silhouette A, 100 % pantalons : taille haute, bas qui couvre la chaussure, du volume et de la couleur en haut.',tenues:[
+{titre:'Décontracté marin',idee:'La marinière élargit les épaules, le flare foncé allonge la jambe, la semelle épaisse te grandit.',recherche_photo:'jean flare foncé marinière baskets',pieces:[{nom:'Jean flare taille haute brut, longueur courte',magasin:'Kiabi',prix:'env. 20-25 €'},{nom:'Marinière col bateau, rentrée dans le jean',magasin:'Primark',prix:'env. 8-12 €'},{nom:'Baskets blanches à semelle épaisse',magasin:'Primark',prix:'env. 15-20 €'}],astuce:'Ajoute des créoles dorées : le regard monte vers le visage.'},
+{titre:'Bureau ligne longue',idee:'Pantalon noir taille haute, blouse claire à volume en haut et ceinture fine.',recherche_photo:'pantalon large noir blouse blanche manches bouffantes ceinture',pieces:[{nom:'Pantalon large noir taille haute, fluide',magasin:'Kiabi',prix:'env. 20-25 €'},{nom:'Blouse à manches bouffantes',magasin:'Primark',prix:'env. 12-15 €'},{nom:'Ceinture fine noire ou dorée',magasin:'Primark',prix:'env. 4-6 €'},{nom:'Bottines à petit talon bloc, bout pointu',magasin:'Kiabi',prix:'env. 25-30 €'}],astuce:'Rentre la blouse dans le pantalon : sans ça, tu perds ta taille.'},
+{titre:'Soirée couleur',idee:'Un pantalon large noir fluide et un haut cache-cœur vif : taille marquée, jambe interminable.',recherche_photo:'pantalon large noir fluide top cache-coeur couleur soirée',pieces:[{nom:'Pantalon large fluide noir taille haute, effet satiné',magasin:'Kiabi',prix:'env. 20-25 €'},{nom:'Top cache-cœur manches bouffantes, bordeaux ou émeraude',magasin:'Primark',prix:'env. 12-15 €'},{nom:'Escarpins nude ou noirs à bout pointu',magasin:'Primark',prix:'env. 15-20 €'}],astuce:"Fais faire l'ourlet avec tes talons : le pantalon doit frôler le sol."},
+{titre:'Week-end chic',idee:'Un pull court coloré sur un flare foncé, avec des bottines de la couleur du pantalon.',recherche_photo:'pull court col bateau couleur jean flare foncé bottines',pieces:[{nom:'Pull court côtelé col bateau, couleur vive',magasin:'Primark',prix:'env. 12-15 €'},{nom:'Pantalon flare foncé taille haute',magasin:'Kiabi',prix:'env. 20-25 €'},{nom:'Bottines à talon bloc, de la couleur du pantalon',magasin:'Kiabi',prix:'env. 25-30 €'}],astuce:'Ajoute un foulard noué au cou ou un sac coloré.'},
+{titre:'Sport et confort',idee:'Bas noir, haut court et clair : le confort sans perdre ta silhouette.',recherche_photo:'legging noir sweat court rose baskets',pieces:[{nom:'Legging noir taille haute, opaque',magasin:'Primark',prix:'env. 8-12 €'},{nom:'Sweat court ou gilet zippé court, rose ou blanc',magasin:'Kiabi',prix:'env. 15-20 €'},{nom:'Baskets à semelle épaisse',magasin:'Primark',prix:'env. 15-20 €'}],astuce:'Évite les sweats longs qui s’arrêtent sur les hanches.'}]};
+$('nouvTitre').textContent=NOUV.titre;$('nouvIntro').textContent=NOUV.intro;
+$('nouvList').innerHTML=`<span class="ed-date">${NOUV.date}</span>`+NOUV.tenues.map((t,i)=>card(t,i)).join('');
+$('nouvList').onclick=e=>{const i=e.target.dataset.fav;if(i==null)return;addFav(NOUV.tenues[i]);e.target.textContent='Gardé ♥';e.target.disabled=true};
+
+/* Favoris */
+function drawFavs(){const f=store.get('sty.favs',[]);$('favList').innerHTML=f.length?f.map((t,i)=>card(t,i,true)).join(''):'<p class="note">Pas encore de coup de cœur. Swipe à droite dans Look du jour pour en garder un.</p>';fillImgs($('favList'))}
+$('favList').onclick=e=>{const i=e.target.dataset.del;if(i==null)return;const f=store.get('sty.favs',[]);f.splice(+i,1);store.set('sty.favs',f);drawFavs()};
+
+/* Moodboard */
+let mood=store.get('sty.mood',[]);
+function drawGal(){$('gal').innerHTML=mood.length?mood.map(id=>`<figure><img data-pid="${esc(id)}" alt="Mon inspiration"><button data-rm="${esc(id)}">Retirer</button></figure>`).join(''):'<p class="note">Pas encore de photo. Commence par une capture d\'écran d\'un look Pinterest ou TikTok.</p>';fillImgs($('gal'))}
+$('insFile').onchange=async()=>{const fs=[...$('insFile').files];$('insFile').value='';for(const f of fs){const id=newId();await putPhoto(id,await shrink(f));mood.unshift(id)}store.set('sty.mood',mood);drawGal()};
+$('gal').onclick=async e=>{const id=e.target.dataset.rm;if(!id)return;if(e.target.dataset.sure!=='1'){e.target.dataset.sure='1';e.target.textContent='Confirmer';return}mood=mood.filter(x=>x!==id);store.set('sty.mood',mood);await delPhoto(id);drawGal()};
+$('seeInspi').innerHTML=`<a class="main" href="${pin('tenue pantalon silhouette poire femme')}" target="_blank" rel="noopener">Pinterest : silhouette poire</a><a href="${tik('morphologie A tenue pantalon')}" target="_blank" rel="noopener">TikTok : morphologie A</a><a href="${tik('Cristina Cordula morphologie A')}" target="_blank" rel="noopener">Conseils Cristina Cordula</a>`;
+const real=[['Tenues silhouette poire','tenue femme silhouette poire pantalon'],['Jean flare','jean flare taille haute morphologie A'],['Pantalon large','pantalon large taille haute silhouette poire'],['Manches bouffantes','haut manches bouffantes morphologie A'],['Look bureau','tenue bureau pantalon morphologie A'],['Look soirée','tenue soirée pantalon silhouette poire'],['Petite taille','tenue pantalon femme petite taille']];
+$('real').innerHTML=real.map(([n,q],i)=>`<a ${i?'':'class="main"'} href="${pin(q)}" target="_blank" rel="noopener">${n}</a>`).join('');
+
+/* Sauvegarde */
+const b64=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)});
+$('exp').onclick=async()=>{
+  $('bkNote').textContent='Préparation de la sauvegarde…';
+  const keys=await allKeys(),photos={};for(const k of keys){const b=await getPhoto(k);if(b)photos[k]=await b64(b)}
+  const data={v:1,items:await allItems(),photos,local:Object.fromEntries(Object.keys(localStorage).filter(k=>k.startsWith('sty.')).map(k=>[k,localStorage.getItem(k)]))};
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(data)],{type:'application/json'}));a.download='sauvegarde-styliste-'+new Date().toLocaleDateString('fr-CA')+'.json';document.body.append(a);a.click();a.remove();
+  $('bkNote').textContent='Sauvegarde téléchargée. Garde-la dans tes fichiers ou ton Drive.';
+};
+$('imp').onchange=async()=>{
+  const f=$('imp').files[0];$('imp').value='';if(!f)return;
+  try{const d=JSON.parse(await f.text());for(const [k,u] of Object.entries(d.photos||{})){const r=await fetch(u);await putPhoto(k,await r.blob())}for(const v of d.items||[])await putItem(v);for(const [k,v] of Object.entries(d.local||{}))if(k.startsWith('sty.'))localStorage.setItem(k,v);$('bkNote').textContent='Sauvegarde restaurée.';setTimeout(()=>location.reload(),600)}catch(e){$('bkNote').textContent="Ce fichier n'est pas une sauvegarde valide."}
+};
+
+/* Installation */
+let promptEv=null;
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();promptEv=e;$('install').classList.add('on')});
+$('installBtn').onclick=async()=>{if(!promptEv)return;promptEv.prompt();await promptEv.userChoice;promptEv=null;$('install').classList.remove('on')};
+if('serviceWorker' in navigator&&location.protocol==='https:')navigator.serviceWorker.register('sw.js');
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+
+loadItems();drawGal();
+}
+</script>
+</body>
+</html>
