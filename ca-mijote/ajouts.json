@@ -1,6 +1,6 @@
 {
- "version": 3,
- "maj": "2026-12-20",
+ "version": 4,
+ "maj": "2026-12-23",
  "recettes": [
   {
    "id": "c-briochettes",
@@ -340,6 +340,175 @@
    "acc": "Petits pois et poivron dans le riz",
    "tip": "La cuillère d'eau ajoutée avant de réchauffer garde le riz moelleux. Les boîtes se gardent 3 jours au réfrigérateur.",
    "img": "photos/c-riz-espagnole.jpg"
+  },
+  {
+   "id": "c-sables-comte-noix",
+   "t": "Sablés comté et noix",
+   "c": "apero",
+   "pour": "30 sablés",
+   "lvl": "Très facile",
+   "prep": 15,
+   "cook": 12,
+   "rest": 20,
+   "temp": "Four 180 °C",
+   "kcal": "55 kcal / sablé",
+   "intro": "Le grand classique de l'apéro de fêtes : un sablé fondant au comté, croquant de noix. Sans rouleau : on forme un boudin et on tranche.",
+   "art": {
+    "k": "plate",
+    "base": "#fbf6ea",
+    "swirl": null,
+    "g": [
+     "#e8b860",
+     "#8a5a2b"
+    ],
+    "cookie": true
+   },
+   "ing": [
+    "100 g de comté en morceaux",
+    "50 g de cerneaux de noix",
+    "120 g de farine",
+    "80 g de beurre froid en dés",
+    "1 jaune d'œuf",
+    "Poivre du moulin",
+    "Fleur de sel (facultatif)"
+   ],
+   "st": [
+    "Mettez le comté dans le bol et râpez-le. {10 s|vit. 8}",
+    "Ajoutez les noix et concassez-les grossièrement. {3 s|vit. 5}",
+    "Ajoutez la farine, le beurre, le jaune d'œuf et 3 tours de poivre. Mixez jusqu'à obtenir une pâte en grosses miettes. {20 s|vit. 5}",
+    "Rassemblez la pâte à la main en boudin de 4 cm de diamètre, filmez-le et mettez-le au congélateur pour le raffermir. {20 min}",
+    "Préchauffez le four à 180 °C. Coupez le boudin en tranches de 7 mm, posez-les sur une plaque recouverte de papier cuisson et parsemez d'une pincée de fleur de sel.",
+    "Faites cuire jusqu'à ce que les bords soient dorés. {12 min|four 180 °C}",
+    "Laissez refroidir sur une grille : ils deviennent croustillants en refroidissant."
+   ],
+   "ac": "LLLHHHH",
+   "tip": "Le boudin se garde 3 jours au réfrigérateur ou 2 mois au congélateur : vous tranchez et cuisez au dernier moment. Les sablés cuits se gardent 1 semaine dans une boîte en fer."
+  },
+  {
+   "id": "c-etoiles-parmesan-tomate",
+   "t": "Étoiles parmesan, tomates séchées et basilic",
+   "c": "apero",
+   "pour": "35 étoiles",
+   "lvl": "Facile",
+   "prep": 20,
+   "cook": 10,
+   "rest": 15,
+   "temp": "Four 180 °C",
+   "kcal": "45 kcal / étoile",
+   "intro": "Des petites étoiles au goût d'Italie, parfumées et bien croustillantes, qui font leur effet sur la table de Noël.",
+   "art": {
+    "k": "plate",
+    "base": "#fbf6ea",
+    "swirl": null,
+    "g": [
+     "#e9c46a",
+     "#c0392b"
+    ],
+    "cookie": true
+   },
+   "ing": [
+    "80 g de parmesan en morceaux",
+    "40 g de tomates séchées à l'huile, bien égouttées",
+    "130 g de farine",
+    "90 g de beurre froid en dés",
+    "1 jaune d'œuf",
+    "1 c. à café de basilic séché (ou d'origan)",
+    "1 pincée de piment d'Espelette (facultatif)"
+   ],
+   "st": [
+    "Mettez le parmesan dans le bol et râpez-le. {10 s|vit. 8}",
+    "Ajoutez les tomates séchées et hachez-les. {5 s|vit. 6}",
+    "Ajoutez la farine, le beurre, le jaune d'œuf, le basilic et le piment. Mixez jusqu'à ce que la pâte forme une boule. {25 s|vit. 5}",
+    "Aplatissez la pâte en disque, filmez-la et laissez-la raffermir au réfrigérateur. {15 min}",
+    "Préchauffez le four à 180 °C. Étalez la pâte sur 4 mm entre deux feuilles de papier cuisson et découpez des étoiles à l'emporte-pièce. Posez-les sur la plaque.",
+    "Faites cuire jusqu'à ce qu'elles soient juste dorées. {10 min|four 180 °C}",
+    "Laissez refroidir sur une grille avant de servir."
+   ],
+   "ac": "LLLHHHH",
+   "tip": "Pas d'emporte-pièce ? Coupez des losanges au couteau. Les chutes de pâte se ré-étalent une fois, sans problème."
+  },
+  {
+   "id": "c-sapins-cheddar-paprika",
+   "t": "Sapins cheddar et paprika fumé",
+   "c": "apero",
+   "pour": "30 sapins",
+   "lvl": "Facile",
+   "prep": 20,
+   "cook": 10,
+   "rest": 15,
+   "temp": "Four 180 °C",
+   "kcal": "50 kcal / sapin",
+   "intro": "Orange, fondants et légèrement fumés : les enfants les adorent autant que les grands.",
+   "art": {
+    "k": "plate",
+    "base": "#fbf6ea",
+    "swirl": null,
+    "g": [
+     "#e67e22",
+     "#b5541c"
+    ],
+    "cookie": true
+   },
+   "ing": [
+    "120 g de cheddar (ou de mimolette) en morceaux",
+    "120 g de farine",
+    "70 g de beurre froid en dés",
+    "1 c. à café de paprika fumé",
+    "1 pincée de sel",
+    "2 c. à soupe de lait",
+    "Graines de sésame ou fleur de sel pour le dessus"
+   ],
+   "st": [
+    "Mettez le cheddar dans le bol et râpez-le. {10 s|vit. 8}",
+    "Ajoutez la farine, le beurre, le paprika, le sel et le lait. Mixez jusqu'à ce que la pâte forme une boule. {25 s|vit. 5}",
+    "Aplatissez la pâte en disque, filmez-la et laissez-la raffermir au réfrigérateur. {15 min}",
+    "Préchauffez le four à 180 °C. Étalez la pâte sur 4 mm entre deux feuilles de papier cuisson et découpez des sapins. Posez-les sur la plaque, badigeonnez-les d'un peu de lait et parsemez de sésame ou de fleur de sel.",
+    "Faites cuire jusqu'à ce que les bords commencent à dorer. {10 min|four 180 °C}",
+    "Laissez refroidir sur une grille : ils durcissent en refroidissant."
+   ],
+   "ac": "LLHHHH",
+   "tip": "La mimolette donne la même jolie couleur orange. Pour une version qui pique un peu, ajoutez une pincée de piment de Cayenne."
+  },
+  {
+   "id": "c-sables-chevre-sesame",
+   "t": "Sablés chèvre, thym et sésame",
+   "c": "apero",
+   "pour": "30 sablés",
+   "lvl": "Très facile",
+   "prep": 15,
+   "cook": 13,
+   "rest": 20,
+   "temp": "Four 180 °C",
+   "kcal": "50 kcal / sablé",
+   "intro": "Un sablé tout doux au chèvre et au thym, enrobé de sésame grillé : parfait avec un verre de blanc.",
+   "art": {
+    "k": "plate",
+    "base": "#fbf6ea",
+    "swirl": null,
+    "g": [
+     "#f3e5c0",
+     "#c9a96e"
+    ],
+    "cookie": true
+   },
+   "ing": [
+    "100 g de bûche de chèvre (sans la croûte si elle est épaisse)",
+    "140 g de farine",
+    "70 g de beurre froid en dés",
+    "1 c. à café de thym séché",
+    "1 pincée de sel, poivre",
+    "3 c. à soupe de graines de sésame"
+   ],
+   "st": [
+    "Mettez la farine, le beurre, le chèvre en morceaux, le thym, le sel et le poivre dans le bol. Mixez jusqu'à ce que la pâte forme une boule. {25 s|vit. 5}",
+    "Formez un boudin de 4 cm de diamètre et roulez-le dans les graines de sésame en appuyant pour qu'elles collent.",
+    "Filmez le boudin et mettez-le au congélateur pour le raffermir. {20 min}",
+    "Préchauffez le four à 180 °C. Coupez le boudin en tranches de 7 mm et posez-les sur une plaque recouverte de papier cuisson.",
+    "Faites cuire jusqu'à ce qu'ils soient blonds et le sésame doré. {13 min|four 180 °C}",
+    "Laissez refroidir sur une grille avant de servir."
+   ],
+   "ac": "LHHHHH",
+   "tip": "Remplacez le thym par du romarin haché, ou le sésame par du pavot pour un joli contraste noir et blanc."
   }
  ],
  "retirees": [
