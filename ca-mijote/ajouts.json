@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 5,
  "maj": "2026-12-23",
  "recettes": [
   {
@@ -382,7 +382,8 @@
     "Laissez refroidir sur une grille : ils deviennent croustillants en refroidissant."
    ],
    "ac": "LLLHHHH",
-   "tip": "Le boudin se garde 3 jours au réfrigérateur ou 2 mois au congélateur : vous tranchez et cuisez au dernier moment. Les sablés cuits se gardent 1 semaine dans une boîte en fer."
+   "tip": "Le boudin se garde 3 jours au réfrigérateur ou 2 mois au congélateur : vous tranchez et cuisez au dernier moment. Les sablés cuits se gardent 1 semaine dans une boîte en fer.",
+   "img": "photos/c-sables-comte-noix.jpg"
   },
   {
    "id": "c-etoiles-parmesan-tomate",
@@ -425,7 +426,8 @@
     "Laissez refroidir sur une grille avant de servir."
    ],
    "ac": "LLLHHHH",
-   "tip": "Pas d'emporte-pièce ? Coupez des losanges au couteau. Les chutes de pâte se ré-étalent une fois, sans problème."
+   "tip": "Pas d'emporte-pièce ? Coupez des losanges au couteau. Les chutes de pâte se ré-étalent une fois, sans problème.",
+   "img": "photos/c-etoiles-parmesan-tomate.jpg"
   },
   {
    "id": "c-sapins-cheddar-paprika",
@@ -467,7 +469,8 @@
     "Laissez refroidir sur une grille : ils durcissent en refroidissant."
    ],
    "ac": "LLHHHH",
-   "tip": "La mimolette donne la même jolie couleur orange. Pour une version qui pique un peu, ajoutez une pincée de piment de Cayenne."
+   "tip": "La mimolette donne la même jolie couleur orange. Pour une version qui pique un peu, ajoutez une pincée de piment de Cayenne.",
+   "img": "photos/c-sapins-cheddar-paprika.jpg"
   },
   {
    "id": "c-sables-chevre-sesame",
@@ -508,7 +511,8 @@
     "Laissez refroidir sur une grille avant de servir."
    ],
    "ac": "LHHHHH",
-   "tip": "Remplacez le thym par du romarin haché, ou le sésame par du pavot pour un joli contraste noir et blanc."
+   "tip": "Remplacez le thym par du romarin haché, ou le sésame par du pavot pour un joli contraste noir et blanc.",
+   "img": "photos/c-sables-chevre-sesame.jpg"
   }
  ],
  "retirees": [
