@@ -1,5 +1,5 @@
 {
- "version": 5,
+ "version": 7,
  "maj": "2026-12-23",
  "recettes": [
   {
@@ -291,7 +291,8 @@
     "Réservez au frais au moins 1 h. Juste avant de servir, saupoudrez d'un peu de sucre glace (la « neige ») et décorez."
    ],
    "ac": "LLLFFHHHHHH",
-   "tip": "Variantes : remplacez la garniture par de la crème de marrons, de la confiture de framboises ou du Nutella, et gardez la ganache pour le dessus. La bûche se prépare la veille et se congèle très bien, sans le sucre glace (1 mois ; décongelez-la 6 h au réfrigérateur)."
+   "tip": "Variantes : remplacez la garniture par de la crème de marrons, de la confiture de framboises ou du Nutella, et gardez la ganache pour le dessus. La bûche se prépare la veille et se congèle très bien, sans le sucre glace (1 mois ; décongelez-la 6 h au réfrigérateur).",
+   "img": "photos/c-buche-noel.jpg"
   },
   {
    "id": "c-riz-espagnole",
@@ -513,6 +514,143 @@
    "ac": "LHHHHH",
    "tip": "Remplacez le thym par du romarin haché, ou le sésame par du pavot pour un joli contraste noir et blanc.",
    "img": "photos/c-sables-chevre-sesame.jpg"
+  },
+  {
+   "id": "c-buche-framboise",
+   "t": "Bûche framboise et mascarpone",
+   "c": "noel",
+   "pour": "8 parts",
+   "lvl": "Facile",
+   "prep": 30,
+   "cook": 21,
+   "rest": 140,
+   "temp": "Four 200 °C",
+   "kcal": "360 kcal / part",
+   "intro": "Toute blanche et rouge, fraîche et légère : un biscuit roulé à la confiture de framboises et une crème mascarpone vanillée.",
+   "art": {
+    "k": "cake",
+    "base": "#f6efe6",
+    "swirl": "#d64561",
+    "g": [
+     "#c0392b"
+    ],
+    "sugar": true
+   },
+   "ing": [
+    "Biscuit : 4 œufs à température ambiante",
+    "Biscuit : 100 g de sucre",
+    "Biscuit : 1 sachet de sucre vanillé",
+    "Biscuit : 100 g de farine",
+    "Biscuit : 1 pincée de sel",
+    "Crème : 250 g de mascarpone bien froid",
+    "Crème : 200 ml de crème liquide entière très froide",
+    "Crème : 60 g de sucre glace",
+    "Crème : 1 c. à café d'extrait de vanille",
+    "Garniture : 150 g de confiture de framboises",
+    "Garniture : 250 g de framboises (fraîches ou surgelées, sans les décongeler)"
+   ],
+   "st": [
+    "Biscuit : préchauffez le four à 200 °C. Mettez le fouet, puis les œufs, le sucre, le sucre vanillé et le sel. Fouettez à chaud. {8 min|37 °C|vit. 4}",
+    "Continuez à fouetter sans chauffer : le mélange doit tripler de volume et former un ruban. {4 min|vit. 4}",
+    "Tamisez la farine au-dessus du bol et incorporez-la délicatement à la spatule, en soulevant la pâte.",
+    "Étalez la pâte sur une plaque (30 × 40 cm) recouverte de papier cuisson et faites cuire : le biscuit doit rester blond et souple. {9 min|four 200 °C}",
+    "Retournez-le aussitôt sur un torchon légèrement humide, retirez le papier et roulez-le avec le torchon. Laissez refroidir roulé. {20 min}",
+    "Crème : lavez et séchez le bol, remettez le fouet. Mettez le mascarpone, la crème, le sucre glace et la vanille, puis fouettez en surveillant : arrêtez dès que c'est ferme. {1 min|vit. 4}",
+    "Déroulez le biscuit, étalez la confiture, puis un tiers de la crème, et parsemez de la moitié des framboises. Roulez bien serré.",
+    "Couvrez la bûche du reste de crème, lissez ou striez-la à la fourchette et décorez avec le reste des framboises. Réservez au frais. {2 h}"
+   ],
+   "ac": "FFHHHFHH",
+   "tip": "Avec des framboises surgelées, posez-les encore congelées : elles décongèlent au frais sans détremper le biscuit. Un peu de sucre glace et quelques feuilles de menthe juste avant de servir.",
+   "img": "photos/c-buche-framboise.jpg"
+  },
+  {
+   "id": "c-buche-marrons",
+   "t": "Bûche à la crème de marrons",
+   "c": "noel",
+   "pour": "8 parts",
+   "lvl": "Facile",
+   "prep": 30,
+   "cook": 21,
+   "rest": 140,
+   "temp": "Four 200 °C",
+   "kcal": "400 kcal / part",
+   "intro": "Le goût des fêtes d'antan : une crème onctueuse aux marrons et au mascarpone, roulée dans un biscuit moelleux.",
+   "art": {
+    "k": "cake",
+    "base": "#a47551",
+    "swirl": "#e8d3b9",
+    "g": [
+     "#5b3a24"
+    ],
+    "sugar": true
+   },
+   "ing": [
+    "Biscuit : 4 œufs à température ambiante",
+    "Biscuit : 100 g de sucre",
+    "Biscuit : 1 sachet de sucre vanillé",
+    "Biscuit : 100 g de farine",
+    "Biscuit : 1 pincée de sel",
+    "Crème : 250 g de crème de marrons vanillée",
+    "Crème : 250 g de mascarpone bien froid",
+    "Crème : 150 ml de crème liquide entière très froide",
+    "Déco : 30 g de chocolat noir, marrons glacés ou sucre glace (facultatif)"
+   ],
+   "st": [
+    "Biscuit : préchauffez le four à 200 °C. Mettez le fouet, puis les œufs, le sucre, le sucre vanillé et le sel. Fouettez à chaud. {8 min|37 °C|vit. 4}",
+    "Continuez à fouetter sans chauffer : le mélange doit tripler de volume et former un ruban. {4 min|vit. 4}",
+    "Tamisez la farine au-dessus du bol et incorporez-la délicatement à la spatule, en soulevant la pâte.",
+    "Étalez la pâte sur une plaque (30 × 40 cm) recouverte de papier cuisson et faites cuire : le biscuit doit rester blond et souple. {9 min|four 200 °C}",
+    "Retournez-le aussitôt sur un torchon légèrement humide, retirez le papier et roulez-le avec le torchon. Laissez refroidir roulé. {20 min}",
+    "Crème : lavez et séchez le bol, remettez le fouet. Mettez la crème de marrons, le mascarpone et la crème, puis fouettez en surveillant : arrêtez dès que c'est ferme. {1 min|vit. 4}",
+    "Déroulez le biscuit, étalez la moitié de la crème et roulez bien serré.",
+    "Couvrez la bûche du reste de crème, striez-la à la fourchette, râpez le chocolat dessus et ajoutez quelques morceaux de marrons glacés. Réservez au frais. {2 h}"
+   ],
+   "ac": "FFHHHFHH",
+   "tip": "Pour une version plus gourmande, ajoutez 50 g de chocolat noir fondu dans la crème. La bûche se prépare la veille et se congèle 1 mois.",
+   "img": "photos/c-buche-marrons.jpg"
+  },
+  {
+   "id": "c-buche-petits-beurre",
+   "t": "Bûche sans cuisson aux petits-beurre",
+   "c": "noel",
+   "pour": "8 parts",
+   "lvl": "Très facile",
+   "prep": 20,
+   "cook": 4,
+   "rest": 240,
+   "temp": "Sans four",
+   "kcal": "420 kcal / part",
+   "intro": "La bûche des enfants et des pressés : aucun biscuit à rouler, pas de four. Des petits-beurre trempés dans le café, montés avec une crème chocolat-mascarpone.",
+   "art": {
+    "k": "cake",
+    "base": "#4a2c17",
+    "swirl": "#d9a441",
+    "g": [
+     "#f5f0e6"
+    ],
+    "sugar": true
+   },
+   "ing": [
+    "24 petits-beurre (environ 200 g)",
+    "250 ml de café tiède (ou de lait chocolaté pour les enfants)",
+    "200 g de chocolat noir pâtissier",
+    "100 g de crème liquide entière",
+    "250 g de mascarpone",
+    "30 g de sucre glace",
+    "Déco : cacao, sucre glace, sujets de Noël"
+   ],
+   "st": [
+    "Mettez le chocolat en morceaux dans le bol et mixez. {10 s|vit. 8}",
+    "Ajoutez la crème et faites fondre. {3 min|50 °C|vit. 2}",
+    "Laissez tiédir dans le bol, couvercle ouvert. {10 min}",
+    "Ajoutez le mascarpone et le sucre glace, puis mélangez jusqu'à obtenir une crème lisse. {20 s|vit. 4}",
+    "Sur un plat long, trempez rapidement un petit-beurre dans le café (1 seconde, sinon il se casse), tartinez-le d'une cuillère de crème et posez-le debout. Collez le suivant contre lui, et ainsi de suite, pour former une longue bûche.",
+    "Couvrez toute la bûche avec le reste de crème, striez-la à la fourchette et réservez au frais au moins 4 h, idéalement une nuit. {4 h}",
+    "Au moment de servir, saupoudrez de cacao et de sucre glace, et coupez des tranches en biais : on voit les couches de biscuits."
+   ],
+   "ac": "LLHLHHH",
+   "tip": "Les biscuits ramollissent au frais et ressemblent alors à un gâteau. Variante : des spéculoos à la place des petits-beurre, avec un café à la cannelle.",
+   "img": "photos/c-buche-petits-beurre.jpg"
   }
  ],
  "retirees": [
