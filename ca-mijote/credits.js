@@ -209,5 +209,25 @@ window.CREDITS={
 "a": "Kobako",
 "l": "CC BY-SA 2.5",
 "u": "https://commons.wikimedia.org/wiki/File:Arroz-con-Pollo.jpg"
+},
+"c-buche-noel": {
+"a": "Mitantig",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Buche_de_Noel_(Yule_Log).jpg"
+},
+"c-buche-framboise": {
+"a": "Mathieu MD",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_facile_(2014-12-23).jpg"
+},
+"c-buche-marrons": {
+"a": "Michael Wade",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:B%C3%BBche_de_No%C3%ABl_at_Food_and_Drink_Product_Development_Holiday_Party_2009.jpg"
+},
+"c-buche-petits-beurre": {
+"a": "Photo taken by Muu-karhu",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Buchedenoeldec.jpg"
 }
 };
