@@ -229,5 +229,10 @@ window.CREDITS={
 "a": "Photo taken by Muu-karhu",
 "l": "CC BY-SA 3.0",
 "u": "https://commons.wikimedia.org/wiki/File:Buchedenoeldec.jpg"
+},
+"c-canneles-chorizo": {
+"a": "Rhododendrites",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Cannele_(12559).jpg"
 }
 };

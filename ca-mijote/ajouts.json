@@ -1,6 +1,6 @@
 {
- "version": 7,
- "maj": "2026-12-23",
+ "version": 9,
+ "maj": "2026-12-25",
  "recettes": [
   {
    "id": "c-briochettes",
@@ -651,6 +651,52 @@
    "ac": "LLHLHHH",
    "tip": "Les biscuits ramollissent au frais et ressemblent alors à un gâteau. Variante : des spéculoos à la place des petits-beurre, avec un café à la cannelle.",
    "img": "photos/c-buche-petits-beurre.jpg"
+  },
+  {
+   "id": "c-canneles-chorizo",
+   "t": "Cannelés au chorizo et parmesan",
+   "c": "apero",
+   "pour": "30 mini-cannelés",
+   "lvl": "Facile",
+   "prep": 15,
+   "cook": 30,
+   "rest": 30,
+   "temp": "Four 200 °C",
+   "kcal": "45 kcal / cannelé",
+   "intro": "Croustillants dehors, moelleux dedans, avec le petit goût fumé du chorizo : les bouchées qui disparaissent en premier à l'apéro.",
+   "art": {
+    "k": "buns",
+    "base": "#b5541c",
+    "swirl": "#e8a050",
+    "g": [
+     "#c0392b"
+    ]
+   },
+   "ing": [
+    "80 g de chorizo fort ou doux, sans la peau",
+    "50 g de parmesan en morceaux",
+    "250 ml de lait entier",
+    "25 g de beurre",
+    "2 œufs",
+    "60 g de farine",
+    "Poivre, 1 pincée de piment d'Espelette (facultatif)",
+    "Un peu d'huile ou de beurre pour les moules"
+   ],
+   "st": [
+    "Mettez le chorizo coupé en tronçons dans le bol et hachez-le en petits dés. {4 s|vit. 5} Réservez-le dans un bol.",
+    "Mettez le parmesan et râpez-le. {10 s|vit. 8} Réservez-le avec le chorizo.",
+    "Mettez le lait et le beurre dans le bol et faites chauffer jusqu'à ce que le beurre fonde. {4 min|60 °C|vit. 2}",
+    "Ajoutez les œufs, la farine, le poivre et le piment. Mélangez jusqu'à obtenir une pâte lisse et liquide, comme une pâte à crêpes. {15 s|vit. 4}",
+    "Ajoutez le chorizo et le parmesan et mélangez doucement, sans hacher. {10 s|vit. 2|↺}",
+    "Laissez reposer la pâte : les cannelés seront plus moelleux. {30 min}",
+    "Préchauffez le four à 200 °C. Huilez légèrement des moules à mini-cannelés (ou à mini-muffins), mélangez la pâte et remplissez-les aux trois quarts.",
+    "Faites cuire jusqu'à ce qu'ils soient bien dorés et croustillants. {30 min|four 200 °C}",
+    "Laissez tiédir 5 min avant de démouler. Servez tièdes ou froids."
+   ],
+   "ac": "LLLLLHHHH",
+   "tip": "Ils se préparent la veille : réchauffez-les 5 min à 180 °C pour qu'ils redeviennent croustillants. Ils se congèlent aussi très bien. Variantes : lardons et comté, ou tomates séchées et olives.",
+   "acc": "Un verre de rosé ou un jus de tomate épicé",
+   "img": "photos/c-canneles-chorizo.jpg"
   }
  ],
  "retirees": [
