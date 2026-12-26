@@ -324,5 +324,20 @@ window.CREDITS={
 "a": "Alpha from Melbourne, Australia",
 "l": "CC BY-SA 2.0",
 "u": "https://commons.wikimedia.org/wiki/File:Aunt_Yoke_Ling%27s_Vegetable_Curry_(2874458745).jpg"
+},
+"s-haricots": {
+"a": "Ruby Josephine Smith",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Bissara_Moroccan_split_pea_and_fava_bean_soup.jpg"
+},
+"s-cresson": {
+"a": "Phoebe",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Chinese_watercress_soup_with_sweet_corn_and_pork.jpg"
+},
+"s-butternut": {
+"a": "Karen and Brad Emerson",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Butternut_squash_soup_(5171665819).jpg"
 }
 };

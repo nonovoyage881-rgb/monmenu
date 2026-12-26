@@ -1,5 +1,5 @@
 {
- "version": 14,
+ "version": 15,
  "maj": "2026-12-26",
  "recettes": [
   {
@@ -1649,7 +1649,8 @@
     "Servez avec un filet d'huile d'olive et du poivre."
    ],
    "ac": "LLLLH",
-   "tip": "Ajoutez une poignée d'épinards ou de chou kale 3 min avant la fin pour une version encore plus verte."
+   "tip": "Ajoutez une poignée d'épinards ou de chou kale 3 min avant la fin pour une version encore plus verte.",
+   "img": "photos/s-haricots.jpg"
   },
   {
    "id": "s-garbure",
@@ -1733,7 +1734,8 @@
     "Ajoutez le fromage blanc. Mixez en montant progressivement la vitesse. {1 min|vit. 1 → 8}"
    ],
    "ac": "LLLL",
-   "tip": "Gardez quelques feuilles crues pour décorer. Ne cuisez pas le cresson trop longtemps : il perdrait sa couleur."
+   "tip": "Gardez quelques feuilles crues pour décorer. Ne cuisez pas le cresson trop longtemps : il perdrait sa couleur.",
+   "img": "photos/s-cresson.jpg"
   },
   {
    "id": "s-topinambour",
@@ -1812,7 +1814,8 @@
     "Servez parsemé de graines de courge."
    ],
    "ac": "LLLH",
-   "tip": "La peau de la butternut s'enlève facilement à l'économe. Pour gagner du temps, utilisez des cubes de courge surgelés."
+   "tip": "La peau de la butternut s'enlève facilement à l'économe. Pour gagner du temps, utilisez des cubes de courge surgelés.",
+   "img": "photos/s-butternut.jpg"
   },
   {
    "id": "s-chou-rouge",
