@@ -1,8 +1,8 @@
 :root{
   --bg:#fffaf4; --surface:#ffffff; --ink:#1d2a24; --muted:#5f6a64; --line:#ece6dd; --soft:#f6efe5;
   --herb:#1f9d55; --saffron:#ffb703; --tomato:#ff4d2e; --berry:#e8337a; --sky:#2b8cff; --grape:#8b3dff;
-  --t-entree:#b8efa8; --t-plat:#ffd95e; --t-dessert:#ffb8d2; --t-boulange:#ffcf9e; --t-express:#bfe0ff; --t-porc:#ffc4b8; --t-noel:#c9f0d2; --t-apero:#ffe7a3; --t-sauce:#e3d4ff;
-  --c-entree:#1f9d55; --c-plat:#c77800; --c-dessert:#d42a6c; --c-boulange:#e35d0f; --c-express:#1a6fd8; --c-porc:#cf3620; --c-noel:#1b8a3a; --c-apero:#9a6100; --c-sauce:#6a3fd1;
+  --t-entree:#b8efa8; --t-plat:#ffd95e; --t-dessert:#ffb8d2; --t-boulange:#ffcf9e; --t-express:#bfe0ff; --t-porc:#ffc4b8; --t-noel:#c9f0d2; --t-apero:#ffe7a3; --t-sauce:#e3d4ff; --t-leger:#d4f5e9;
+  --c-entree:#1f9d55; --c-plat:#c77800; --c-dessert:#d42a6c; --c-boulange:#e35d0f; --c-express:#1a6fd8; --c-porc:#cf3620; --c-noel:#1b8a3a; --c-apero:#9a6100; --c-sauce:#6a3fd1; --c-leger:#0f8a6a;
   --font:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
   --mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   --safe-t:env(safe-area-inset-top,0px); --safe-b:env(safe-area-inset-bottom,0px);
@@ -36,7 +36,7 @@ h1,h2,h3{margin:0;line-height:1.1;text-wrap:balance}
 .chips::-webkit-scrollbar{display:none}
 .chip{border:2px solid var(--cc,var(--ink));color:var(--cc,var(--ink));background:transparent;border-radius:999px;padding:6px 14px;font-weight:700;white-space:nowrap;font-size:14px}
 .chip[aria-pressed="true"]{background:var(--cc,var(--ink));color:#fff}
-.k-entree{--cc:var(--c-entree);--ct:var(--t-entree)}.k-plat{--cc:var(--c-plat);--ct:var(--t-plat)}.k-dessert{--cc:var(--c-dessert);--ct:var(--t-dessert)}.k-boulange{--cc:var(--c-boulange);--ct:var(--t-boulange)}.k-express{--cc:var(--c-express);--ct:var(--t-express)}.k-porc{--cc:var(--c-porc);--ct:var(--t-porc)}.k-noel{--cc:var(--c-noel);--ct:var(--t-noel)}.k-apero{--cc:var(--c-apero);--ct:var(--t-apero)}.k-sauce{--cc:var(--c-sauce);--ct:var(--t-sauce)}
+.k-entree{--cc:var(--c-entree);--ct:var(--t-entree)}.k-plat{--cc:var(--c-plat);--ct:var(--t-plat)}.k-dessert{--cc:var(--c-dessert);--ct:var(--t-dessert)}.k-boulange{--cc:var(--c-boulange);--ct:var(--t-boulange)}.k-express{--cc:var(--c-express);--ct:var(--t-express)}.k-porc{--cc:var(--c-porc);--ct:var(--t-porc)}.k-noel{--cc:var(--c-noel);--ct:var(--t-noel)}.k-apero{--cc:var(--c-apero);--ct:var(--t-apero)}.k-sauce{--cc:var(--c-sauce);--ct:var(--t-sauce)}.k-leger{--cc:var(--c-leger);--ct:var(--t-leger)}
 .k-mine{--cc:var(--grape);--ct:#e9dcff}.k-claude{--cc:#c15f3c;--ct:#fbe1d5}.k-fav{--cc:var(--berry);--ct:#ffd6e6}
 
 /* Listes */

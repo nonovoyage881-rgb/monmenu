@@ -1,6 +1,6 @@
 {
- "version": 9,
- "maj": "2026-12-25",
+ "version": 10,
+ "maj": "2026-12-26",
  "recettes": [
   {
    "id": "c-briochettes",
@@ -697,6 +697,810 @@
    "tip": "Ils se préparent la veille : réchauffez-les 5 min à 180 °C pour qu'ils redeviennent croustillants. Ils se congèlent aussi très bien. Variantes : lardons et comté, ou tomates séchées et olives.",
    "acc": "Un verre de rosé ou un jus de tomate épicé",
    "img": "photos/c-canneles-chorizo.jpg"
+  },
+  {
+   "id": "l-miso",
+   "t": "Soupe miso au tofu et champignons",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 8,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "90 kcal / part",
+   "intro": "Le bol japonais tout léger qui réchauffe sans alourdir : un bouillon parfumé, du tofu fondant et des champignons.",
+   "art": {
+    "k": "bowl",
+    "base": "#c9a46a",
+    "swirl": "#e8d9b5",
+    "g": [
+     "#f5f0e1",
+     "#3e6b2f",
+     "#7a5a3a"
+    ],
+    "dots": true
+   },
+   "ing": [
+    "1 litre d'eau",
+    "1 cube de bouillon de légumes (ou 1 c. à café de dashi)",
+    "3 c. à soupe de pâte miso blanche",
+    "150 g de champignons de Paris émincés",
+    "150 g de tofu ferme en petits cubes",
+    "1 poignée de jeunes pousses d'épinards",
+    "2 cébettes émincées",
+    "1 c. à café de sauce soja"
+   ],
+   "st": [
+    "Mettez l'eau et le bouillon dans le bol et faites chauffer. {6 min|100 °C|vit. 1}",
+    "Ajoutez les champignons et faites cuire doucement. {2 min|100 °C|vit. 1|↺}",
+    "Prélevez une louche de bouillon, délayez-y la pâte miso, puis reversez dans le bol. Ne faites plus bouillir : le miso perdrait son goût.",
+    "Répartissez le tofu et les épinards dans les bols, versez la soupe bien chaude par-dessus, ajoutez la sauce soja et parsemez de cébette."
+   ],
+   "ac": "LLHH",
+   "tip": "Ajoutez une poignée de nouilles de riz cuites pour un repas complet, toujours léger."
+  },
+  {
+   "id": "l-tomyum",
+   "t": "Bouillon thaï citronnelle et crevettes",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 15,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "120 kcal / part",
+   "intro": "Acidulé, parfumé et à peine piquant : le bouillon qui réveille après les repas de fêtes.",
+   "art": {
+    "k": "bowl",
+    "base": "#e0823a",
+    "swirl": "#f4c48f",
+    "g": [
+     "#e85d3a",
+     "#4caf50",
+     "#f5f5dc"
+    ],
+    "dots": true
+   },
+   "ing": [
+    "1 litre d'eau + 1 cube de bouillon de volaille",
+    "2 tiges de citronnelle",
+    "1 morceau de gingembre (3 cm)",
+    "1 gousse d'ail",
+    "200 g de crevettes décortiquées crues",
+    "150 g de champignons",
+    "8 tomates cerises coupées en deux",
+    "Le jus de 2 citrons verts",
+    "1 c. à soupe de sauce nuoc-mâm",
+    "Coriandre fraîche, 1 petit piment (facultatif)"
+   ],
+   "st": [
+    "Mettez le gingembre et l'ail dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez l'eau, le bouillon et la citronnelle écrasée et coupée en tronçons. Faites cuire. {10 min|100 °C|vit. 1}",
+    "Ajoutez les champignons, les tomates et les crevettes. Faites cuire jusqu'à ce que les crevettes soient roses. {4 min|100 °C|vit. 1|↺}",
+    "Retirez la citronnelle, ajoutez le jus de citron vert et le nuoc-mâm. Servez avec la coriandre et le piment émincé."
+   ],
+   "ac": "LLLH",
+   "tip": "Remplacez les crevettes par des lamelles de blanc de poulet : comptez 6 min de cuisson à l'étape 3."
+  },
+  {
+   "id": "l-choux",
+   "t": "Soupe aux choux légère",
+   "c": "leger",
+   "pour": "6 personnes",
+   "lvl": "Facile",
+   "prep": 15,
+   "cook": 25,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "70 kcal / part",
+   "intro": "La fameuse soupe « minceur » qu'on peut manger à volonté : chou, tomate et légumes, bien parfumée.",
+   "art": {
+    "k": "bowl",
+    "base": "#b9c46a",
+    "swirl": "#e4e8b5",
+    "g": [
+     "#7a9a3a",
+     "#e05a3a",
+     "#f39c12"
+    ],
+    "dots": true
+   },
+   "ing": [
+    "¼ de chou vert (environ 300 g)",
+    "2 carottes",
+    "1 oignon",
+    "1 branche de céleri",
+    "1 poivron vert",
+    "1 boîte de tomates concassées (400 g)",
+    "1,2 litre d'eau + 1 cube de bouillon de légumes",
+    "1 c. à café d'herbes de Provence",
+    "Sel, poivre"
+   ],
+   "st": [
+    "Mettez l'oignon et le céleri dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez les carottes en rondelles, le poivron et le chou coupés en morceaux. Hachez grossièrement. {4 s|vit. 4}",
+    "Ajoutez les tomates, l'eau, le bouillon et les herbes. Faites cuire. {25 min|100 °C|vit. 1|↺}",
+    "Salez, poivrez et servez telle quelle, ou mixez pour un velouté. {30 s|vit. 1 → 8}"
+   ],
+   "ac": "LLLL",
+   "tip": "Elle se garde 4 jours au réfrigérateur et se congèle en portions : pratique pour les dîners de la semaine."
+  },
+  {
+   "id": "l-celeri",
+   "t": "Velouté de céleri-rave et pomme",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 25,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "110 kcal / part",
+   "intro": "Doux, à peine sucré par la pomme, avec le goût délicat du céleri : un velouté très fin sans crème.",
+   "art": {
+    "k": "bowl",
+    "base": "#e8dfc4",
+    "swirl": "#f7f2e2",
+    "g": [
+     "#a8c66c",
+     "#f5f5dc"
+    ]
+   },
+   "ing": [
+    "½ céleri-rave (environ 400 g) épluché, en cubes",
+    "1 pomme Golden épluchée",
+    "1 oignon",
+    "800 ml d'eau + 1 cube de bouillon de légumes",
+    "1 c. à café d'huile d'olive",
+    "1 pincée de noix de muscade",
+    "Ciboulette"
+   ],
+   "st": [
+    "Mettez l'oignon dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez l'huile et faites revenir. {3 min|100 °C|vit. 1}",
+    "Ajoutez le céleri, la pomme en quartiers, l'eau et le bouillon. Faites cuire. {22 min|100 °C|vit. 1}",
+    "Mixez en montant progressivement la vitesse. {1 min|vit. 1 → 8}",
+    "Ajoutez la muscade et servez parsemé de ciboulette."
+   ],
+   "ac": "LLLLH",
+   "tip": "Pour un velouté plus onctueux sans crème, ajoutez 2 c. à soupe de fromage blanc 0 % au moment de mixer."
+  },
+  {
+   "id": "l-epinards",
+   "t": "Velouté d'épinards à la ricotta",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 20,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "130 kcal / part",
+   "intro": "Tout vert, plein de fer et de douceur : la ricotta remplace la crème pour un velouté léger.",
+   "art": {
+    "k": "bowl",
+    "base": "#4f8a2c",
+    "swirl": "#d8ebc4",
+    "g": [
+     "#2e5e1a",
+     "#f5f5dc"
+    ]
+   },
+   "ing": [
+    "400 g d'épinards (frais ou surgelés)",
+    "1 pomme de terre (150 g)",
+    "1 oignon, 1 gousse d'ail",
+    "800 ml d'eau + 1 cube de bouillon de légumes",
+    "60 g de ricotta",
+    "Noix de muscade, sel, poivre"
+   ],
+   "st": [
+    "Mettez l'oignon et l'ail dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez la pomme de terre en cubes, les épinards, l'eau et le bouillon. Faites cuire. {20 min|100 °C|vit. 1}",
+    "Ajoutez la ricotta et la muscade. Mixez en montant progressivement la vitesse. {1 min|vit. 1 → 8}",
+    "Rectifiez l'assaisonnement et servez avec une petite cuillère de ricotta sur le dessus."
+   ],
+   "ac": "LLLH",
+   "tip": "Avec des épinards surgelés, inutile de les décongeler : comptez 2 min de cuisson en plus."
+  },
+  {
+   "id": "l-lentilles",
+   "t": "Soupe de lentilles corail au citron",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 22,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "190 kcal / part",
+   "intro": "Rassasiante grâce aux lentilles, légère grâce au citron : la soupe idéale pour un dîner complet.",
+   "art": {
+    "k": "bowl",
+    "base": "#e8913a",
+    "swirl": "#f6c98f",
+    "g": [
+     "#f5f5dc",
+     "#4caf50"
+    ]
+   },
+   "ing": [
+    "150 g de lentilles corail rincées",
+    "1 oignon",
+    "1 carotte",
+    "1 gousse d'ail",
+    "1 c. à café de cumin",
+    "1 litre d'eau + 1 cube de bouillon de légumes",
+    "Le jus d'1 citron",
+    "Coriandre ou persil"
+   ],
+   "st": [
+    "Mettez l'oignon, la carotte en tronçons et l'ail dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez les lentilles, le cumin, l'eau et le bouillon. Faites cuire. {20 min|100 °C|vit. 1}",
+    "Mixez en montant progressivement la vitesse. {1 min|vit. 1 → 8}",
+    "Ajoutez le jus de citron et servez avec la coriandre hachée."
+   ],
+   "ac": "LLLH",
+   "tip": "Les lentilles corail n'ont pas besoin de trempage. La soupe épaissit en refroidissant : rallongez-la avec un peu d'eau en la réchauffant."
+  },
+  {
+   "id": "l-fenouil",
+   "t": "Velouté de fenouil à l'orange",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 22,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "85 kcal / part",
+   "intro": "Une saveur douce et légèrement anisée, réveillée par une pointe d'orange : original et très léger.",
+   "art": {
+    "k": "bowl",
+    "base": "#e6e4b8",
+    "swirl": "#f6f5e0",
+    "g": [
+     "#7a9a3a",
+     "#f39c12"
+    ]
+   },
+   "ing": [
+    "2 bulbes de fenouil (environ 500 g)",
+    "1 petite pomme de terre",
+    "1 échalote",
+    "700 ml d'eau + 1 cube de bouillon de légumes",
+    "Le jus d'½ orange et un peu de zeste",
+    "1 c. à café d'huile d'olive",
+    "Les plumets du fenouil pour décorer"
+   ],
+   "st": [
+    "Mettez l'échalote dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez l'huile et faites revenir. {3 min|100 °C|vit. 1}",
+    "Ajoutez le fenouil et la pomme de terre en morceaux, l'eau et le bouillon. Faites cuire. {20 min|100 °C|vit. 1}",
+    "Ajoutez le jus d'orange. Mixez en montant progressivement la vitesse. {1 min|vit. 1 → 8}",
+    "Servez avec un peu de zeste d'orange et les plumets du fenouil."
+   ],
+   "ac": "LLLLH",
+   "tip": "Délicieux aussi froid en été, avec un filet d'huile d'olive."
+  },
+  {
+   "id": "l-panais",
+   "t": "Velouté de panais au gingembre",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 22,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "120 kcal / part",
+   "intro": "Le panais donne un velouté naturellement crémeux et légèrement sucré, relevé de gingembre.",
+   "art": {
+    "k": "bowl",
+    "base": "#efe1bf",
+    "swirl": "#f9f2df",
+    "g": [
+     "#c9a46a",
+     "#f5f5dc"
+    ]
+   },
+   "ing": [
+    "500 g de panais épluchés",
+    "1 oignon",
+    "1 morceau de gingembre (2 cm)",
+    "800 ml d'eau + 1 cube de bouillon de légumes",
+    "1 c. à café d'huile d'olive",
+    "Graines de courge pour servir"
+   ],
+   "st": [
+    "Mettez l'oignon et le gingembre dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez l'huile et faites revenir. {3 min|100 °C|vit. 1}",
+    "Ajoutez les panais en tronçons, l'eau et le bouillon. Faites cuire. {20 min|100 °C|vit. 1}",
+    "Mixez en montant progressivement la vitesse. {1 min|vit. 1 → 8}",
+    "Servez parsemé de quelques graines de courge grillées."
+   ],
+   "ac": "LLLLH",
+   "tip": "Mélangez moitié panais, moitié carottes pour une jolie couleur orangée."
+  },
+  {
+   "id": "l-legumes",
+   "t": "Soupe de légumes d'hiver",
+   "c": "leger",
+   "pour": "6 personnes",
+   "lvl": "Facile",
+   "prep": 15,
+   "cook": 25,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "80 kcal / part",
+   "intro": "La vraie soupe de grand-mère, avec les légumes de saison : poireau, carotte, navet et pomme de terre.",
+   "art": {
+    "k": "bowl",
+    "base": "#c9a24a",
+    "swirl": "#ecd9a0",
+    "g": [
+     "#7a9a3a",
+     "#f39c12",
+     "#f5f5dc"
+    ],
+    "dots": true
+   },
+   "ing": [
+    "1 poireau",
+    "2 carottes",
+    "1 navet",
+    "1 pomme de terre",
+    "1 branche de céleri",
+    "1,2 litre d'eau + 1 cube de bouillon de légumes",
+    "Persil, sel, poivre"
+   ],
+   "st": [
+    "Mettez le poireau et le céleri en tronçons dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez les carottes, le navet et la pomme de terre en morceaux. Hachez en petits dés. {4 s|vit. 4}",
+    "Ajoutez l'eau et le bouillon. Faites cuire. {25 min|100 °C|vit. 1|↺}",
+    "Servez avec les légumes en morceaux, ou mixez en velouté. {1 min|vit. 1 → 8} Parsemez de persil."
+   ],
+   "ac": "LLLL",
+   "tip": "Ajoutez une poignée de vermicelles 5 min avant la fin pour les enfants."
+  },
+  {
+   "id": "l-betterave",
+   "t": "Velouté de betterave et pomme",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 15,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "95 kcal / part",
+   "intro": "Une couleur magnifique, un goût doux et légèrement acidulé : le velouté qui fait de l'effet sans calories.",
+   "art": {
+    "k": "bowl",
+    "base": "#9c2a4a",
+    "swirl": "#e8a5bb",
+    "g": [
+     "#f5f5dc",
+     "#4caf50"
+    ]
+   },
+   "ing": [
+    "400 g de betteraves cuites épluchées",
+    "1 pomme",
+    "1 oignon",
+    "600 ml d'eau + 1 cube de bouillon de légumes",
+    "1 c. à soupe de vinaigre de cidre",
+    "2 c. à soupe de fromage blanc 0 %",
+    "Aneth ou ciboulette"
+   ],
+   "st": [
+    "Mettez l'oignon dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez les betteraves et la pomme en morceaux, l'eau et le bouillon. Faites cuire. {15 min|100 °C|vit. 1}",
+    "Ajoutez le vinaigre. Mixez en montant progressivement la vitesse. {1 min|vit. 1 → 8}",
+    "Servez avec une cuillère de fromage blanc et un peu d'aneth."
+   ],
+   "ac": "LLLH",
+   "tip": "Les betteraves déjà cuites (rayon frais) font gagner un temps fou."
+  },
+  {
+   "id": "l-cabillaud",
+   "t": "Cabillaud vapeur et légumes, sauce citron",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 15,
+   "cook": 20,
+   "rest": 0,
+   "temp": "Vapeur 120 °C",
+   "kcal": "230 kcal / part",
+   "intro": "Tout cuit en même temps : les pommes de terre dans le bol, le poisson et les légumes à la vapeur dans le panier.",
+   "art": {
+    "k": "plate",
+    "base": "#f3ede0",
+    "swirl": null,
+    "g": [
+     "#f5f5dc",
+     "#4caf50",
+     "#f39c12"
+    ]
+   },
+   "ing": [
+    "4 pavés de cabillaud (120 g chacun)",
+    "2 courgettes en rondelles",
+    "2 carottes en fines rondelles",
+    "300 g de petites pommes de terre en quartiers",
+    "700 ml d'eau",
+    "1 citron",
+    "Aneth, sel, poivre",
+    "Sauce : 150 g de fromage blanc 0 %, le jus d'½ citron, aneth"
+   ],
+   "st": [
+    "Mettez l'eau et les pommes de terre dans le bol.",
+    "Disposez les carottes et les courgettes au fond du panier vapeur, puis les pavés de cabillaud par-dessus, salés, poivrés, avec une rondelle de citron et de l'aneth.",
+    "Posez le panier sur le couvercle et faites cuire à la vapeur. {20 min|120 °C|vit. 1}",
+    "Pendant ce temps, mélangez le fromage blanc avec le jus de citron, l'aneth, le sel et le poivre.",
+    "Servez le poisson avec les légumes, les pommes de terre égouttées et la sauce citron."
+   ],
+   "ac": "HPPHH",
+   "tip": "Le poisson est cuit quand sa chair se détache en lamelles. Ça marche aussi avec du colin ou du lieu."
+  },
+  {
+   "id": "l-poulet",
+   "t": "Poulet vapeur aux légumes, sauce yaourt-herbes",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 15,
+   "cook": 25,
+   "rest": 0,
+   "temp": "Vapeur 120 °C",
+   "kcal": "250 kcal / part",
+   "intro": "Un blanc de poulet très tendre, cuit à la vapeur avec ses légumes : simple, léger et vraiment bon.",
+   "art": {
+    "k": "plate",
+    "base": "#f5efe2",
+    "swirl": null,
+    "g": [
+     "#f5f5dc",
+     "#5e9e3a",
+     "#f39c12"
+    ]
+   },
+   "ing": [
+    "4 blancs de poulet (environ 500 g)",
+    "300 g de brocoli en petits bouquets",
+    "2 carottes en bâtonnets",
+    "700 ml d'eau + 1 cube de bouillon de volaille",
+    "1 c. à café de paprika",
+    "Sauce : 2 yaourts nature, 1 gousse d'ail, persil, ciboulette, sel, poivre"
+   ],
+   "st": [
+    "Sauce : mettez l'ail, le persil et la ciboulette dans le bol et hachez. {5 s|vit. 7} Ajoutez les yaourts, le sel et le poivre, mélangez {10 s|vit. 3} et réservez au frais. Rincez le bol.",
+    "Mettez l'eau et le bouillon dans le bol.",
+    "Saupoudrez les blancs de poulet de paprika et disposez-les dans le panier vapeur avec les carottes. Posez le panier et faites cuire. {15 min|120 °C|vit. 1}",
+    "Ajoutez le brocoli dans le panier et poursuivez la cuisson. {10 min|120 °C|vit. 1}",
+    "Coupez le poulet en tranches et servez avec les légumes et la sauce yaourt."
+   ],
+   "ac": "LHPPH",
+   "tip": "Gardez le bouillon de cuisson : il fait une excellente base de soupe pour le lendemain."
+  },
+  {
+   "id": "l-saumon",
+   "t": "Saumon vapeur, brocolis et quinoa",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 25,
+   "rest": 0,
+   "temp": "Vapeur 120 °C",
+   "kcal": "390 kcal / part",
+   "intro": "Un vrai repas complet et équilibré : le quinoa cuit dans le bol pendant que le saumon et le brocoli cuisent à la vapeur.",
+   "art": {
+    "k": "plate",
+    "base": "#f5ebe0",
+    "swirl": null,
+    "g": [
+     "#f08a5d",
+     "#5e9e3a",
+     "#f5f5dc"
+    ]
+   },
+   "ing": [
+    "4 pavés de saumon sans peau (100 g chacun)",
+    "150 g de quinoa rincé",
+    "400 g de brocoli en bouquets",
+    "800 ml d'eau + 1 cube de bouillon de légumes",
+    "1 citron",
+    "1 c. à soupe de sauce soja",
+    "Graines de sésame"
+   ],
+   "st": [
+    "Mettez l'eau, le bouillon et le quinoa dans le bol (dans le panier de cuisson si vous en avez un).",
+    "Disposez le brocoli et les pavés de saumon dans le panier vapeur, avec des rondelles de citron. Posez le panier sur le couvercle et faites cuire. {18 min|120 °C|vit. 1}",
+    "Laissez reposer 2 min, puis égouttez le quinoa.",
+    "Servez le saumon sur le quinoa avec le brocoli, un filet de sauce soja, du jus de citron et un peu de sésame."
+   ],
+   "ac": "PPHH",
+   "tip": "Pour un saumon encore rosé à cœur, ajoutez-le dans le panier seulement pour les 10 dernières minutes."
+  },
+  {
+   "id": "l-flan-courgette",
+   "t": "Flans de courgettes au chèvre",
+   "c": "leger",
+   "pour": "6 flans",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 30,
+   "rest": 0,
+   "temp": "Four 180 °C",
+   "kcal": "110 kcal / flan",
+   "intro": "Des petits flans tout légers, sans pâte, qui se mangent chauds ou froids avec une salade.",
+   "art": {
+    "k": "plate",
+    "base": "#eef0d8",
+    "swirl": null,
+    "g": [
+     "#a8c66c",
+     "#f5f5dc"
+    ]
+   },
+   "ing": [
+    "500 g de courgettes",
+    "1 gousse d'ail",
+    "3 œufs",
+    "150 ml de lait demi-écrémé",
+    "40 g de chèvre frais",
+    "Basilic ou menthe, sel, poivre"
+   ],
+   "st": [
+    "Préchauffez le four à 180 °C. Mettez l'ail et les courgettes en tronçons dans le bol et hachez. {5 s|vit. 5}",
+    "Faites cuire pour faire évaporer l'eau des courgettes, sans le gobelet. {8 min|100 °C|vit. 1}",
+    "Laissez tiédir 5 min, puis ajoutez les œufs, le lait, le chèvre, le basilic, le sel et le poivre. Mixez. {20 s|vit. 5}",
+    "Versez dans 6 ramequins ou des moules à muffins en silicone et faites cuire jusqu'à ce que les flans soient pris. {25 min|four 180 °C}",
+    "Laissez tiédir 5 min avant de démouler. Servez avec une salade verte."
+   ],
+   "ac": "LLLHH",
+   "tip": "Ils se gardent 3 jours au réfrigérateur : parfait pour les déjeuners au bureau."
+  },
+  {
+   "id": "l-salade-lentilles",
+   "t": "Salade de lentilles, carottes et oignon rouge",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 15,
+   "cook": 25,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "260 kcal / part",
+   "intro": "Une salade complète et rassasiante, riche en fibres, avec une vinaigrette légère à la moutarde.",
+   "art": {
+    "k": "plate",
+    "base": "#e9e2cc",
+    "swirl": null,
+    "g": [
+     "#6b4e2e",
+     "#f39c12",
+     "#9c2a4a",
+     "#4caf50"
+    ]
+   },
+   "ing": [
+    "200 g de lentilles vertes du Puy rincées",
+    "1 litre d'eau",
+    "1 feuille de laurier",
+    "2 carottes",
+    "½ oignon rouge",
+    "Persil",
+    "Vinaigrette : 1 c. à soupe d'huile d'olive, 2 c. à soupe de vinaigre de cidre, 1 c. à café de moutarde, sel, poivre"
+   ],
+   "st": [
+    "Mettez l'eau, les lentilles et le laurier dans le bol (dans le panier de cuisson si vous en avez un). Faites cuire sans saler. {25 min|100 °C|vit. 1|↺}",
+    "Égouttez les lentilles et laissez-les tiédir. Rincez et séchez le bol.",
+    "Mettez les carottes en tronçons et l'oignon dans le bol et hachez en petits dés. {4 s|vit. 5}",
+    "Mélangez les lentilles, les légumes, le persil haché et la vinaigrette. Servez tiède ou froid."
+   ],
+   "ac": "LHLH",
+   "tip": "Ajoutez un œuf dur ou quelques dés de feta pour un repas encore plus complet."
+  },
+  {
+   "id": "l-taboule-cf",
+   "t": "Taboulé de chou-fleur",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Très facile",
+   "prep": 15,
+   "cook": 0,
+   "rest": 30,
+   "temp": "Sans cuisson",
+   "kcal": "90 kcal / part",
+   "intro": "Tout le goût du taboulé, mais avec du chou-fleur cru à la place de la semoule : frais, croquant et très léger.",
+   "art": {
+    "k": "plate",
+    "base": "#f3f0e2",
+    "swirl": null,
+    "g": [
+     "#f5f5dc",
+     "#e05a3a",
+     "#4caf50"
+    ]
+   },
+   "ing": [
+    "½ chou-fleur (environ 400 g) en bouquets",
+    "1 bouquet de persil plat",
+    "½ bouquet de menthe",
+    "2 tomates",
+    "½ concombre",
+    "1 petit oignon rouge",
+    "Le jus de 2 citrons",
+    "1 c. à soupe d'huile d'olive, sel, poivre"
+   ],
+   "st": [
+    "Mettez le persil et la menthe dans le bol et hachez. {5 s|vit. 7} Réservez dans un saladier.",
+    "Mettez les bouquets de chou-fleur dans le bol et hachez jusqu'à obtenir une texture de semoule. {4 s|vit. 5}",
+    "Ajoutez-les dans le saladier avec les tomates, le concombre et l'oignon coupés en petits dés.",
+    "Ajoutez le jus de citron, l'huile, le sel et le poivre, mélangez et laissez reposer 30 min au frais avant de servir."
+   ],
+   "ac": "LLHH",
+   "tip": "Ne mixez pas trop longtemps le chou-fleur : il doit rester en grains, pas en purée."
+  },
+  {
+   "id": "l-curry",
+   "t": "Curry léger de légumes au lait de coco",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 15,
+   "cook": 25,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "210 kcal / part",
+   "intro": "Un curry doux et parfumé, plein de légumes, avec du lait de coco allégé : tout le réconfort, sans la lourdeur.",
+   "art": {
+    "k": "bowl",
+    "base": "#e3a33a",
+    "swirl": "#f5d48f",
+    "g": [
+     "#f39c12",
+     "#4caf50",
+     "#f5f5dc"
+    ],
+    "dots": true
+   },
+   "ing": [
+    "1 oignon, 1 gousse d'ail, 1 morceau de gingembre",
+    "1 c. à soupe de curry en poudre",
+    "300 g de patate douce en cubes",
+    "1 poivron rouge en dés",
+    "200 g de chou-fleur en petits bouquets",
+    "200 g de pois chiches égouttés",
+    "200 ml de lait de coco allégé",
+    "200 ml d'eau + ½ cube de bouillon de légumes",
+    "1 poignée d'épinards, coriandre"
+   ],
+   "st": [
+    "Mettez l'oignon, l'ail et le gingembre dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez le curry et faites revenir à sec. {2 min|100 °C|vit. 1}",
+    "Ajoutez la patate douce, le poivron, le chou-fleur, les pois chiches, le lait de coco, l'eau et le bouillon. Faites cuire. {20 min|100 °C|vit. 1|↺}",
+    "Ajoutez les épinards et laissez-les fondre. {2 min|100 °C|vit. 1|↺}",
+    "Servez avec de la coriandre et, si vous voulez, un peu de riz basmati."
+   ],
+   "ac": "LLLLH",
+   "tip": "Sans riz, ce curry reste sous les 250 kcal la part. Encore meilleur réchauffé le lendemain."
+  },
+  {
+   "id": "l-mousse-citron",
+   "t": "Mousse légère au fromage blanc et citron",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Très facile",
+   "prep": 10,
+   "cook": 0,
+   "rest": 60,
+   "temp": "Sans cuisson",
+   "kcal": "110 kcal / part",
+   "intro": "Aérienne et acidulée, sans crème ni sucre en excès : le dessert qui allège la fin du repas.",
+   "art": {
+    "k": "bowl",
+    "base": "#f6eaa8",
+    "swirl": "#fbf6d8",
+    "g": [
+     "#f5f5dc",
+     "#e9c46a"
+    ]
+   },
+   "ing": [
+    "400 g de fromage blanc 0 % bien égoutté",
+    "2 blancs d'œufs",
+    "1 citron non traité (zeste et jus)",
+    "40 g de sucre (ou 2 c. à soupe de miel)",
+    "1 pincée de sel"
+   ],
+   "st": [
+    "Mettez le fouet. Mettez les blancs d'œufs et le sel dans le bol bien propre et fouettez en neige ferme, sans le gobelet. {3 min|vit. 4}",
+    "Transférez les blancs dans un saladier.",
+    "Sans laver le bol, mettez le fromage blanc, le zeste, le jus de citron et le sucre, et fouettez. {20 s|vit. 3}",
+    "Incorporez délicatement les blancs en neige à la spatule. Répartissez dans 4 verrines et placez au frais au moins 1 h."
+   ],
+   "ac": "FHFH",
+   "tip": "Ajoutez quelques framboises ou des myrtilles au fond des verrines pour la couleur."
+  },
+  {
+   "id": "l-sorbet",
+   "t": "Sorbet minute aux fruits rouges",
+   "c": "leger",
+   "pour": "4 personnes",
+   "lvl": "Très facile",
+   "prep": 5,
+   "cook": 0,
+   "rest": 0,
+   "temp": "Sans cuisson",
+   "kcal": "80 kcal / part",
+   "intro": "Un sorbet prêt en 1 minute avec des fruits surgelés : aucune sorbetière, aucune attente.",
+   "art": {
+    "k": "bowl",
+    "base": "#c2304e",
+    "swirl": "#f0a0b4",
+    "g": [
+     "#8e1b3a",
+     "#f5f5dc"
+    ]
+   },
+   "ing": [
+    "400 g de fruits rouges surgelés (framboises, fraises, mûres)",
+    "1 yaourt nature (ou 100 g de fromage blanc 0 %)",
+    "30 g de sucre (ou 1 c. à soupe de miel)",
+    "Quelques feuilles de menthe"
+   ],
+   "st": [
+    "Mettez le sucre dans le bol et pulvérisez-le. {10 s|vit. 10}",
+    "Ajoutez les fruits rouges encore congelés et le yaourt.",
+    "Mixez en raclant les parois avec la spatule si besoin, jusqu'à obtenir une texture de sorbet lisse. {40 s|vit. 8}",
+    "Servez tout de suite, décoré de menthe."
+   ],
+   "ac": "LHLH",
+   "tip": "Pour une version encore plus légère, utilisez une banane bien mûre congelée à la place du sucre."
+  },
+  {
+   "id": "l-flan",
+   "t": "Flan léger à la vanille",
+   "c": "leger",
+   "pour": "6 ramequins",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 30,
+   "rest": 120,
+   "temp": "Four 160 °C",
+   "kcal": "120 kcal / ramequin",
+   "intro": "Le flan de notre enfance, en version allégée au lait demi-écrémé : doux, vanillé et tout tremblotant.",
+   "art": {
+    "k": "bowl",
+    "base": "#f2d98a",
+    "swirl": "#fbefc8",
+    "g": [
+     "#e9c46a",
+     "#f5f5dc"
+    ]
+   },
+   "ing": [
+    "500 ml de lait demi-écrémé",
+    "3 œufs",
+    "50 g de sucre",
+    "1 gousse de vanille (ou 1 c. à café d'extrait)",
+    "1 c. à soupe de fécule de maïs"
+   ],
+   "st": [
+    "Préchauffez le four à 160 °C. Mettez tous les ingrédients dans le bol (les graines de la gousse de vanille grattées) et mélangez. {15 s|vit. 4}",
+    "Faites chauffer doucement sans bouillir. {6 min|80 °C|vit. 3}",
+    "Versez dans 6 ramequins posés dans un plat rempli d'eau chaude à mi-hauteur (bain-marie).",
+    "Faites cuire jusqu'à ce que les flans soient pris mais encore tremblotants au centre. {30 min|four 160 °C}",
+    "Laissez refroidir, puis placez au frais au moins 2 h avant de servir."
+   ],
+   "ac": "LLHHH",
+   "tip": "Saupoudrez d'un peu de cannelle ou servez avec quelques fruits frais."
   }
  ],
  "retirees": [

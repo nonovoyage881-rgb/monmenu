@@ -96,7 +96,7 @@ function rng(s){ let h=0; for (const c of s) h=(h*31+c.charCodeAt(0))>>>0; retur
 const PAL = ["#f08a24","#d9442b","#5e9e3a","#e8a33d","#f2d27a","#b89a7a","#c98f45","#8a5a2b","#e9b75a","#a8c66c"];
 function defaultArt(r){
   const rand = rng(r.id || r.t || "x"), pick = () => PAL[Math.floor(rand()*PAL.length)];
-  const k = {entree:"bowl", plat:"plate", porc:"plate", sauce:"jar", dessert:"cake", boulange:"buns", noel:"cake", apero:"plate", express:"bowl"}[r.c] || "plate";
+  const k = {entree:"bowl", plat:"plate", porc:"plate", sauce:"jar", dessert:"cake", boulange:"buns", noel:"cake", apero:"plate", express:"bowl", leger:"bowl"}[r.c] || "plate";
   return {k, base: pick(), swirl: "#fff4e0", g: [pick(), "#2e7d32", "#f5f5dc"], dots: true};
 }
 function art(r){
@@ -166,7 +166,7 @@ function guessCat(v){
   for (const [k, c] of Object.entries(CATS)) if (n === k || n.includes(norm(c.name)) || norm(c.name).includes(n)) return k;
   if (/porc/.test(n)) return "porc"; if (/sauce/.test(n)) return "sauce"; if (/dessert|gateau|sucre/.test(n)) return "dessert";
   if (/entree|soupe|veloute/.test(n)) return "entree"; if (/pain|boulang|brioche/.test(n)) return "boulange";
-  if (/apero/.test(n)) return "apero"; if (/noel/.test(n)) return "noel"; if (/express|rapide/.test(n)) return "express";
+  if (/leger|light|minceur/.test(n)) return "leger"; if (/apero/.test(n)) return "apero"; if (/noel/.test(n)) return "noel"; if (/express|rapide/.test(n)) return "express";
   if (/plat/.test(n)) return "plat"; return null;
 }
 function rebuild(){
