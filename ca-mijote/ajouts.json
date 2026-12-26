@@ -1,5 +1,5 @@
 {
- "version": 10,
+ "version": 11,
  "maj": "2026-12-26",
  "recettes": [
   {
@@ -738,7 +738,8 @@
     "Répartissez le tofu et les épinards dans les bols, versez la soupe bien chaude par-dessus, ajoutez la sauce soja et parsemez de cébette."
    ],
    "ac": "LLHH",
-   "tip": "Ajoutez une poignée de nouilles de riz cuites pour un repas complet, toujours léger."
+   "tip": "Ajoutez une poignée de nouilles de riz cuites pour un repas complet, toujours léger.",
+   "img": "photos/l-miso.jpg"
   },
   {
    "id": "l-tomyum",
@@ -782,7 +783,8 @@
     "Retirez la citronnelle, ajoutez le jus de citron vert et le nuoc-mâm. Servez avec la coriandre et le piment émincé."
    ],
    "ac": "LLLH",
-   "tip": "Remplacez les crevettes par des lamelles de blanc de poulet : comptez 6 min de cuisson à l'étape 3."
+   "tip": "Remplacez les crevettes par des lamelles de blanc de poulet : comptez 6 min de cuisson à l'étape 3.",
+   "img": "photos/l-tomyum.jpg"
   },
   {
    "id": "l-choux",
@@ -825,7 +827,8 @@
     "Salez, poivrez et servez telle quelle, ou mixez pour un velouté. {30 s|vit. 1 → 8}"
    ],
    "ac": "LLLL",
-   "tip": "Elle se garde 4 jours au réfrigérateur et se congèle en portions : pratique pour les dîners de la semaine."
+   "tip": "Elle se garde 4 jours au réfrigérateur et se congèle en portions : pratique pour les dîners de la semaine.",
+   "img": "photos/l-choux.jpg"
   },
   {
    "id": "l-celeri",
@@ -865,7 +868,8 @@
     "Ajoutez la muscade et servez parsemé de ciboulette."
    ],
    "ac": "LLLLH",
-   "tip": "Pour un velouté plus onctueux sans crème, ajoutez 2 c. à soupe de fromage blanc 0 % au moment de mixer."
+   "tip": "Pour un velouté plus onctueux sans crème, ajoutez 2 c. à soupe de fromage blanc 0 % au moment de mixer.",
+   "img": "photos/l-celeri.jpg"
   },
   {
    "id": "l-epinards",
@@ -943,7 +947,8 @@
     "Ajoutez le jus de citron et servez avec la coriandre hachée."
    ],
    "ac": "LLLH",
-   "tip": "Les lentilles corail n'ont pas besoin de trempage. La soupe épaissit en refroidissant : rallongez-la avec un peu d'eau en la réchauffant."
+   "tip": "Les lentilles corail n'ont pas besoin de trempage. La soupe épaissit en refroidissant : rallongez-la avec un peu d'eau en la réchauffant.",
+   "img": "photos/l-lentilles.jpg"
   },
   {
    "id": "l-fenouil",
@@ -983,7 +988,8 @@
     "Servez avec un peu de zeste d'orange et les plumets du fenouil."
    ],
    "ac": "LLLLH",
-   "tip": "Délicieux aussi froid en été, avec un filet d'huile d'olive."
+   "tip": "Délicieux aussi froid en été, avec un filet d'huile d'olive.",
+   "img": "photos/l-fenouil.jpg"
   },
   {
    "id": "l-panais",
@@ -1063,7 +1069,8 @@
     "Servez avec les légumes en morceaux, ou mixez en velouté. {1 min|vit. 1 → 8} Parsemez de persil."
    ],
    "ac": "LLLL",
-   "tip": "Ajoutez une poignée de vermicelles 5 min avant la fin pour les enfants."
+   "tip": "Ajoutez une poignée de vermicelles 5 min avant la fin pour les enfants.",
+   "img": "photos/l-legumes.jpg"
   },
   {
    "id": "l-betterave",
@@ -1102,7 +1109,8 @@
     "Servez avec une cuillère de fromage blanc et un peu d'aneth."
    ],
    "ac": "LLLH",
-   "tip": "Les betteraves déjà cuites (rayon frais) font gagner un temps fou."
+   "tip": "Les betteraves déjà cuites (rayon frais) font gagner un temps fou.",
+   "img": "photos/l-betterave.jpg"
   },
   {
    "id": "l-cabillaud",
@@ -1144,7 +1152,8 @@
     "Servez le poisson avec les légumes, les pommes de terre égouttées et la sauce citron."
    ],
    "ac": "HPPHH",
-   "tip": "Le poisson est cuit quand sa chair se détache en lamelles. Ça marche aussi avec du colin ou du lieu."
+   "tip": "Le poisson est cuit quand sa chair se détache en lamelles. Ça marche aussi avec du colin ou du lieu.",
+   "img": "photos/l-cabillaud.jpg"
   },
   {
    "id": "l-poulet",
@@ -1224,7 +1233,8 @@
     "Servez le saumon sur le quinoa avec le brocoli, un filet de sauce soja, du jus de citron et un peu de sésame."
    ],
    "ac": "PPHH",
-   "tip": "Pour un saumon encore rosé à cœur, ajoutez-le dans le panier seulement pour les 10 dernières minutes."
+   "tip": "Pour un saumon encore rosé à cœur, ajoutez-le dans le panier seulement pour les 10 dernières minutes.",
+   "img": "photos/l-saumon.jpg"
   },
   {
    "id": "l-flan-courgette",
@@ -1304,7 +1314,8 @@
     "Mélangez les lentilles, les légumes, le persil haché et la vinaigrette. Servez tiède ou froid."
    ],
    "ac": "LHLH",
-   "tip": "Ajoutez un œuf dur ou quelques dés de feta pour un repas encore plus complet."
+   "tip": "Ajoutez un œuf dur ou quelques dés de feta pour un repas encore plus complet.",
+   "img": "photos/l-salade-lentilles.jpg"
   },
   {
    "id": "l-taboule-cf",
@@ -1426,7 +1437,8 @@
     "Incorporez délicatement les blancs en neige à la spatule. Répartissez dans 4 verrines et placez au frais au moins 1 h."
    ],
    "ac": "FHFH",
-   "tip": "Ajoutez quelques framboises ou des myrtilles au fond des verrines pour la couleur."
+   "tip": "Ajoutez quelques framboises ou des myrtilles au fond des verrines pour la couleur.",
+   "img": "photos/l-mousse-citron.jpg"
   },
   {
    "id": "l-sorbet",
@@ -1462,7 +1474,8 @@
     "Servez tout de suite, décoré de menthe."
    ],
    "ac": "LHLH",
-   "tip": "Pour une version encore plus légère, utilisez une banane bien mûre congelée à la place du sucre."
+   "tip": "Pour une version encore plus légère, utilisez une banane bien mûre congelée à la place du sucre.",
+   "img": "photos/l-sorbet.jpg"
   },
   {
    "id": "l-flan",

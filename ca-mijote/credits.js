@@ -234,5 +234,70 @@ window.CREDITS={
 "a": "Rhododendrites",
 "l": "CC BY-SA 4.0",
 "u": "https://commons.wikimedia.org/wiki/File:Cannele_(12559).jpg"
+},
+"l-miso": {
+"a": "Ocdp",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Aka-Dashi_001.jpg"
+},
+"l-tomyum": {
+"a": "Sergey A.",
+"l": "CC BY 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:20251201_Outlet_Fashion_house_(29652).jpg"
+},
+"l-choux": {
+"a": "Silar",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:02022_0015_La_soupe_aux_choux.jpg"
+},
+"l-celeri": {
+"a": "Ruth Hartnup from Vancouver, Canada",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Cauliflower_and_blue_cheese_soup.jpg"
+},
+"l-lentilles": {
+"a": "Andy Li",
+"l": "CC0",
+"u": "https://commons.wikimedia.org/wiki/File:Homemade_Lentil_Soup_-_Lavash_2025-02-10.jpg"
+},
+"l-fenouil": {
+"a": "jetsun",
+"l": "CC BY-SA 3.0",
+"u": "https://commons.wikimedia.org/wiki/File:Fennel_soup.jpg"
+},
+"l-legumes": {
+"a": "HarshLight",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Fire-Roasted_Vegetable_Soup.jpg"
+},
+"l-betterave": {
+"a": "Jen Arrr",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Borscht_(6814502465).jpg"
+},
+"l-cabillaud": {
+"a": "stu_spivack",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Halibut_en_papillote.jpg"
+},
+"l-saumon": {
+"a": "Famartin",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:2020-02-21_20_20_10_A_serving_of_salmon,_mashed_potatoes_and_broccoli_at_the_Olive_Garden_in_Fair_Lakes,_Fairfax_County,_Virginia.jpg"
+},
+"l-salade-lentilles": {
+"a": "Joey Doll",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Lentil_salad_(29308018298).jpg"
+},
+"l-mousse-citron": {
+"a": "Vegan Feast Catering",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Vegan_Lemon_Mousse_with_Peach_Compote_(4455680366)_(cropped).jpg"
+},
+"l-sorbet": {
+"a": "star5112",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Glass_cup_with_sorbet_(5186725623).jpg"
 }
 };
