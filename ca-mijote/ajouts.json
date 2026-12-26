@@ -1,5 +1,5 @@
 {
- "version": 13,
+ "version": 14,
  "maj": "2026-12-26",
  "recettes": [
   {
@@ -699,9 +699,54 @@
    "img": "photos/c-canneles-chorizo.jpg"
   },
   {
+   "id": "s-frigo-verte",
+   "t": "Soupe verte du soir : épinards, haricots, carottes et pommes de terre",
+   "c": "soupe",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 22,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "95 kcal / part",
+   "saison": "toute l'année",
+   "intro": "La soupe « fond de frigo » toute légère : des épinards, des haricots, des carottes et une pomme de terre pour l'onctuosité, sans crème. Saison : toute l'année.",
+   "art": {
+    "k": "bowl",
+    "base": "#6f9e3a",
+    "swirl": "#d8ebc4",
+    "g": [
+     "#f39c12",
+     "#2e5e1a",
+     "#f5f5dc"
+    ],
+    "dots": true
+   },
+   "ing": [
+    "200 g d'épinards (frais ou surgelés)",
+    "150 g de haricots verts (ou 200 g de haricots blancs cuits, égouttés)",
+    "2 carottes",
+    "1 pomme de terre moyenne (150 g)",
+    "1 oignon (ou 1 échalote)",
+    "1 gousse d'ail",
+    "900 ml d'eau + 1 cube de bouillon de légumes",
+    "1 c. à café d'huile d'olive",
+    "Sel, poivre, 1 pincée de muscade"
+   ],
+   "st": [
+    "Mettez l'oignon et l'ail dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez l'huile et faites revenir. {3 min|100 °C|vit. 1}",
+    "Ajoutez les carottes en rondelles, la pomme de terre en cubes, les haricots coupés en tronçons, l'eau et le bouillon. Faites cuire. {16 min|100 °C|vit. 1}",
+    "Ajoutez les épinards et faites cuire encore. {3 min|100 °C|vit. 1}",
+    "Ajoutez la muscade, le sel et le poivre. Servez en morceaux, ou mixez pour un velouté. {1 min|vit. 1 → 8}"
+   ],
+   "ac": "LLLLL",
+   "tip": "Avec des haricots blancs, la soupe est plus rassasiante (environ 140 kcal) : idéale si c'est votre seul plat du soir. Ajoutez 1 c. à soupe de fromage blanc 0 % dans votre bol pour l'onctuosité."
+  },
+  {
    "id": "l-miso",
    "t": "Soupe miso au tofu et champignons",
-   "c": "leger",
+   "c": "soupe",
    "pour": "4 personnes",
    "lvl": "Facile",
    "prep": 10,
@@ -744,7 +789,7 @@
   {
    "id": "l-tomyum",
    "t": "Bouillon thaï citronnelle et crevettes",
-   "c": "leger",
+   "c": "soupe",
    "pour": "4 personnes",
    "lvl": "Facile",
    "prep": 10,
@@ -789,7 +834,7 @@
   {
    "id": "l-choux",
    "t": "Soupe aux choux légère",
-   "c": "leger",
+   "c": "soupe",
    "pour": "6 personnes",
    "lvl": "Facile",
    "prep": 15,
@@ -833,7 +878,7 @@
   {
    "id": "l-celeri",
    "t": "Velouté de céleri-rave et pomme",
-   "c": "leger",
+   "c": "soupe",
    "pour": "4 personnes",
    "lvl": "Facile",
    "prep": 10,
@@ -874,7 +919,7 @@
   {
    "id": "l-epinards",
    "t": "Velouté d'épinards à la ricotta",
-   "c": "leger",
+   "c": "soupe",
    "pour": "4 personnes",
    "lvl": "Facile",
    "prep": 10,
@@ -913,7 +958,7 @@
   {
    "id": "l-lentilles",
    "t": "Soupe de lentilles corail au citron",
-   "c": "leger",
+   "c": "soupe",
    "pour": "4 personnes",
    "lvl": "Facile",
    "prep": 10,
@@ -954,7 +999,7 @@
   {
    "id": "l-fenouil",
    "t": "Velouté de fenouil à l'orange",
-   "c": "leger",
+   "c": "soupe",
    "pour": "4 personnes",
    "lvl": "Facile",
    "prep": 10,
@@ -995,7 +1040,7 @@
   {
    "id": "l-panais",
    "t": "Velouté de panais au gingembre",
-   "c": "leger",
+   "c": "soupe",
    "pour": "4 personnes",
    "lvl": "Facile",
    "prep": 10,
@@ -1034,7 +1079,7 @@
   {
    "id": "l-legumes",
    "t": "Soupe de légumes d'hiver",
-   "c": "leger",
+   "c": "soupe",
    "pour": "6 personnes",
    "lvl": "Facile",
    "prep": 15,
@@ -1076,7 +1121,7 @@
   {
    "id": "l-betterave",
    "t": "Velouté de betterave et pomme",
-   "c": "leger",
+   "c": "soupe",
    "pour": "4 personnes",
    "lvl": "Facile",
    "prep": 10,
@@ -1519,6 +1564,496 @@
    "ac": "LLHHH",
    "tip": "Saupoudrez d'un peu de cannelle ou servez avec quelques fruits frais.",
    "img": "photos/l-flan.jpg"
+  },
+  {
+   "id": "s-florentine",
+   "t": "Bouillon florentin épinards, pommes de terre et œuf poché",
+   "c": "soupe",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 20,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "150 kcal / part",
+   "saison": "hiver et printemps",
+   "intro": "Un bouillon clair aux légumes, des épinards tout juste fondus et un œuf poché dedans : léger mais vraiment nourrissant. Saison : hiver et printemps.",
+   "art": {
+    "k": "bowl",
+    "base": "#d9c27a",
+    "swirl": "#f2e6b8",
+    "g": [
+     "#2e5e1a",
+     "#f39c12",
+     "#ffffff"
+    ],
+    "dots": true
+   },
+   "ing": [
+    "150 g d'épinards",
+    "1 pomme de terre en petits dés",
+    "1 carotte en petits dés",
+    "1 échalote",
+    "1 litre d'eau + 1 cube de bouillon de légumes",
+    "4 œufs très frais",
+    "1 c. à soupe de vinaigre blanc",
+    "Parmesan râpé (facultatif), poivre"
+   ],
+   "st": [
+    "Mettez l'échalote dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez l'eau, le bouillon, la pomme de terre et la carotte. Faites cuire. {14 min|100 °C|vit. 1|↺}",
+    "Ajoutez les épinards et faites cuire. {2 min|100 °C|vit. 1|↺}",
+    "Pendant ce temps, pochez les œufs 3 min dans une casserole d'eau frémissante vinaigrée, puis égouttez-les.",
+    "Versez le bouillon dans les bols, posez un œuf poché dans chacun, poivrez et ajoutez un peu de parmesan si vous voulez."
+   ],
+   "ac": "LLLHH",
+   "tip": "Pas envie de pocher ? Cassez les œufs directement dans le bouillon frémissant à l'étape 3 et laissez cuire 3 min, sans remuer."
+  },
+  {
+   "id": "s-haricots",
+   "t": "Soupe de haricots blancs, carottes et romarin",
+   "c": "soupe",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 20,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "170 kcal / part",
+   "saison": "automne et hiver",
+   "intro": "Une soupe rustique à l'italienne, crémeuse sans crème grâce aux haricots, parfumée au romarin. Saison : automne et hiver.",
+   "art": {
+    "k": "bowl",
+    "base": "#e8dcc0",
+    "swirl": "#f6efdc",
+    "g": [
+     "#f39c12",
+     "#4f7a28"
+    ],
+    "dots": true
+   },
+   "ing": [
+    "400 g de haricots blancs cuits, égouttés et rincés",
+    "2 carottes",
+    "1 branche de céleri",
+    "1 oignon, 1 gousse d'ail",
+    "1 branche de romarin",
+    "800 ml d'eau + 1 cube de bouillon de légumes",
+    "1 c. à café d'huile d'olive, poivre"
+   ],
+   "st": [
+    "Mettez l'oignon, l'ail, le céleri et les carottes en tronçons dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez l'huile et faites revenir. {3 min|100 °C|vit. 1}",
+    "Ajoutez les haricots, l'eau, le bouillon et le romarin. Faites cuire. {16 min|100 °C|vit. 1|↺}",
+    "Retirez le romarin. Mixez la moitié de la soupe pour l'épaissir, ou toute la soupe pour un velouté. {20 s|vit. 6}",
+    "Servez avec un filet d'huile d'olive et du poivre."
+   ],
+   "ac": "LLLLH",
+   "tip": "Ajoutez une poignée d'épinards ou de chou kale 3 min avant la fin pour une version encore plus verte."
+  },
+  {
+   "id": "s-garbure",
+   "t": "Garbure légère au chou et aux haricots",
+   "c": "soupe",
+   "pour": "6 personnes",
+   "lvl": "Facile",
+   "prep": 15,
+   "cook": 30,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "160 kcal / part",
+   "saison": "hiver",
+   "intro": "La soupe paysanne du Sud-Ouest en version allégée : chou, haricots et légumes, sans confit, mais avec tout le goût. Saison : hiver.",
+   "art": {
+    "k": "bowl",
+    "base": "#c9b06a",
+    "swirl": "#ece0b5",
+    "g": [
+     "#7a9a3a",
+     "#f39c12",
+     "#f5f5dc"
+    ],
+    "dots": true
+   },
+   "ing": [
+    "¼ de chou vert (300 g) émincé",
+    "2 carottes",
+    "1 navet",
+    "2 pommes de terre",
+    "1 poireau",
+    "250 g de haricots blancs cuits, égouttés",
+    "1 gousse d'ail",
+    "50 g de jambon de pays maigre en dés (facultatif)",
+    "1,3 litre d'eau + 1 cube de bouillon de volaille",
+    "1 bouquet garni, poivre"
+   ],
+   "st": [
+    "Mettez le poireau et l'ail dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez les carottes, le navet et les pommes de terre en morceaux. Hachez grossièrement. {4 s|vit. 4}",
+    "Ajoutez le chou, les haricots, le jambon, l'eau, le bouillon et le bouquet garni. Faites cuire. {30 min|100 °C|vit. 1|↺}",
+    "Retirez le bouquet garni, poivrez et servez bien chaud."
+   ],
+   "ac": "LLLH",
+   "tip": "Traditionnellement, on la sert sur une tranche de pain de campagne grillée. Sans le jambon, elle devient 100 % végétarienne."
+  },
+  {
+   "id": "s-cresson",
+   "t": "Velouté de cresson",
+   "c": "soupe",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 20,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "95 kcal / part",
+   "saison": "hiver et printemps",
+   "intro": "Vert vif, légèrement poivré : le velouté de cresson est l'un des plus légers et des plus riches en vitamines. Saison : hiver et printemps.",
+   "art": {
+    "k": "bowl",
+    "base": "#4f8a2c",
+    "swirl": "#d8ebc4",
+    "g": [
+     "#2e5e1a",
+     "#f5f5dc"
+    ]
+   },
+   "ing": [
+    "1 botte de cresson (environ 200 g), tiges dures retirées",
+    "2 pommes de terre (250 g)",
+    "1 oignon",
+    "800 ml d'eau + 1 cube de bouillon de légumes",
+    "2 c. à soupe de fromage blanc 0 %",
+    "Sel, poivre"
+   ],
+   "st": [
+    "Mettez l'oignon dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez les pommes de terre en cubes, l'eau et le bouillon. Faites cuire. {15 min|100 °C|vit. 1}",
+    "Ajoutez le cresson et faites cuire juste pour qu'il reste bien vert. {3 min|100 °C|vit. 1}",
+    "Ajoutez le fromage blanc. Mixez en montant progressivement la vitesse. {1 min|vit. 1 → 8}"
+   ],
+   "ac": "LLLL",
+   "tip": "Gardez quelques feuilles crues pour décorer. Ne cuisez pas le cresson trop longtemps : il perdrait sa couleur."
+  },
+  {
+   "id": "s-topinambour",
+   "t": "Velouté de topinambours à la noisette",
+   "c": "soupe",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 15,
+   "cook": 22,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "120 kcal / part",
+   "saison": "hiver",
+   "intro": "Le topinambour a un délicieux goût d'artichaut et de noisette : un velouté doux, original et très fin. Saison : hiver.",
+   "art": {
+    "k": "bowl",
+    "base": "#e8dcc0",
+    "swirl": "#f7f1e2",
+    "g": [
+     "#9a6b3a",
+     "#f5f5dc"
+    ]
+   },
+   "ing": [
+    "500 g de topinambours épluchés",
+    "1 pomme de terre",
+    "1 échalote",
+    "800 ml d'eau + 1 cube de bouillon de légumes",
+    "1 c. à café d'huile de noisette (ou d'olive)",
+    "Quelques noisettes concassées, ciboulette"
+   ],
+   "st": [
+    "Mettez l'échalote dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez les topinambours et la pomme de terre en morceaux, l'eau et le bouillon. Faites cuire. {22 min|100 °C|vit. 1}",
+    "Mixez en montant progressivement la vitesse. {1 min|vit. 1 → 8}",
+    "Servez avec un filet d'huile de noisette, quelques noisettes concassées et de la ciboulette."
+   ],
+   "ac": "LLLH",
+   "tip": "Épluchez les topinambours avec un économe et plongez-les dans l'eau citronnée pour qu'ils ne noircissent pas."
+  },
+  {
+   "id": "s-butternut",
+   "t": "Velouté de butternut à la cannelle",
+   "c": "soupe",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 22,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "110 kcal / part",
+   "saison": "automne et hiver",
+   "intro": "Orange, doux et réconfortant : la butternut donne un velouté très onctueux, à peine relevé de cannelle et de muscade. Saison : automne et hiver.",
+   "art": {
+    "k": "bowl",
+    "base": "#e8913a",
+    "swirl": "#f6c98f",
+    "g": [
+     "#f5f5dc",
+     "#4f7a28"
+    ]
+   },
+   "ing": [
+    "700 g de courge butternut épluchée, en cubes",
+    "1 oignon",
+    "1 carotte",
+    "800 ml d'eau + 1 cube de bouillon de légumes",
+    "1 pincée de cannelle, 1 pincée de muscade",
+    "2 c. à soupe de fromage blanc 0 % ou de crème légère",
+    "Graines de courge"
+   ],
+   "st": [
+    "Mettez l'oignon et la carotte en tronçons dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez la butternut, l'eau, le bouillon et les épices. Faites cuire. {22 min|100 °C|vit. 1}",
+    "Ajoutez le fromage blanc. Mixez en montant progressivement la vitesse. {1 min|vit. 1 → 8}",
+    "Servez parsemé de graines de courge."
+   ],
+   "ac": "LLLH",
+   "tip": "La peau de la butternut s'enlève facilement à l'économe. Pour gagner du temps, utilisez des cubes de courge surgelés."
+  },
+  {
+   "id": "s-chou-rouge",
+   "t": "Velouté de chou rouge et pomme",
+   "c": "soupe",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 25,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "90 kcal / part",
+   "saison": "automne et hiver",
+   "intro": "Une couleur violette spectaculaire et un goût doux et acidulé : le velouté qui surprend toute la table. Saison : automne et hiver.",
+   "art": {
+    "k": "bowl",
+    "base": "#6b2a5e",
+    "swirl": "#c9a0c0",
+    "g": [
+     "#f5f5dc",
+     "#4caf50"
+    ]
+   },
+   "ing": [
+    "¼ de chou rouge (350 g) émincé",
+    "1 pomme",
+    "1 pomme de terre",
+    "1 oignon",
+    "800 ml d'eau + 1 cube de bouillon de légumes",
+    "1 c. à soupe de vinaigre de cidre",
+    "1 c. à café de miel (facultatif)",
+    "Fromage blanc 0 % pour servir"
+   ],
+   "st": [
+    "Mettez l'oignon dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez le chou rouge, la pomme et la pomme de terre en morceaux, l'eau et le bouillon. Faites cuire. {25 min|100 °C|vit. 1}",
+    "Ajoutez le vinaigre et le miel. Mixez en montant progressivement la vitesse. {1 min|vit. 1 → 8}",
+    "Servez avec une cuillère de fromage blanc au centre."
+   ],
+   "ac": "LLLH",
+   "tip": "Le vinaigre garde au chou sa belle couleur violette : ne l'oubliez pas !"
+  },
+  {
+   "id": "s-pois-casses",
+   "t": "Soupe de pois cassés",
+   "c": "soupe",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 35,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "210 kcal / part",
+   "saison": "hiver",
+   "intro": "Une soupe épaisse et très rassasiante, riche en fibres et en protéines végétales : parfaite comme plat unique du soir. Saison : hiver.",
+   "art": {
+    "k": "bowl",
+    "base": "#a8b84a",
+    "swirl": "#dfe6a8",
+    "g": [
+     "#f39c12",
+     "#f5f5dc"
+    ]
+   },
+   "ing": [
+    "200 g de pois cassés rincés",
+    "1 carotte",
+    "1 oignon",
+    "1 gousse d'ail",
+    "1 litre d'eau + 1 cube de bouillon de légumes",
+    "1 feuille de laurier",
+    "Poivre, croûtons (facultatif)"
+   ],
+   "st": [
+    "Mettez l'oignon, l'ail et la carotte en tronçons dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez les pois cassés, l'eau, le bouillon et le laurier. Faites cuire. {35 min|100 °C|vit. 1}",
+    "Retirez le laurier. Mixez en montant progressivement la vitesse. {1 min|vit. 1 → 8}",
+    "Poivrez et servez avec quelques croûtons si vous voulez."
+   ],
+   "ac": "LLLH",
+   "tip": "Pas besoin de trempage. La soupe épaissit en refroidissant : rallongez-la avec un peu d'eau en la réchauffant."
+  },
+  {
+   "id": "s-navet",
+   "t": "Velouté de navets et poire",
+   "c": "soupe",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 20,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "85 kcal / part",
+   "saison": "hiver",
+   "intro": "Le navet, adouci par une poire : un velouté tout blanc, délicat et presque sans calories. Saison : hiver.",
+   "art": {
+    "k": "bowl",
+    "base": "#efe9d8",
+    "swirl": "#faf7ee",
+    "g": [
+     "#a8c66c",
+     "#f5f5dc"
+    ]
+   },
+   "ing": [
+    "500 g de navets épluchés",
+    "1 poire",
+    "1 pomme de terre",
+    "1 échalote",
+    "700 ml d'eau + 1 cube de bouillon de légumes",
+    "1 pincée de piment d'Espelette",
+    "Ciboulette"
+   ],
+   "st": [
+    "Mettez l'échalote dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez les navets, la poire et la pomme de terre en morceaux, l'eau et le bouillon. Faites cuire. {20 min|100 °C|vit. 1}",
+    "Mixez en montant progressivement la vitesse. {1 min|vit. 1 → 8}",
+    "Servez avec une pincée de piment d'Espelette et de la ciboulette."
+   ],
+   "ac": "LLLH",
+   "tip": "Choisissez des petits navets bien fermes : ils sont plus doux et moins piquants."
+  },
+  {
+   "id": "s-carotte-orange",
+   "t": "Velouté de carottes à l'orange et au gingembre",
+   "c": "soupe",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 22,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "90 kcal / part",
+   "saison": "automne et hiver",
+   "intro": "Les carottes de saison relevées d'orange et de gingembre : un velouté vitaminé, doux et plein de peps. Saison : automne et hiver.",
+   "art": {
+    "k": "bowl",
+    "base": "#ef8a2a",
+    "swirl": "#f9c48a",
+    "g": [
+     "#f5f5dc",
+     "#4caf50"
+    ]
+   },
+   "ing": [
+    "600 g de carottes",
+    "1 oignon",
+    "1 morceau de gingembre (2 cm)",
+    "700 ml d'eau + 1 cube de bouillon de légumes",
+    "Le jus d'1 orange",
+    "Coriandre ou ciboulette"
+   ],
+   "st": [
+    "Mettez l'oignon et le gingembre dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez les carottes en tronçons et hachez. {5 s|vit. 5}",
+    "Ajoutez l'eau et le bouillon. Faites cuire. {20 min|100 °C|vit. 1}",
+    "Ajoutez le jus d'orange. Mixez en montant progressivement la vitesse. {1 min|vit. 1 → 8}",
+    "Servez parsemé de coriandre."
+   ],
+   "ac": "LLLLH",
+   "tip": "Hacher les carottes avant de les cuire leur permet de cuire plus vite et donne un velouté plus fin."
+  },
+  {
+   "id": "s-poireau-cf",
+   "t": "Velouté de poireaux et chou-fleur",
+   "c": "soupe",
+   "pour": "4 personnes",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 22,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "80 kcal / part",
+   "saison": "hiver",
+   "intro": "Le chou-fleur remplace la pomme de terre : un velouté crémeux et très léger, idéal le soir. Saison : hiver.",
+   "art": {
+    "k": "bowl",
+    "base": "#e6e9c8",
+    "swirl": "#f6f7e8",
+    "g": [
+     "#7a9a3a",
+     "#f5f5dc"
+    ]
+   },
+   "ing": [
+    "2 poireaux (le blanc et un peu de vert)",
+    "½ chou-fleur (400 g) en bouquets",
+    "900 ml d'eau + 1 cube de bouillon de légumes",
+    "1 c. à café d'huile d'olive",
+    "2 c. à soupe de fromage blanc 0 %",
+    "Muscade, sel, poivre"
+   ],
+   "st": [
+    "Mettez les poireaux en tronçons dans le bol et hachez. {5 s|vit. 5}",
+    "Ajoutez l'huile et faites revenir. {3 min|100 °C|vit. 1}",
+    "Ajoutez le chou-fleur, l'eau et le bouillon. Faites cuire. {18 min|100 °C|vit. 1}",
+    "Ajoutez le fromage blanc et la muscade. Mixez en montant progressivement la vitesse. {1 min|vit. 1 → 8}"
+   ],
+   "ac": "LLLL",
+   "tip": "Lavez bien les poireaux : coupez-les en deux dans la longueur et rincez-les sous l'eau pour retirer la terre."
+  },
+  {
+   "id": "s-bouillon",
+   "t": "Bouillon de légumes maison",
+   "c": "soupe",
+   "pour": "1,2 litre",
+   "lvl": "Facile",
+   "prep": 10,
+   "cook": 30,
+   "rest": 0,
+   "temp": "Robot 100 °C",
+   "kcal": "25 kcal / bol",
+   "saison": "toute l'année",
+   "intro": "La base de toutes les soupes, à boire chaud en bol le soir : léger, réconfortant et bien meilleur que le cube. Saison : toute l'année.",
+   "art": {
+    "k": "bowl",
+    "base": "#d9b25a",
+    "swirl": "#f0dc9a",
+    "g": [
+     "#f39c12",
+     "#4caf50"
+    ],
+    "dots": true
+   },
+   "ing": [
+    "2 carottes",
+    "1 poireau",
+    "1 branche de céleri",
+    "1 oignon piqué d'1 clou de girofle",
+    "1 gousse d'ail",
+    "Queues de persil, 1 feuille de laurier, 1 branche de thym",
+    "1,3 litre d'eau",
+    "1 c. à café de gros sel, quelques grains de poivre"
+   ],
+   "st": [
+    "Coupez les légumes en gros morceaux et mettez-les dans le bol avec l'oignon entier, l'ail, les herbes, le sel et le poivre.",
+    "Ajoutez l'eau et faites cuire doucement. {30 min|100 °C|vit. 1|↺}",
+    "Filtrez le bouillon. Buvez-le chaud en bol, ou gardez-le pour vos soupes et risottos."
+   ],
+   "ac": "LLH",
+   "tip": "Il se garde 4 jours au réfrigérateur et se congèle en bacs à glaçons : pratique pour parfumer une sauce."
   }
  ],
  "retirees": [
