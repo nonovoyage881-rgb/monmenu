@@ -299,5 +299,20 @@ window.CREDITS={
 "a": "star5112",
 "l": "CC BY-SA 2.0",
 "u": "https://commons.wikimedia.org/wiki/File:Glass_cup_with_sorbet_(5186725623).jpg"
+},
+"l-epinards": {
+"a": "stu_spivack",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Chilled_asparagus_soup.jpg"
+},
+"l-taboule-cf": {
+"a": "cyclonebill",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Flickr_-_cyclonebill_-_Tabbouleh.jpg"
+},
+"l-flan": {
+"a": "Moheen Reeyad",
+"l": "CC BY-SA 4.0",
+"u": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_caramel_(182729).jpg"
 }
 };

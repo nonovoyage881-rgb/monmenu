@@ -1,5 +1,5 @@
 {
- "version": 11,
+ "version": 12,
  "maj": "2026-12-26",
  "recettes": [
   {
@@ -907,7 +907,8 @@
     "Rectifiez l'assaisonnement et servez avec une petite cuillère de ricotta sur le dessus."
    ],
    "ac": "LLLH",
-   "tip": "Avec des épinards surgelés, inutile de les décongeler : comptez 2 min de cuisson en plus."
+   "tip": "Avec des épinards surgelés, inutile de les décongeler : comptez 2 min de cuisson en plus.",
+   "img": "photos/l-epinards.jpg"
   },
   {
    "id": "l-lentilles",
@@ -1356,7 +1357,8 @@
     "Ajoutez le jus de citron, l'huile, le sel et le poivre, mélangez et laissez reposer 30 min au frais avant de servir."
    ],
    "ac": "LLHH",
-   "tip": "Ne mixez pas trop longtemps le chou-fleur : il doit rester en grains, pas en purée."
+   "tip": "Ne mixez pas trop longtemps le chou-fleur : il doit rester en grains, pas en purée.",
+   "img": "photos/l-taboule-cf.jpg"
   },
   {
    "id": "l-curry",
@@ -1513,7 +1515,8 @@
     "Laissez refroidir, puis placez au frais au moins 2 h avant de servir."
    ],
    "ac": "LLHHH",
-   "tip": "Saupoudrez d'un peu de cannelle ou servez avec quelques fruits frais."
+   "tip": "Saupoudrez d'un peu de cannelle ou servez avec quelques fruits frais.",
+   "img": "photos/l-flan.jpg"
   }
  ],
  "retirees": [
