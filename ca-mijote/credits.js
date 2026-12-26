@@ -314,5 +314,15 @@ window.CREDITS={
 "a": "Moheen Reeyad",
 "l": "CC BY-SA 4.0",
 "u": "https://commons.wikimedia.org/wiki/File:Cr%C3%A8me_caramel_(182729).jpg"
+},
+"l-poulet": {
+"a": "patrick janicek @ flickr (original image) ; reprocessed by Off-shell",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Blanc_de_volaille_des_Landes_cropped.jpg"
+},
+"l-curry": {
+"a": "Alpha from Melbourne, Australia",
+"l": "CC BY-SA 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Aunt_Yoke_Ling%27s_Vegetable_Curry_(2874458745).jpg"
 }
 };

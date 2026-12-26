@@ -1,5 +1,5 @@
 {
- "version": 12,
+ "version": 13,
  "maj": "2026-12-26",
  "recettes": [
   {
@@ -1194,7 +1194,8 @@
     "Coupez le poulet en tranches et servez avec les légumes et la sauce yaourt."
    ],
    "ac": "LHPPH",
-   "tip": "Gardez le bouillon de cuisson : il fait une excellente base de soupe pour le lendemain."
+   "tip": "Gardez le bouillon de cuisson : il fait une excellente base de soupe pour le lendemain.",
+   "img": "photos/l-poulet.jpg"
   },
   {
    "id": "l-saumon",
@@ -1402,7 +1403,8 @@
     "Servez avec de la coriandre et, si vous voulez, un peu de riz basmati."
    ],
    "ac": "LLLLH",
-   "tip": "Sans riz, ce curry reste sous les 250 kcal la part. Encore meilleur réchauffé le lendemain."
+   "tip": "Sans riz, ce curry reste sous les 250 kcal la part. Encore meilleur réchauffé le lendemain.",
+   "img": "photos/l-curry.jpg"
   },
   {
    "id": "l-mousse-citron",
