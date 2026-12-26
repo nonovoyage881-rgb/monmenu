@@ -339,5 +339,10 @@ window.CREDITS={
 "a": "Karen and Brad Emerson",
 "l": "CC BY 2.0",
 "u": "https://commons.wikimedia.org/wiki/File:Butternut_squash_soup_(5171665819).jpg"
+},
+"s-pois-casses": {
+"a": "Kari Sullivan from Austin, TX",
+"l": "CC BY 2.0",
+"u": "https://commons.wikimedia.org/wiki/File:Split_Pea_Soup_(4027490495).jpg"
 }
 };

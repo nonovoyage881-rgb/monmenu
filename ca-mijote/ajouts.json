@@ -1,5 +1,5 @@
 {
- "version": 15,
+ "version": 16,
  "maj": "2026-12-26",
  "recettes": [
   {
@@ -1896,7 +1896,8 @@
     "Poivrez et servez avec quelques croûtons si vous voulez."
    ],
    "ac": "LLLH",
-   "tip": "Pas besoin de trempage. La soupe épaissit en refroidissant : rallongez-la avec un peu d'eau en la réchauffant."
+   "tip": "Pas besoin de trempage. La soupe épaissit en refroidissant : rallongez-la avec un peu d'eau en la réchauffant.",
+   "img": "photos/s-pois-casses.jpg"
   },
   {
    "id": "s-navet",
