@@ -1,0 +1,148 @@
+{
+ "version": 1,
+ "maj": "2026-12-27",
+ "aliments": {},
+ "prix": {},
+ "recettes": [
+  {
+   "id": "n-veloute-betterave",
+   "n": "Velouté de betterave au cumin, tartine et œuf dur",
+   "r": [
+    "din"
+   ],
+   "a": "Plaque à gaz",
+   "t": 30,
+   "g": "œuf",
+   "i": [
+    [
+     "betterave cuite",
+     200
+    ],
+    [
+     "pommes de terre",
+     60
+    ],
+    [
+     "oignon",
+     30
+    ],
+    [
+     "huile d'olive",
+     3
+    ],
+    [
+     "cumin",
+     1
+    ],
+    [
+     "yaourt nature",
+     50
+    ],
+    [
+     "œuf",
+     110
+    ],
+    [
+     "pain complet",
+     30
+    ]
+   ],
+   "st": [
+    "Émincez l'oignon et faites-le fondre 5 min dans l'huile, à feu doux, avec le cumin.",
+    "Ajoutez les pommes de terre en petits dés et la betterave en morceaux. Couvrez d'eau à hauteur et laissez cuire 18 min à feu moyen, jusqu'à ce que les pommes de terre s'écrasent facilement.",
+    "Pendant ce temps, plongez les œufs dans l'eau bouillante et comptez 9 min. Passez-les sous l'eau froide et écalez-les.",
+    "Mixez très finement et ajoutez un peu d'eau si le velouté est trop épais. Poivrez.",
+    "Servez avec la cuillerée de yaourt, le pain grillé et les œufs durs coupés en deux."
+   ],
+   "tip": "Prenez de la betterave cuite sous vide, au rayon légumes. Le velouté se garde 3 jours au réfrigérateur.",
+   "lui": "Remplacez le sel par le cumin, le poivre et un filet de citron. Choisissez un pain pauvre en sel.",
+   "ph": "r-veloute-betterave",
+   "c": {
+    "a": "Jen Arrr",
+    "l": "CC BY-SA 2.0",
+    "u": "https://commons.wikimedia.org/wiki/File:Borscht_(6814502465).jpg"
+   }
+  },
+  {
+   "id": "n-ratatouille-poulet",
+   "n": "Ratatouille au poulet, riz au curcuma",
+   "r": [
+    "dej",
+    "din"
+   ],
+   "a": "Plaque à gaz",
+   "t": 45,
+   "tup": 1,
+   "g": "volaille",
+   "i": [
+    [
+     "blanc de poulet",
+     130
+    ],
+    [
+     "courgette",
+     120
+    ],
+    [
+     "aubergine",
+     80
+    ],
+    [
+     "poivron",
+     60
+    ],
+    [
+     "carotte",
+     50
+    ],
+    [
+     "tomates concassées sans sel",
+     120
+    ],
+    [
+     "oignon",
+     30
+    ],
+    [
+     "ail",
+     3
+    ],
+    [
+     "huile d'olive",
+     5
+    ],
+    [
+     "herbes de Provence",
+     1
+    ],
+    [
+     "riz basmati cru",
+     40
+    ],
+    [
+     "curcuma",
+     1
+    ],
+    [
+     "petits pois surgelés",
+     25
+    ]
+   ],
+   "st": [
+    "Coupez le poulet en dés et faites-le dorer 5 min dans la moitié de l'huile, à feu vif. Réservez-le.",
+    "Dans la même casserole, versez le reste d'huile et faites revenir l'oignon, l'ail, la carotte et le poivron en dés 5 min à feu moyen.",
+    "Ajoutez l'aubergine et la courgette en dés, les tomates et les herbes de Provence. Couvrez et laissez mijoter 25 min à feu doux.",
+    "Pendant ce temps, faites cuire le riz avec le curcuma 11 min dans l'eau bouillante. Ajoutez les petits pois 4 min avant la fin, puis égouttez.",
+    "Remettez le poulet dans la ratatouille et poursuivez 5 min : la chair doit être blanche jusqu'au cœur. Poivrez et servez avec le riz."
+   ],
+   "tip": "Encore meilleure le lendemain. Elle se garde 3 jours au réfrigérateur.",
+   "lui": "Les herbes, l'ail et le curcuma donnent assez de goût pour se passer de sel. Vérifiez que les tomates en boîte sont sans sel ajouté.",
+   "ph": "r-ratatouille-poulet",
+   "c": {
+    "a": "Geoff Peters",
+    "l": "CC BY 2.0",
+    "u": "https://commons.wikimedia.org/wiki/File:Exposure_adjusted!_(8799869715).jpg"
+   }
+  }
+ ]
+}
