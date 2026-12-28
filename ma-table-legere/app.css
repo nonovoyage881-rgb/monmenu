@@ -310,6 +310,7 @@ nav a{font-size:12px}nav svg{width:22px;height:22px}
 .log.tl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0}.tl li b{text-align:right;font-weight:500}.ta{grid-column:1/-1;display:flex;gap:18px}
 details.note ul{margin:8px 0 0;padding-left:20px}details.note summary{min-height:28px;cursor:pointer}
 .tg.t2>div{grid-template-columns:90px minmax(0,1fr)}
+.tc2{margin:0;padding-left:20px;display:grid;gap:8px}.ast{border-bottom:1px solid var(--line)}.ast summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;cursor:pointer;font-weight:500;list-style:none}.ast summary::-webkit-details-marker{display:none}.ast summary::after{content:"+";font-size:22px;font-weight:400}.ast[open] summary::after{content:"−"}.ast ul{padding-bottom:14px}.ast .b{margin-bottom:14px}
 
 /* application installée */
 html{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
