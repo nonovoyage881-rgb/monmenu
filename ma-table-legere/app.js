@@ -67,7 +67,7 @@ const carb=(f,l)=>Math.max(0,(f[0]-4*f[1]-9*l-2*(f[4]||0))/4);
 function nut(r,who='moi'){const o={k:0,p:0,g:0,l:0,s:0,ca:0,fi:0,miss:0};if(!r)return o;
  if(r.nu){const m=who==='lui'?prefs().lui:0;if(m){o.k=r.sh[0]*m;o.s=r.sh[1]*m;o.p=r.nu[1]*o.k/r.nu[0]}else{[o.k,o.p,o.l,o.g,o.s,o.ca,o.fi]=r.nu}return o}
  for(const x of r.i){const f=row(x);if(!f){o.miss++;continue}
-  const q=x[1]/100*(r.batch?(who==='lui'?2:1)/r.batch:fac(x,who)),l=lipid(x[0],f);
+  const q=x[1]/100*(r.batch?(who==='lui'?r.pl||2:r.pp||1)/r.batch:fac(x,who)),l=lipid(x[0],f);
   o.k+=f[0]*q;o.p+=f[1]*q;o.s+=f[2]*q;o.ca+=f[3]*q;o.fi+=(f[4]||0)*q;o.l+=l*q;o.g+=carb(f,l)*q}
  return o}
 const half=n=>{const v=Math.max(.5,Math.round(n*2)/2),e=Math.floor(v);return(e||'')+(v%1?'½':'')};
@@ -292,7 +292,7 @@ function livretD(wk){const w=week(wk),P=prefs(),o=shop(wk),S=SH(wk),rec=[],cred=
   const la=['pdj','dej','din'].some(s=>nbAt(d,s));return{nom:J,k:la?f0(dayN(d).k)+' kcal pour vous':'',note:d.note||'',lui:la?luiPlus(d).map(x=>x.n).join(' ; '):'',travail:la&&P.work.includes(i),repas:la?rep:[{l:'Midi et soir',x:[{n:'Pas de repas à la maison'}]}]}});
  const recettes=rec.map(({r,q,n,j})=>{const v=nut(r),c=CREDITS[r.ph||r.id];if(c&&!r.mine)cred.add(`${r.n} : ${c.a}, ${c.l}, ${c.u}`);
   return{id:r.id,n:r.n,j,quand:q.length>3?q.slice(0,2).join(' · ')+' et '+(q.length-2)+' autres fois':q.join(' · '),img:r.photo?adr(r.photo):r.mine?'':'img/'+(r.ph||r.id)+'.jpg',
-   info:[r.batch?'Pour '+r.batch+' pièces':'Pour '+n+' personne'+(n>1?'s':''),r.t+' min',r.a].filter(Boolean),
+   info:[r.batch?'Pour '+r.batch+' '+(r.un||'pièces'):'Pour '+n+' personne'+(n>1?'s':''),r.t+' min',r.a].filter(Boolean),
    ing:r.fam?(n===4&&r.txt?r.txt.map(x=>Cap(x.trim())):r.i.map(x=>Cap(x[0])+' : '+qty(x[0],x[1]*n/4*(r.b4||1),row(x)))):r.i.map(x=>Cap(x[0])+' : '+qty(x[0],r.batch?x[1]:x[1]*(1+(n-1)*fac(x,'lui')),x[2])),
    st:r.st||[],notes:[avance(r)?['À l’avance',avance(r)]:0,r.tip?['Astuce',r.tip]:0,!r.fam&&r.lui?['Pour sa tension',r.lui]:0,['Votre part',`${r.part?r.part+'. ':''}${f0(v.k)} kcal, ${f0(v.p)} g de protéines, ${f0(v.l)} g de lipides, ${f0(v.g)} g de glucides`,1]].filter(Boolean)}});
  const L={},ns=Object.keys(o).sort((a,b)=>a.localeCompare(b,'fr'));for(const n of ns)L[n]=ligne(n,o[n]);
@@ -412,8 +412,8 @@ function openR(id,keep){const r=R(id);if(!r)return;if(r.fam)return openF(r,keep)
  show(`<div class="dp">${photo(r).replace('class="ph"','class="ph" style="height:100%"')}</div><div class="db"><div class="stk" style="gap:8px"><h1 style="font-size:clamp(28px,5vw,40px)">${esc(r.n)}</h1><p class="soft">${tag(r)}${r.tup?' · Se transporte bien':''}${r.prog?' · Prévu au programme':r.r.includes('pdj')?' · Variante, à valider avec la diététicienne':''}</p></div>
  <div class="row">${r.r[0]==='de'?'':`<button class="b" data-a="plan" data-id="${esc(id)}">Mettre au menu</button>`}<button class="b alt" data-a="eatr" data-id="${esc(id)}">J’en ai mangé</button><button class="b alt" data-a="fav" data-id="${esc(id)}" aria-pressed="${fav}">${fav?'Retirer des favoris':'Ajouter aux favoris'}</button>${r.mine?`<button class="b alt" data-a="edit" data-id="${esc(id)}">Modifier</button><button class="lnk" data-a="rdel" data-id="${esc(id)}">Supprimer</button>`:''}</div>
  <div class="nut">${totHtml(n)}</div>
- <p class="small soft" style="margin-top:-12px">Pour ${w==='lui'?'la portion de votre proche':'votre portion'}, avec ${f1(n.s)} g de sel et ${f0(n.ca)} mg de calcium. Estimation sans sel ajouté.${n.miss?` ${n.miss} ingrédient${n.miss>1?'s':''} non compté${n.miss>1?'s':''}, faute de valeurs.`:''}</p>
- <section class="stk" style="gap:10px"><div class="row sp"><h2>${r.batch?'Pour '+r.batch+' pièces':'Ingrédients'}</h2><div class="seg" role="group" aria-label="Portions">${[['moi','Moi'],['lui','Mon proche'],['deux','À '+nb]].map(([v,l])=>`<button data-a="who" data-v="${v}" aria-pressed="${w===v}">${l}</button>`).join('')}</div></div>
+ <p class="small soft" style="margin-top:-12px">Pour ${w==='lui'?'la portion de votre proche':'votre portion'}${r.un?` (${w==='lui'?r.pl:r.pp} ${r.un})`:''}, avec ${f1(n.s)} g de sel et ${f0(n.ca)} mg de calcium. Estimation sans sel ajouté.${n.miss?` ${n.miss} ingrédient${n.miss>1?'s':''} non compté${n.miss>1?'s':''}, faute de valeurs.`:''}</p>
+ <section class="stk" style="gap:10px"><div class="row sp"><h2>${r.batch?'Pour '+r.batch+' '+(r.un||'pièces'):'Ingrédients'}</h2><div class="seg" role="group" aria-label="Portions">${[['moi','Moi'],['lui','Mon proche'],['deux','À '+nb]].map(([v,l])=>`<button data-a="who" data-v="${v}" aria-pressed="${w===v}">${l}</button>`).join('')}</div></div>
  <ul class="ing">${r.i.map(x=>`<li>${esc(Cap(x[0]))}<b>${esc(qty(x[0],q(x),x[2]))}</b></li>`).join('')}</ul></section>
  <section class="stk" style="gap:12px"><h2>Préparation</h2><ol class="steps">${r.st.map(s=>`<li>${step(s)}</li>`).join('')}</ol></section>
  ${r.tip?`<p><b>Astuce :</b> ${esc(r.tip)}</p>`:''}${r.lui?`<p class="note"><b>Pour sa tension :</b> ${esc(r.lui)}</p>`:''}
