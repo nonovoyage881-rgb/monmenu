@@ -309,6 +309,7 @@ nav a{font-size:12px}nav svg{width:22px;height:22px}
 .ts{border:0;padding:0;margin:0;display:grid;gap:2px}.ts legend{font-weight:500;padding:0 0 4px}.ts label{display:flex;gap:10px;align-items:center;min-height:42px;font-weight:400}.ts input{width:22px;height:22px;min-height:0;flex:none}
 .log.tl li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:10px 0}.tl li b{text-align:right;font-weight:500}.ta{grid-column:1/-1;display:flex;gap:18px}
 details.note ul{margin:8px 0 0;padding-left:20px}details.note summary{min-height:28px;cursor:pointer}
+.tg.t2>div{grid-template-columns:90px minmax(0,1fr)}
 
 /* application installée */
 html{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
