@@ -1,0 +1,31 @@
+{
+ "name": "Ma table légère",
+ "short_name": "Ma table",
+ "description": "Journal des repas, menus de la semaine, recettes et courses.",
+ "lang": "fr",
+ "id": "./",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "any",
+ "background_color": "#fff7ee",
+ "theme_color": "#ff3d6e",
+ "icons": [
+  {
+   "src": "icons/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icons/icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
