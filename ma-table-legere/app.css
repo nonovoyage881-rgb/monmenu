@@ -284,6 +284,8 @@ nav a{font-size:14px}.it .nm,.slot .nm,.rc h3{font-size:15px}.plus{font-weight:4
 nav a{font-size:12px}nav svg{width:22px;height:22px}
 }
 
+.avc{margin:2px 0;color:var(--soft,inherit)}
+
 /* application installée */
 html{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
 .ask ol{padding-left:22px;margin:0}.ask li{margin:8px 0}

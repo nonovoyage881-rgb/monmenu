@@ -2,6 +2,7 @@
 const FOODS = {
 "pain de seigle":[235,7,1.2,40,6,"Boulangerie",1.5],"pain complet":[245,9,1.2,50,6.5,"Boulangerie",1.5],"pain d'épeautre":[250,9.5,1.2,35,5,"Boulangerie",1.5],"pain azyme":[380,10,0.05,20,4,"Boulangerie",1.5],
 "beurre doux":[745,0.7,0.03,15,0,"Frais",1],"yaourt nature":[60,4,0.13,145,0,"Frais",1.3],"skyr nature":[62,10.5,0.12,130,0,"Frais",1.3],"fromage blanc 3 %":[75,7.5,0.1,115,0,"Frais",1.3],"lait demi-écrémé":[46,3.3,0.1,118,0,"Frais",1.3],"mozzarella":[245,18,0.6,450,0,"Frais",1],"parmesan":[400,33,1.6,1150,0,"Frais",1],"feta":[265,15,2.5,450,0,"Frais",1],
+"huile de colza":[900,0,0,0,0,"Épicerie",1.3],
 "œuf":[140,12.5,0.31,55,0,"Viandes, poissons, œufs",1.4,"œuf",55],
 "pavé de saumon":[200,20,0.12,12,0,"Viandes, poissons, œufs",1.3],"cabillaud":[78,18,0.2,15,0,"Viandes, poissons, œufs",1.4],"colin":[80,17.5,0.25,20,0,"Viandes, poissons, œufs",1.4],"filets de maquereau frais":[205,18.5,0.22,15,0,"Viandes, poissons, œufs",1.3],"sardines fraîches":[165,20,0.25,85,0,"Viandes, poissons, œufs",1.3],"crevettes crues":[80,18,0.6,60,0,"Viandes, poissons, œufs",1.4],
 "thon au naturel sans sel ajouté":[112,26,0.15,10,0,"Épicerie",1.3],

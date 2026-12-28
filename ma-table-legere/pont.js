@@ -9,7 +9,7 @@ addEventListener('storage',e=>{if(e.key===C)snap()});
 
 /* données venues d'un lien ou d'un fichier : uniquement du texte et des nombres, jamais de balises */
 const net=(v,p=0)=>{if(p>9)throw 0;if(typeof v==='string')return v.replace(/[<>"`]/g,'').slice(0,20000);if(v===null||typeof v==='number'||typeof v==='boolean')return v;if(Array.isArray(v))return v.map(x=>net(x,p+1));const o={};for(const k in v)if(!/^(__proto__|constructor|prototype)$/.test(k))o[net(k)]=net(v[k],p+1);return o};
-const bon=o=>o&&typeof o==='object'&&!Array.isArray(o)&&Object.keys(o).length>0&&Object.keys(o).every(k=>/^(day|plan|rec|shop|prep|w|bp)-[\w-]+$|^(prefs|prix|fav|profil)$/.test(k)&&o[k]&&typeof o[k]==='object');
+const bon=o=>o&&typeof o==='object'&&!Array.isArray(o)&&Object.keys(o).length>0&&Object.keys(o).every(k=>/^(day|plan|rec|shop|prep|w|bp|mes)-[\w-]+$|^(prefs|prix|fav|profil)$/.test(k)&&o[k]&&typeof o[k]==='object');
 /* lien personnel : plusieurs morceaux indépendants, chacun avec son contrôle ; n'écrase jamais ce qui est déjà noté */
 async function lien(){const m=/^#moi=([\w.-]+)$/.exec(location.hash);if(!m)return;history.replaceState(null,'',location.pathname+'#aujourdhui');let rate=0;
  for(const x of m[1].split('.'))try{const b=Uint8Array.from(atob(x.replace(/-/g,'+').replace(/_/g,'/')),c=>c.charCodeAt(0)),t=await new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('deflate'))).text(),n=net(JSON.parse(t));if(!bon(n))throw 0;garde({...n,...tout()})}catch{rate++}
