@@ -286,6 +286,22 @@ nav a{font-size:12px}nav svg{width:22px;height:22px}
 
 .avc{margin:2px 0;color:var(--soft,inherit)}
 
+/* semaine : jours en haut, repas en liste */
+.jours{position:sticky;top:calc(var(--hh,56px) - 1px);z-index:4;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;padding:8px max(4vw,12px);background:var(--bg);box-shadow:0 6px 14px #1d1a2f1f}
+.jours button{display:grid;justify-items:center;align-content:center;min-height:52px;border-radius:16px;font-size:13px;line-height:1.2}.jours b{font-size:18px;font-weight:500}
+.jours .av{opacity:.6}.jours .auj{box-shadow:inset 0 0 0 2px var(--rose)}.jours [aria-current]{background:var(--aub);color:var(--onaub);opacity:1}
+.sm{padding-top:4px}.day,.day.now{display:block;padding:16px;border-radius:26px;margin-top:14px;scroll-margin-top:calc(var(--hh,56px) + 8px)}
+.dhd{display:flex;flex-wrap:wrap;gap:4px 10px;align-items:center}.day .dhd h3{font-size:21px;font-weight:500;margin:0}.dhd .bdg{margin:0}.dk{margin:2px 0 6px}
+.slots,.slot{margin:0;padding:0}.slots{display:block;overflow:visible}
+.slot{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:start;justify-items:stretch;position:relative;padding:9px 0;border-bottom:1px solid color-mix(in srgb,currentColor 16%,transparent)}
+.slot .ph{width:64px;height:64px;aspect-ratio:auto;border-radius:16px;margin:0}.slot .ph span{font-size:10px;padding:3px}
+.st{display:grid;gap:1px;justify-items:start}.st>button{text-align:left}.st .kick{font-size:13px}.nbx{margin-left:8px;padding:1px 8px;border-radius:9px;background:var(--k);color:#fff;font-size:12px}
+.chg{position:absolute;right:0;top:0;min-height:40px;padding-left:16px}.st .kick{padding-right:80px}.st .avc{margin:0}.st .sup{border:0;padding:0}
+.day .ex{display:grid;gap:0;margin-top:6px}.day .ex button{display:grid;grid-template-columns:76px minmax(0,1fr);gap:0 8px;text-align:left;min-height:36px;align-items:center;font-size:14px}
+.edj{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:8px 0}
+.day.passe{padding:0;opacity:.8}.day.passe button{display:flex;width:100%;gap:12px;align-items:center;padding:8px 16px;min-height:48px;text-align:left}.day.passe h3{font-size:17px;font-weight:500;margin:0;flex:1}
+@media(min-width:861px){.sm{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;align-items:start}.sm .day{margin:0}}
+
 /* application installée */
 html{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none}
 .ask ol{padding-left:22px;margin:0}.ask li{margin:8px 0}
