@@ -187,3 +187,4 @@ Object.assign(CREDITS,{"r-veloute-betterave": {"a": "Jen Arrr", "l": "CC BY-SA 2
 
 CREDITS["n-pain-proteine"]=CREDITS["tartines-seigle"];
 CREDITS["n-poulet-curry-coco"]=CREDITS["curry-poischiches"];
+CREDITS["n-grives-vin-blanc"]=CREDITS["poulet-racines"];
